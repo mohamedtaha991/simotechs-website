@@ -638,3 +638,27 @@ html[lang="en"] .gov .c{font-size:23px;font-weight:700}
 .notfound li a span{color:var(--teal)}
 .notfound .actions{display:flex;flex-wrap:wrap;gap:12px;margin:0}
 .phead .nf-code{font:500 clamp(44px,5vw,72px)/1 var(--f-mono);color:var(--teal-glow);margin-bottom:10px}
+
+/* هيرو المدينة: خريطة ثلاثية الأبعاد على عرض الشاشة، والنص على جهة البداية */
+.hero.city{display:flex;align-items:center;background:#07111c}
+.hero.city .fallback,.hero.city canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero.city .fallback{object-fit:cover;opacity:.55}
+.hero.city canvas{display:block;opacity:0;transition:opacity 1.2s ease}
+.hero.city.live canvas{opacity:1}
+.hero.city.live .fallback{opacity:0;transition:opacity 1.2s ease}
+.hero.city::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to left,rgba(7,17,28,.88) 0%,rgba(7,17,28,.55) 38%,rgba(7,17,28,0) 70%)}
+[dir="ltr"] .hero.city::after{background:linear-gradient(to right,rgba(7,17,28,.88) 0%,rgba(7,17,28,.55) 38%,rgba(7,17,28,0) 70%)}
+.hero.city .wrap{position:relative;z-index:2;width:100%}
+.city-copy{max-width:min(620px,100%)}
+.city-copy .kicker{font-family:var(--f-mono);font-size:13px;letter-spacing:.04em;color:var(--teal-glow);margin:0 0 14px}
+.city-copy h1{font-size:clamp(36px,4.6vw,72px);font-weight:800;line-height:1.2;color:#fff}
+.city-copy .lead{margin-top:18px;font-size:clamp(16px,1.3vw,21px);color:rgba(255,255,255,.86);max-width:34em}
+.city-copy .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.layers{list-style:none;padding:0;margin:34px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.layers li{display:flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid rgba(255,255,255,.22);border-radius:999px;font-size:14px;color:rgba(255,255,255,.55);transition:color .6s,border-color .6s,background .6s}
+.layers li i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.3);transition:background .6s,box-shadow .6s}
+.layers li.on{color:#fff;border-color:rgba(86,197,255,.7);background:rgba(86,197,255,.12)}
+.layers li.on i{background:var(--teal-glow);box-shadow:0 0 10px var(--teal-glow)}
+.layers li[data-layer="2"].on i{background:#ffb547;box-shadow:0 0 10px #ffb547}
+@media (max-width:900px){.hero.city::after{background:linear-gradient(to top,rgba(7,17,28,.92) 0%,rgba(7,17,28,.6) 55%,rgba(7,17,28,.2) 100%)}.hero.city{align-items:flex-end;padding-bottom:40px}}
+@media (min-width:1300px){.city-copy{max-width:clamp(620px,38vw,900px)}.city-copy .kicker{font-size:clamp(13px,.75vw,17px)}.layers li{font-size:clamp(14px,.8vw,18px)}}
