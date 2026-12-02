@@ -243,7 +243,7 @@ button{font-family:inherit}
 .crumbs a:hover{border-bottom-color:#fff}
 .phead .sub{margin-top:8px;font-size:clamp(18px,1.7vw,22px);font-weight:700;color:var(--teal-glow)}
 .phead h1{font-size:clamp(30px,3.6vw,46px);font-weight:800;max-width:19em;line-height:1.35}
-.phead p.lead{margin-top:14px;font-size:17px;line-height:1.85;color:rgba(255,255,255,.9);max-width:40em;text-wrap:balance}
+.phead p.lead{margin-top:16px;font-size:clamp(18px,1.6vw,22px);line-height:1.8;color:rgba(255,255,255,.92);max-width:36em;text-wrap:balance}
 .phead .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .cols{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:56px;align-items:start}
 .cols h2{font-size:25px;margin-bottom:14px}
@@ -331,7 +331,7 @@ button{font-family:inherit}
 .three li{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline}
 .three li:first-child{border-top:3px solid var(--sand)}
 .three b{font-size:22px;font-weight:800;color:var(--teal)}
-.about-story{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(360px,.95fr);gap:56px;align-items:center}
+.about-story{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(360px,.95fr);gap:56px;align-items:start}
 .about-intro h2{font-size:clamp(28px,3.2vw,42px);margin:10px 0 22px}
 .about-intro .eyebrow{margin:0}
 .about-photo{margin:0;border-radius:18px;overflow:hidden;box-shadow:0 26px 60px rgba(0,40,70,.18);background:var(--night)}
