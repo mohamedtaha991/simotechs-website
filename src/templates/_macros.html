@@ -23,10 +23,17 @@
 <a class="tile" href="{{ root }}{{ href }}">{{ pic(img) }}<span class="cap">{% if chip %}<span class="chip">{{ chip }}</span>{% endif %}{% if title %}<h3>{{ title }}</h3>{% endif %}{% if text %}<p>{{ text }}</p>{% endif %}</span></a>
 {% endmacro %}
 
-{# فسيفساء المسارات الخمسة. show_count: يعرض عدد الخدمات بدل وصف المسار القصير #}
-{% macro tracks_mosaic(show_count=false) %}
-<div class="mosaic">
-  {% for t in tracks %}{{ tile("services/" ~ t.slug ~ "/", t.slug, t.name, t.card, (ui.n_services|format(t.services|length)) if show_count else site.track_labels[t.slug]) }}{% endfor %}
+{# بطاقات الفئات الثلاث (من site.categories). الفئة ذات المسار الواحد تفتح صفحته مباشرة #}
+{% macro categories_tiles() %}
+<div class="tiles3">
+  {% for c in categories %}{{ tile(c.href, c.slug, c.name, c.card) }}{% endfor %}
+</div>
+{% endmacro %}
+
+{# مسارات فئة واحدة كبطاقات، مع عدد خدمات كل مسار #}
+{% macro category_tracks(c) %}
+<div class="cat-tracks" style="--n:{{ [c["items"]|length, 4]|min }}">
+  {% for t in c["items"] %}{{ tile("services/" ~ t.slug ~ "/", t.slug, t.name, t.card, ui.n_services|format(t.services|length)) }}{% endfor %}
 </div>
 {% endmacro %}
 

@@ -1,5 +1,20 @@
 [
   {
+    "question": "How can our staff ask our documents and systems questions in Arabic?",
+    "answer": "Enterprise Generative AI",
+    "track": "ai-solutions"
+  },
+  {
+    "question": "Can we extract features from imagery, or predict spatial patterns?",
+    "answer": "Geospatial AI (GeoAI)",
+    "track": "geoai"
+  },
+  {
+    "question": "How do we turn our processes into digital applications?",
+    "answer": "Enterprise Application Development",
+    "track": "enterprise-apps"
+  },
+  {
     "question": "Is our spatial data reliable?",
     "answer": "Enterprise Geospatial Data",
     "track": "geospatial-data"
@@ -18,10 +33,5 @@
     "question": "What has changed on the ground?",
     "answer": "Remote Sensing",
     "track": "remote-sensing"
-  },
-  {
-    "question": "Can the work be automated, or outcomes predicted?",
-    "answer": "AI and Advanced Analytics",
-    "track": "geoai"
   }
 ]

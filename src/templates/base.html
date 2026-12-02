@@ -8,9 +8,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{% block title %}{{ site.full_name }}{% endblock %}</title>
 <meta name="description" content="{% block description %}{{ site.description }}{% endblock %}">
-{% for code in langs %}<link rel="alternate" hreflang="{{ code }}" href="{{ base_url }}{{ code }}/{{ page_path }}">
+{% block alternates %}{% for code in langs %}<link rel="alternate" hreflang="{{ code }}" href="{{ base_url }}{{ code }}/{{ page_path }}">
 {% endfor %}
 <link rel="alternate" hreflang="x-default" href="{{ base_url }}{{ langs[0] }}/{{ page_path }}">
+{% endblock %}
+{% block head %}{% endblock %}
 <link rel="icon" type="image/svg+xml" href="{{ assets }}img/logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,10 +31,13 @@
 
       <div class="item"><button type="button" aria-expanded="false" aria-controls="mm-services"{% if nav == "services" %} aria-current="page"{% endif %}>{{ ui.nav.services }}{{ m.chev() }}</button>
         <div class="mega" id="mm-services"><div class="wrap">
-          {# الخدمات الخمس فقط في شبكة واحدة #}
-          <div class="svc-menu"><ul>
-            {% for t in tracks %}<li><a href="{{ root }}services/{{ t.slug }}/"><b>{{ t.short }}</b><span>{{ t.title }}</span></a></li>{% endfor %}
-          </ul><a class="all" href="{{ root }}services/">{{ ui.nav.all_services }}</a></div>
+          {# عمود لكل فئة من الفئات الثلاث بمساراتها، ثم رابط كل الخدمات #}
+          {% for c in categories %}
+          <div><h2>{{ c.name }}</h2><ul>
+            {% for t in c["items"] %}<li><a href="{{ root }}services/{{ t.slug }}/"><b>{{ t.short }}</b><span>{{ t.title }}</span></a></li>{% endfor %}
+          </ul></div>
+          {% endfor %}
+          <div><a class="all" href="{{ root }}services/">{{ ui.nav.all_services }}</a></div>
         </div></div>
       </div>
 

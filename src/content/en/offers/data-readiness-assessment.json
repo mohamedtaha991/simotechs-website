@@ -1,12 +1,13 @@
 {
-  "name": "Spatial Data Readiness and Quality Assessment",
+  "name": "Data Readiness and Quality Assessment",
   "short": "Data readiness and quality assessment",
-  "seo_title": "Spatial Data Readiness and Quality Assessment | Spatial Intelligence",
+  "seo_title": "Data Readiness and Quality Assessment for AI and Platforms | Spatial Intelligence",
   "title": "Before you build on your data, know its condition",
   "intro": "Many platform, dashboard, and AI projects run into problems because of data quality. This assessment measures the quality of your data with a documented methodology and tells you where to focus improvement effort first.",
-  "card": "Know where your spatial data stands: accuracy, completeness, consistency, and currency, with a prioritized improvement plan.",
+  "card": "Know where your data stands before AI or new platforms: accuracy, completeness, consistency, and currency, with a prioritized improvement plan.",
   "fit_title": "This is for you if",
   "fit": [
+    "You are planning an AI assistant or model that relies on your data and documents.",
     "You are preparing to launch an e-service or platform that depends on spatial data.",
     "You are about to migrate your data to a new system.",
     "You keep hearing complaints about errors or conflicts between layers."

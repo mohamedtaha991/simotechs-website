@@ -3,9 +3,9 @@
   "tagline": "للتقنيات الحديثة",
   "full_name": "شركة الذكاء المكاني للتقنيات الحديثة",
   "legal_form": "شركة ذات مسؤولية محدودة",
-  "description": "نساعد الجهات الحكومية والشركات في السعودية على حوكمة بياناتها الجيومكانية وتحليلها وتحويلها إلى تطبيقات ولوحات تدعم القرار.",
-  "footer_about": "شركة سعودية متخصصة في الذكاء المكاني، تحوّل البيانات الجيومكانية إلى معلومات وحلول رقمية تدعم التخطيط والإدارة واتخاذ القرار.",
-  "slogan": "حلول جيومكانية للتخطيط واتخاذ القرار",
+  "description": "نساعد الجهات الحكومية والشركات في السعودية على تحويل بياناتها إلى قرار، عبر تطبيقات الذكاء الاصطناعي والحلول المؤسسية والخدمات الجيومكانية.",
+  "footer_about": "شركة سعودية تقدّم تطبيقات الذكاء الاصطناعي والحلول المؤسسية والخدمات الجيومكانية التي تدعم التخطيط والإدارة واتخاذ القرار.",
+  "slogan": "ذكاء اصطناعي وحلول رقمية للتخطيط واتخاذ القرار",
   "email": "info@simotechs.com",
   "phone": "0543220558",
   "phone_intl": "+966543220558",
@@ -44,16 +44,38 @@
     }
   ],
   "tracks_order": [
+    "ai-solutions",
+    "geoai",
+    "enterprise-apps",
     "geospatial-data",
     "consulting",
     "gis-solutions",
-    "remote-sensing",
-    "geoai"
+    "remote-sensing"
+  ],
+  "categories": [
+    {
+      "slug": "ai",
+      "name": "تطبيقات الذكاء الاصطناعي",
+      "card": "مساعدات معرفية بتقنية RAG، ووكلاء ذكيون، ومعالجة مستندات بالنماذج اللغوية، وGeoAI للصور والخرائط، على بيانات جهتك وبمعايير جودة معلنة.",
+      "tracks": ["ai-solutions", "geoai"]
+    },
+    {
+      "slug": "enterprise",
+      "name": "الحلول المؤسسية",
+      "card": "تطبيقات ويب وجوال وأنظمة داخلية مصممة حول إجراءات جهتك ومتكاملة مع أنظمتها.",
+      "tracks": ["enterprise-apps"]
+    },
+    {
+      "slug": "spatial",
+      "name": "الخدمات الجيومكانية",
+      "card": "بيانات جيومكانية موثوقة، واستشارات، ونظم معلومات جغرافية، واستشعار عن بعد يحوّل المكان إلى قرار.",
+      "tracks": ["geospatial-data", "consulting", "gis-solutions", "remote-sensing"]
+    }
   ],
   "offers_order": [
+    "spatial-prototype",
     "data-readiness-assessment",
-    "data-strategy-governance",
-    "spatial-prototype"
+    "data-strategy-governance"
   ],
   "sectors": [
     "التخطيط الحضري",
@@ -71,9 +93,12 @@
     "consulting": "consulting",
     "remote-sensing": "satellite",
     "geoai": "geoai-lab",
+    "spatial": "cat-spatial",
+    "ai": "cat-ai",
+    "enterprise": "cat-enterprise",
     "data-readiness-assessment": "detect",
     "data-strategy-governance": "blueprint",
-    "spatial-prototype": "city",
+    "spatial-prototype": "ai-solutions",
     "about": "team",
     "services": "network",
     "industries": "sectors",
@@ -86,6 +111,8 @@
     "consulting": "قبل الاستثمار",
     "gis-solutions": "التفعيل",
     "remote-sensing": "الرصد",
-    "geoai": "الاستخلاص"
+    "geoai": "الاستخلاص",
+    "ai-solutions": "الأتمتة",
+    "enterprise-apps": "البناء"
   }
 }

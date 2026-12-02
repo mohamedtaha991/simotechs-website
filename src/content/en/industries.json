@@ -2,21 +2,21 @@
   {
     "sector": "Municipalities",
     "group": "gov",
-    "challenge": "Scattered service requests, uneven asset data, and constant field follow-up",
+    "challenge": "High volumes of service requests and inquiries, uneven asset data, and constant field follow-up",
     "start": [
+      "AI assistant for answering customer inquiries",
       "Spatial request portal",
-      "Neighborhood-level reports dashboard",
-      "Service distribution analysis"
+      "Neighborhood-level reports dashboard"
     ]
   },
   {
     "sector": "Digital transformation",
     "group": "gov",
-    "challenge": "Many entities and sources, with weak interoperability",
+    "challenge": "Many paper-based processes, many entities and sources, and weak interoperability",
     "start": [
-      "Spatial data governance framework",
+      "AI-powered process automation",
       "Shared data platform",
-      "Alignment with national standards"
+      "Data governance framework"
     ]
   },
   {
@@ -24,8 +24,8 @@
     "group": "urban",
     "challenge": "Fragmented, outdated urban data, and difficulty measuring the impact of decisions",
     "start": [
+      "Urban sprawl monitoring with GeoAI models",
       "Land suitability analysis",
-      "Urban sprawl monitoring",
       "Density scenarios"
     ]
   },
@@ -34,28 +34,28 @@
     "group": "urban",
     "challenge": "Dispersed assets, incomplete network data, and unclear maintenance priorities",
     "start": [
-      "Asset data quality assessment",
-      "Network modeling",
+      "Failure prediction with machine learning",
+      "Field app for maintenance teams",
       "Linking GIS to maintenance systems"
     ]
   },
   {
     "sector": "Real estate and land management",
     "group": "urban",
-    "challenge": "Duplicate or conflicting land records, and manual site evaluation",
+    "challenge": "Duplicate or conflicting land records, and manual review of title deeds and contracts",
     "start": [
-      "Development site selection",
-      "Land-use conflict review",
-      "Unified land database"
+      "Automated data extraction from deeds and contracts",
+      "Unified land database",
+      "Development site selection"
     ]
   },
   {
     "sector": "Transport and logistics",
     "group": "urban",
-    "challenge": "Multiple mobility data sources, and the need to optimize routes and coverage",
+    "challenge": "Multiple mobility data sources, and the need to forecast demand and optimize routes and coverage",
     "start": [
+      "Demand forecasting with machine learning",
       "Service area and accessibility analysis",
-      "Hub locations",
       "Spatial operations dashboards"
     ]
   },
@@ -64,7 +64,7 @@
     "group": "env",
     "challenge": "The need for wide-area, recurring monitoring, and poorly documented methodologies",
     "start": [
-      "Vegetation cover monitoring",
+      "Vegetation cover monitoring with GeoAI models",
       "Recurring environmental indicators",
       "Natural hazard analysis"
     ]
@@ -72,11 +72,11 @@
   {
     "sector": "Energy and mining",
     "group": "env",
-    "challenge": "Vast, remote sites, and data scattered across departments",
+    "challenge": "Vast, remote sites, with operational knowledge and data scattered across departments",
     "start": [
-      "Unified data warehouse",
+      "Knowledge assistant for operating and safety manuals",
       "Change monitoring around facilities",
-      "Spatial asset dashboard"
+      "Unified data warehouse"
     ]
   },
   {
@@ -84,7 +84,7 @@
     "group": "env",
     "challenge": "Monitoring agricultural and water use at scale",
     "start": [
-      "Agricultural land classification",
+      "Agricultural land classification with GeoAI models",
       "Vegetation cover analysis",
       "Water stress modeling"
     ]
@@ -92,41 +92,41 @@
   {
     "sector": "Tourism and regional development",
     "group": "biz",
-    "challenge": "Analyzing the regional distribution of destinations and services",
+    "challenge": "Serving visitors in many languages, and analyzing the regional distribution of destinations and services",
     "start": [
+      "Multilingual AI assistant for visitors",
       "Destination accessibility",
-      "Regional indicators dashboard",
-      "Site suitability"
+      "Regional indicators dashboard"
     ]
   },
   {
     "sector": "Telecommunications",
     "group": "biz",
-    "challenge": "Rollout planning and spatial demand analysis",
+    "challenge": "High volumes of customer requests, rollout planning, and spatial demand analysis",
     "start": [
+      "AI agent for triaging customer requests",
       "Coverage gap analysis",
-      "Automated data updates",
-      "APIs"
+      "Automated data updates"
     ]
   },
   {
     "sector": "Security, safety and emergency management",
     "group": "gov",
-    "challenge": "A shared spatial picture across multiple entities, with sensitive data",
+    "challenge": "A shared picture across multiple entities and fast field reporting, with sensitive data",
     "start": [
+      "Offline-capable field reporting app",
       "Operational spatial dashboard",
-      "Access policies for sensitive layers",
       "Secure data exchange"
     ]
   },
   {
     "sector": "Large enterprises",
     "group": "biz",
-    "challenge": "Untapped spatial data, and location decisions based on intuition",
+    "challenge": "Manual internal processes, knowledge scattered across documents, and location decisions based on intuition",
     "start": [
-      "Branch location analysis",
-      "Spatial operations dashboards",
-      "Integrating GIS with enterprise systems"
+      "Internal RAG knowledge assistant",
+      "Internal workflow systems",
+      "Branch location analysis"
     ]
   }
 ]
