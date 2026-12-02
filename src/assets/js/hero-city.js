@@ -7,7 +7,8 @@
   const canvas = document.getElementById("cityCanvas");
   if (!host || !canvas) return;
   const chips = [...host.querySelectorAll(".layers li")];
-  const allOn = () => chips.forEach((c) => c.classList.add("on"));
+  // بدون WebGL: تظهر الصورة الاحتياطية (مخفية افتراضيًا حتى لا تومض قبل الخريطة) وتُفعَّل كل الطبقات
+  const allOn = () => { host.classList.add("nogl"); chips.forEach((c) => c.classList.add("on")); };
   if (!window.THREE) { allOn(); return; }
   const T = window.THREE;
 

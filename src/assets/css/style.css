@@ -642,7 +642,8 @@ html[lang="en"] .gov .c{font-size:23px;font-weight:700}
 /* هيرو المدينة: خريطة ثلاثية الأبعاد على عرض الشاشة، والنص على جهة البداية */
 .hero.city{display:flex;align-items:center;background:#07111c}
 .hero.city .fallback,.hero.city canvas{position:absolute;inset:0;width:100%;height:100%}
-.hero.city .fallback{object-fit:cover;opacity:.55}
+.hero.city .fallback{object-fit:cover;opacity:.55;display:none}
+.hero.city.nogl .fallback{display:block}
 .hero.city canvas{display:block;opacity:0;transition:opacity 1.2s ease}
 .hero.city.live canvas{opacity:1}
 .hero.city.live .fallback{opacity:0;transition:opacity 1.2s ease}

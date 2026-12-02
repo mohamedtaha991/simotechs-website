@@ -8,7 +8,7 @@
    الطرق ثم المباني ثم الكثافة. صورة الفئة الجيومكانية خلفية احتياطية إن لم يتوفر WebGL. النصوص في ui.index.city #}
 {% set c = p.city %}
 <section class="hero city" id="city">
-  {{ m.pic("spatial", cls="fallback", lazy=false) }}
+  {{ m.pic("spatial", cls="fallback") }}
   <canvas id="cityCanvas" role="img" aria-label="{{ c.canvas_aria }}"></canvas>
   <div class="wrap">
     <div class="city-copy">
