@@ -72,6 +72,16 @@
     "title": "Spatial Intelligence for Modern Technologies | AI, Enterprise and Geospatial Solutions in Saudi Arabia",
     "hero": ["AI that works on your data", "for government and business"],
     "lead": "RAG knowledge assistants, AI agents, and GeoAI models; enterprise applications that turn your processes into digital workflows; and geospatial services that understand place and support decisions.",
+    "city": {
+      "kicker": "Riyadh · 24.7136° N · 46.6753° E",
+      "title": "We turn place into decisions",
+      "lead": "We read your city layer by layer: roads, buildings, and density, and use AI to turn them into clear answers for the people who plan and decide.",
+      "cta": "Start with a data readiness assessment",
+      "cta2": "Explore our services",
+      "layers_aria": "Map layers",
+      "layers": ["Road network", "Buildings", "Density"],
+      "canvas_aria": "Animated 3D map of Riyadh showing roads, then buildings, then density"
+    },
     "cta": "Explore our services",
     "slide_cta": "Learn more",
     "slides_role": "slideshow",
