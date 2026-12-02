@@ -35,9 +35,14 @@ def load_content(content):
     """يقرأ نصوص لغة واحدة من مجلدها (src/content للعربية، src/content/en للإنجليزية)."""
     site = load(content / "site.json")
     tracks, services = [], {}
+    hidden_tracks = set()
     for slug in site["tracks_order"]:
         t = load(content / "tracks" / f"{slug}.json")
         t["slug"] = slug
+        # مسار عليه "hidden": true لا تُبنى صفحاته ولا يظهر في أي قائمة أو رابط، ويبقى ملفه لإعادته لاحقًا بحذف العلامة
+        if t.get("hidden"):
+            hidden_tracks.add(slug)
+            continue
         # تجميع خدمات المسار حسب «group» مع الحفاظ على ترتيب الملف
         t["groups"] = []
         for s in t["services"]:
@@ -62,12 +67,25 @@ def load_content(content):
                 page.update(slug=s["page"], track=slug, desc=s["desc"], group=s["group"])
                 services[s["page"]] = page
         tracks.append(t)
+    # الفئات الثلاث: كل فئة تجمع مسارات، وكل مسار في فئة واحدة فقط
+    by_slug = {t["slug"]: t for t in tracks}
+    for c in site["categories"]:
+        c["tracks"] = [x for x in c["tracks"] if x not in hidden_tracks]
+    site["categories"] = [c for c in site["categories"] if c["tracks"]]
+    grouped = [s for c in site["categories"] for s in c["tracks"]]
+    if sorted(grouped) != sorted(by_slug):
+        sys.exit(f"خطأ في الفئات ({content}): كل مسار يجب أن يكون في فئة واحدة بالضبط. الموجود: {grouped}")
+    for c in site["categories"]:
+        c["items"] = [by_slug[s] for s in c["tracks"]]
+        # فئة بمسار واحد تفتح صفحته مباشرة، وغيرها يفتح قسمها في صفحة الخدمات
+        c["href"] = f"services/{c['tracks'][0]}/" if len(c["tracks"]) == 1 else f"services/#{c['slug']}"
     offers = []
     for slug in site["offers_order"]:
         o = load(content / "offers" / f"{slug}.json")
         o["slug"] = slug
         offers.append(o)
     extra = {name: load(content / f"{name}.json") for name in ("industries", "industry_groups", "values", "where", "privacy", "ui")}
+    extra["where"] = [w for w in extra["where"] if w["track"] not in hidden_tracks]
     # كل قطاع يتبع مجموعة معرّفة في industry_groups.json، وكل مجموعة فيها قطاع واحد على الأقل
     gids = {g["id"] for g in extra["industry_groups"]}
     used = {r["group"] for r in extra["industries"]}
@@ -83,7 +101,7 @@ def build_lang(lang, direction, content, write):
     other, other_content = next((code, c) for code, _, c in LANGS if code != lang)
     env = Environment(loader=FileSystemLoader([SRC / "templates", SRC / "pages"]), autoescape=True,
                       undefined=StrictUndefined, trim_blocks=True, lstrip_blocks=True)
-    env.globals.update(site=site, tracks=tracks, offers=offers, lang=lang, dir=direction, langs=langs, base_url=BASE_URL,
+    env.globals.update(site=site, tracks=tracks, categories=site["categories"], offers=offers, lang=lang, dir=direction, langs=langs, base_url=BASE_URL,
                        alt_lang=other, alt_name=load(other_content / "ui.json")["lang_name"], **extra)
     # رقم إصدار لكل ملف ثابت (من محتواه) يُلحق برابطه، فيجلب المتصفح النسخة الجديدة بعد كل تعديل
     env.globals["ver"] = lambda rel: hashlib.md5((SRC / "assets" / rel).read_bytes()).hexdigest()[:8]
@@ -127,8 +145,16 @@ def build_lang(lang, direction, content, write):
             render("service.html", f"services/{t['slug']}/{s['page']}/index.html", nav="services", t=t, s=services[s["page"]], related=related)
     for o in offers:
         render("offer.html", f"offers/{o['slug']}/index.html", nav="services", o=o)
+    # صفحة 404: روابطها مطلقة لأنها تُعرض على أي رابط غير موجود مهما كان عمقه. لا تدخل في rels ولا في خريطة الموقع.
+    write(f"{lang}/404.html", env.get_template("404.html").render(root=f"/{lang}/", home=f"/{lang}/", assets="/assets/", nav="",
+                                                              page_path="", alt_href=f"/{other}/"))
     print(f"  dist/{lang}/: {len(rels)} صفحة  ({len(tracks)} مسارات، {len(services)} خدمة، {len(offers)} عروض)")
-    return site, rels
+    # صفحات لم تُعتمد للنشر بعد لا تدخل خريطة الموقع: مسار عليه internal_preview، وسياسة الخصوصية ما دامت عليها ملاحظة المسودة.
+    # تدخل تلقائيًا عند حذف العلامة.
+    hidden = [f"services/{t['slug']}/" for t in tracks if t.get("internal_preview")]
+    if extra["ui"]["privacy_page"].get("note"):
+        hidden.append("privacy/")
+    return site, rels, hidden
 
 
 def main():
@@ -154,8 +180,33 @@ def main():
                         f'<meta http-equiv="refresh" content="0; url={LANG}/">\n<link rel="canonical" href="{LANG}/">\n'
                         f'<a href="{LANG}/">{site["full_name"]}</a>\n</html>\n')
 
-    # Netlify: الجذر يذهب مباشرة إلى النسخة العربية
-    write("_redirects", f"/  /{LANG}/  301!\n")
+    # GitHub Pages يعرض /404.html في الجذر لأي رابط غير موجود: نسخة الصفحة العربية، وسكربت صغير ينقل روابط
+    # اللغات الأخرى (مثل /en/...) إلى صفحة 404 بلغتها
+    others = [c for c in built if c != LANG]
+    nf = (DIST / LANG / "404.html").read_text(encoding="utf-8")
+    js = ("<script>(function(){var p=location.pathname;" + "".join(
+        f'if(p.indexOf("/{c}/")===0||p==="/{c}"){{location.replace("/{c}/404.html");return}}' for c in others) + "})();</script>\n")
+    write("404.html", nf.replace("<head>\n", "<head>\n" + js, 1))
+
+    # Netlify (إن نُشر الموقع عليها): الجذر يذهب مباشرة إلى النسخة العربية، وأي رابط غير موجود يعرض صفحة 404 بلغة مساره.
+    # GitHub Pages يتجاهل هذا الملف.
+    # (القواعد بلا «!» لا تُطبَّق إلا إن لم يوجد ملف، والأخيرة لما خارج مجلدات اللغات)
+    write("_redirects", f"/  /{LANG}/  301!\n" + "".join(f"/{c}/*  /{c}/404.html  404\n" for c in built) + f"/*  /{LANG}/404.html  404\n")
+
+    # خريطة الموقع: كل صفحة بلغتيها، مع روابط hreflang بين النسختين
+    urls = []
+    hidden = {h for c in built for h in built[c][2]}
+    for rel in built[LANG][1]:
+        path = rel[: -len("index.html")]
+        if any(path.startswith(h) for h in hidden):
+            continue
+        alts = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{c}" href="{BASE_URL}{c}/{path}"/>' for c in built)
+        alts += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{BASE_URL}{LANG}/{path}"/>'
+        urls += [f"  <url>\n    <loc>{BASE_URL}{c}/{path}</loc>{alts}\n  </url>\n" for c in built]
+    write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
+                         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+                         + "".join(urls) + "</urlset>\n")
+    write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {BASE_URL}sitemap.xml\n")
 
     # الملفات الثابتة
     for f in (SRC / "assets").rglob("*"):
@@ -173,7 +224,7 @@ def main():
         except OSError:
             print(f"تنبيه: ملف قديم لم يُحذف: {f.relative_to(ROOT)}")
 
-    pages = sum(1 for f in written if f.suffix == ".html") - 1
+    pages = sum(1 for f in written if f.suffix == ".html" and f.name != "404.html") - 1
     print(f"تم البناء: {pages} صفحة بلغتين في {', '.join(f'dist/{c}/' for c in built)}")
     print(f"للمعاينة افتح: {DIST / 'index.html'}")
 

@@ -1,0 +1,98 @@
+{
+  "name": "Enterprise Application Development",
+  "short": "Enterprise Applications",
+  "seo_title": "Enterprise Application, System and Portal Development | Spatial Intelligence",
+  "title": "Applications built around the way you work",
+  "intro": "We design and develop web and mobile applications, service portals, and internal systems that turn your organization's processes into clear digital workflows, and connect them to the systems you already run through secure APIs. We work in short development cycles in which your team sees results every two weeks, and deliver a tested, documented, scalable application, with knowledge transfer and support after launch.",
+  "card": "Modern web and mobile apps, portals, and internal systems, integrated with your systems and built to scale.",
+  "internal_preview": false,
+  "benefits": [
+    "Digital processes instead of paper and spreadsheets",
+    "One trusted source of data",
+    "A better experience for staff and customers"
+  ],
+  "outputs": [
+    "Requirements analysis and experience design",
+    "A tested, production-ready application",
+    "Integration APIs and technical documentation",
+    "Training and post-launch support"
+  ],
+  "examples": [
+    "An online portal for submitting and tracking requests",
+    "An offline-capable mobile app for field teams",
+    "An internal system for managing assets and contracts"
+  ],
+  "services": [
+    {
+      "name": "Business analysis and solution design",
+      "desc": "We document current processes and redesign them digitally, turning them into requirements, user stories, and a clear technical architecture before building.",
+      "page": null,
+      "group": null
+    },
+    {
+      "name": "User experience and interface design (UX/UI)",
+      "desc": "Interactive prototypes tested with users before coding, and Arabic and English interfaces that meet accessibility standards and your brand identity.",
+      "page": null,
+      "group": null
+    },
+    {
+      "name": "Web application and portal development",
+      "desc": "Service portals and enterprise web systems built with modern technologies, on a scalable architecture with high performance and security built in from the design.",
+      "page": null,
+      "group": null
+    },
+    {
+      "name": "Mobile application development",
+      "desc": "Cross-platform iOS and Android apps for staff and customers, supporting field work and offline use.",
+      "page": null,
+      "group": null
+    },
+    {
+      "name": "Process and workflow management systems",
+      "desc": "Systems for managing requests, assets, contracts, and tasks, with approval workflows, permissions, notifications, and reports.",
+      "page": null,
+      "group": null
+    },
+    {
+      "name": "System integration and APIs",
+      "desc": "We connect applications to ERP and CRM systems and to government platforms such as Nafath through documented, secure APIs.",
+      "page": null,
+      "group": null
+    },
+    {
+      "name": "AI-powered applications",
+      "desc": "We add intelligent capabilities to the application, such as semantic search, a built-in assistant, and automatic data extraction from attachments.",
+      "page": null,
+      "group": null
+    },
+    {
+      "name": "Cloud infrastructure, DevOps, and ongoing support",
+      "desc": "Automated deployment through CI/CD pipelines to the cloud or your servers, with monitoring, maintenance, and continuous improvement under clear service-level agreements.",
+      "page": null,
+      "group": null
+    }
+  ],
+  "side": "side-apps",
+  "side_caption": "",
+  "article": "## Definition\nEnterprise applications are software systems built to serve a particular organization's processes: a portal where customers submit and track their requests, a mobile app used by field teams, or an internal system that manages assets, contracts, and approval workflows. They differ from off-the-shelf software in that they are designed around the way the organization works and integrate with its existing systems, rather than imposing a new way of working.\n\n## Types of applications\nWe build four main types: online service portals for customers; internal systems for managing processes and workflows; mobile apps for staff, field teams, and customers; and dashboards that show indicators directly from these systems' data. These types are often combined in a single solution that shares one database and one set of permissions.\n\n## Methodology\nWe start with business analysis: we sit with users and map the process as it is today and as it should be digitally. We then design interactive prototypes of the interfaces and test them with users before writing code. We develop using an Agile approach in short cycles, each ending with a working increment reviewed by your team. We use a scalable architecture and documented APIs, apply automated testing and continuous delivery pipelines (CI/CD), and review security at every stage rather than at the end.\n\n## A brief history\nIn 2001, the Agile Manifesto moved software development away from long, rigid plans toward short cycles that adapt to user feedback. In 2008, the iPhone App Store launched, followed by Android's store, and mobile became a primary channel for services. As cloud computing and APIs spread, it became possible to build systems that integrate with one another and scale on demand, paving the way for the broad digital transformation of government services in the Kingdom.\n\n## Impact on the work\nAn enterprise application turns a process scattered across paper, messages, and spreadsheets into a single digital workflow with clear stages, so everyone knows where a request stands and who owns it. Data comes together in one trusted source from which performance can be measured, errors from repeated data entry fall, and customers get faster service and a clearer experience.\n\n## Security and quality\nWe build security in from the design: fine-grained permissions for each role, data encryption, logging of every operation, and integration with single sign-on. We follow the controls of the National Cybersecurity Authority and personal data protection requirements, deliver each application with its technical documentation and source code, and host it in the cloud or on your servers according to how its data is classified.\n\n## Why it matters\nA successful application is not the one with the most features, but the one people actually use because it shortens their work. That is why we start from the process and the user, build in stages in which your team sees value early, and design the solution to grow with the organization rather than be replaced in a few years.",
+  "cases": [
+    {
+      "title": "An online portal for submitting and tracking requests",
+      "challenge": "Requests received by email and in person, with customers only able to learn their status by phoning.",
+      "approach": "A bilingual web portal with single sign-on where customers submit requests and attachments, and requests move internally through a defined approval workflow with notifications at each stage.",
+      "result": "Every request's status visible to customers and staff, fewer follow-up calls, and measurable turnaround times."
+    },
+    {
+      "title": "A mobile app for field teams",
+      "challenge": "Field teams recording observations on paper, typed in later at the office with delays and errors.",
+      "approach": "An offline-capable mobile app that captures photos and location and fills in forms on site, then syncs data automatically with the central system when a connection is available.",
+      "result": "Data arriving the same day with photos and coordinates, and no more double entry."
+    },
+    {
+      "title": "An internal system for managing assets and contracts",
+      "challenge": "Asset and contract data spread across many spreadsheets, with renewal dates catching management by surprise.",
+      "approach": "A unified asset and contract register with permissions per department, automatic alerts before contract expiry and maintenance dates, a dashboard for senior management, and integration with the finance system.",
+      "result": "One trusted source, renewals on time, and ready-made reports instead of manual compilation."
+    }
+  ]
+}

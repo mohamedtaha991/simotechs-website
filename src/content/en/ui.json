@@ -69,20 +69,21 @@
     "core": ["Geospatial", "Governance"]
   },
   "index": {
-    "title": "Spatial Intelligence for Modern Technologies | Geospatial Data, Analytics and GIS in Saudi Arabia",
-    "hero": ["Integrated geospatial solutions", "for government and business"],
-    "lead": "We provide geospatial data services, spatial analysis, GIS, remote sensing, and AI to support planning and decision-making.",
+    "title": "Spatial Intelligence for Modern Technologies | AI, Enterprise and Geospatial Solutions in Saudi Arabia",
+    "hero": ["AI that works on your data", "for government and business"],
+    "lead": "RAG knowledge assistants, AI agents, and GeoAI models; enterprise applications that turn your processes into digital workflows; and geospatial services that understand place and support decisions.",
     "cta": "Explore our services",
+    "slide_cta": "Learn more",
     "slides_role": "slideshow",
-    "slides_aria": "Our five services",
+    "slides_aria": "Our service categories",
     "pause": "Pause slideshow",
     "services_title": "Our Services",
-    "services_lead": "Five integrated tracks, each delivered on its own or combined in a single project.",
+    "services_lead": "Three integrated categories: AI Applications, Enterprise Solutions, and Geospatial Services. Each track can be delivered on its own, or several can be combined in a single project.",
     "method_eyebrow": "How we deliver",
     "method_title": "Our Methodology",
     "method_lead": "Five clear stages that take you from understanding where you stand today to a solution running in your environment and managed by your team.",
     "method": [
-      ["Assess", "We study the current state of your data and systems and pin down what you actually need."],
+      ["Assess", "We study the current state of your data, systems, and processes and pin down what you actually need."],
       ["Design", "Together we define the solution, its scope, and its acceptance criteria."],
       ["Pilot", "We build a limited-scope prototype to test the solution before rolling it out."],
       ["Scale", "We move the solution into live operation in clear stages."],
@@ -95,16 +96,16 @@
     "philo_text": "We work with our clients as partners, and every project rests on four principles:",
     "why": [
       ["target", "Achieving strategic goals", "We start by understanding the organization's goals and priorities, and align every solution we deliver with them."],
-      ["layers", "Best practices", "We apply international standards and geospatial best practices to deliver practical solutions that last and grow with the organization."],
+      ["layers", "Best practices", "We apply international standards and best practices in AI, software engineering, and geospatial work to deliver practical solutions that last and grow with the organization."],
       ["idea", "Innovative problem-solving", "We look for new approaches to each challenge and use modern technologies where they add real value."],
       ["doc", "Reliable methodology", "We work with clear, documented methodologies whose steps can be reviewed and whose results can be verified."]
     ]
   },
   "services_page": {
-    "title": "Our Services | Geospatial Data, GIS, Remote Sensing, GeoAI and Consulting",
+    "title": "Our Services | AI, Enterprise Applications and Geospatial Services",
     "head": "From reliable data to decisions",
-    "lead": "We organize our services into five integrated tracks, each delivered on its own or as part of a single project.",
-    "tracks": "The Five Tracks",
+    "lead": "We organize our services into three integrated categories, each made up of tracks that can be delivered on their own or as part of a single project.",
+    "tracks": "Our Service Categories",
     "questions": "The questions we answer",
     "questions_lead": "Each track addresses a specific question organizations face in their work.",
     "offers": "Starter Offers",
@@ -113,32 +114,34 @@
   "industries_page": {
     "title": "Industries We Serve | Spatial Intelligence",
     "head": "Industries we serve",
-    "lead": "Every sector has its own spatial questions. These are the main challenges we see, and where we can start with you.",
+    "lead": "Every sector has its own challenges in data, processes, and place. These are the main challenges we see, and where we can start with you.",
     "jump_aria": "Industry groups",
     "challenge": "Challenge",
     "start": "Where we start",
     "missing": "Don't see your sector?",
-    "missing_lead": "Tell us your spatial question, and we will suggest the right place to start."
+    "missing_lead": "Tell us the challenge you face, and we will suggest the right place to start."
   },
   "about_page": {
     "title": "About Us | Spatial Intelligence for Modern Technologies",
     "head": "About Us",
-    "lead": "A Saudi company specializing in spatial intelligence. We provide geospatial services, solutions, and products that turn data into decisions.",
+    "lead": "A Saudi modern technologies company. We provide AI applications, enterprise solutions, and geospatial services that turn data into decisions.",
     "eyebrow": "About the company",
-    "story_title": "Specialized expertise that turns place into value",
+    "story_title": "Technical expertise that turns data into value",
     "story": [
-      "Spatial Intelligence for Modern Technologies is a Saudi company based in Riyadh, specializing in the geospatial field. We combine deep expertise with innovation to deliver services, solutions, and products that help government entities and businesses understand place and make better decisions.",
-      "We work with clear methodologies and professional standards, and we build what we deliver to be reliable, scalable, and to create measurable impact."
+      "Spatial Intelligence for Modern Technologies is a Saudi company based in Riyadh that helps government entities and businesses put AI to work, build enterprise applications, and get value from their spatial data. We build knowledge assistants and AI agents that work on an organization's own data and documents, applications that turn its processes into digital workflows, and geospatial solutions that tie decisions to place.",
+      "We started in the geospatial field, where we learned that the value of any technology starts with reliable data and a clear business question. We carry that principle into every project: we choose the technology that fits the problem, not the other way round, work with clear methodologies and professional standards, and build what we deliver to be secure, scalable, and to create measurable impact."
     ],
     "photo_alt": "A specialist team discussing geospatial data and maps",
-    "vm_alt": "A city connected by data and spatial technologies",
+    "vm_alt": "A city connected by data and artificial intelligence",
+    "vision_alt": "The Riyadh skyline beneath a glowing data network, symbolizing an intelligent digital future",
+    "mission_alt": "A Saudi team working on AI solutions and digital applications",
     "vision": "Vision",
-    "vision_text": "To be a leading geospatial solutions company in the Kingdom and the region, with reliable services and products that support planning and decision-making.",
+    "vision_text": "To be a leading AI and digital transformation company in the Kingdom and the region, with reliable solutions that support planning and decision-making.",
     "mission": "Mission",
-    "mission_text": "To innovate and deliver geospatial solutions, services, and products with a high degree of professionalism, turning spatial data into knowledge and decisions that serve our clients and support development.",
+    "mission_text": "To innovate and deliver AI applications and enterprise and geospatial solutions with a high degree of professionalism, turning data into knowledge and decisions that serve our clients and support national development goals.",
     "values_eyebrow": "Our values",
     "values_title": "What we commit to in everything we deliver",
-    "close_title": "Every geospatial project has a right starting point",
+    "close_title": "Every project has a right starting point",
     "close_lead": "We get to know your needs, identify the right track, and then build the solution."
   },
   "contact_page": {
@@ -156,9 +159,9 @@
     "type": "Type of need",
     "optional": "(optional)",
     "choose": "Select",
-    "types": ["Data assessment", "Strategy and governance", "Application or dashboard", "Analysis", "Consulting or specifications", "Other"],
+    "types": ["AI assistant or agent", "Automation or document processing", "Enterprise application or system", "Dashboard", "Geospatial data or analysis", "Strategy or consulting", "Other"],
     "need": "Your need",
-    "need_ph": "Example: we want to assess the quality of our asset data before building a dashboard",
+    "need_ph": "Example: we want an assistant that answers staff questions from our regulations, or an app for tracking requests",
     "consent": ["I agree to the processing of my data to respond to my request, in line with the ", "Privacy Policy", "."],
     "send": "Send",
     "email": "Email",
@@ -175,12 +178,22 @@
     "lead": "We are committed to protecting your personal data in accordance with the Personal Data Protection Law of the Kingdom of Saudi Arabia. This policy explains what data we collect, how we use and protect it, and your rights regarding it.",
     "facts_aria": "Quick summary",
     "facts": [
-      ["We don't sell your data", "and we don't use it beyond the stated purposes."],
-      ["No tracking, no ads", "The site currently uses no tracking or analytics cookies."],
-      ["Limited retention", "We delete contact data two months after the last correspondence."],
-      ["Your rights are protected", "Request access, correction, or deletion at any time."]
+      ["Confidentiality of your data", "We safeguard your data and limit its use to the purposes set out in this policy."],
+      ["Browsing without tracking", "The site currently uses no tracking, analytics, or advertising tools."],
+      ["Limited retention", "Contact data is deleted two months after the last correspondence, unless the law requires otherwise."],
+      ["Your rights are guaranteed", "You may request access to, correction of, or deletion of your data at any time."]
     ],
     "toc": "Policy contents",
     "updated": "Last updated: 20 November 2026"
+  }
+,
+  "notfound_page": {
+    "title": "Page not found | Spatial Intelligence",
+    "code": "404",
+    "head": "We couldn't find this page",
+    "lead": "The page may have moved or been removed, or the link may be mistyped. Try one of these pages instead.",
+    "home": "Back to home",
+    "links": [["services/", "Services"], ["industries/", "Industries"], ["about/", "About us"], ["contact/", "Contact us"]],
+    "other": "الصفحة غير موجودة. انتقل إلى الموقع العربي"
   }
 }

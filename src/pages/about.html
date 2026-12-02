@@ -19,14 +19,17 @@
 </div></section>
 
 <section class="vision-mission">
-  {{ m.pic("sector-gov", cls="bg", alt=p.vm_alt) }}
+  {# الخلفية vm-bg، ولكل بطاقة صورتها: vision وmission (أوامر توليدها في tools/higgsfield-prompts.md) #}
+  {{ m.pic("vm-bg", cls="bg", alt=p.vm_alt) }}
   <div class="wrap">
     <div class="vm">
       <article>
+        {{ m.pic("vision", cls="vm-pic", alt=p.vision_alt) }}
         <h3>{{ p.vision }}</h3>
         <p>{{ p.vision_text }}</p>
       </article>
       <article>
+        {{ m.pic("mission", cls="vm-pic", alt=p.mission_alt) }}
         <h3>{{ p.mission }}</h3>
         <p>{{ p.mission_text }}</p>
       </article>

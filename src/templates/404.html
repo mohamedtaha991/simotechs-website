@@ -1,0 +1,24 @@
+{# صفحة «غير موجودة» (404). تُبنى لكل لغة في dist/<اللغة>/404.html وتُعرض لأي رابط غير موجود (قواعد _redirects في build.py).
+   روابطها مطلقة (تبدأ بـ /) لأنها قد تظهر على أي عمق في الموقع. النصوص في notfound_page داخل ui.json #}
+{% extends "base.html" %}
+{% set p = ui.notfound_page %}
+{% block title %}{{ p.title }}{% endblock %}
+{% block head %}<meta name="robots" content="noindex">{% endblock %}
+{% block alternates %}{% endblock %}
+{% block main %}
+<section class="phead">{{ m.pic("services", cls="bg", lazy=false) }}<div class="wrap">
+  <p class="nf-code" aria-hidden="true">{{ p.code }}</p>
+  <h1>{{ p.head }}</h1>
+  <p class="lead">{{ p.lead }}</p>
+</div></section>
+
+<section class="sec"><div class="wrap notfound">
+  <ul>
+    {% for href, label in p.links %}<li><a href="{{ root }}{{ href }}">{{ label }}<span aria-hidden="true">{{ ui.arrow }}</span></a></li>{% endfor %}
+  </ul>
+  <p class="actions">
+    <a class="btn" href="{{ home }}">{{ p.home }}</a>
+    <a class="btn line" href="{{ alt_href }}" hreflang="{{ alt_lang }}" lang="{{ alt_lang }}">{{ p.other }}</a>
+  </p>
+</div></section>
+{% endblock %}

@@ -5,9 +5,15 @@
 {% block main %}
 {{ m.phead(p.head, lead=p.lead, img="services") }}
 
+{# فئات الخدمات الثلاث، كل فئة بقسم له رابط مباشر (#الفئة) ومساراتها كبطاقات #}
 <section class="sec"><div class="wrap">
   <div class="center"><h2>{{ p.tracks }}</h2></div>
-  {{ m.tracks_mosaic(show_count=true) }}
+  {% for c in categories %}
+  <section class="cat" id="{{ c.slug }}">
+    <div class="sec-head"><h2>{{ c.name }}</h2><p>{{ c.card }}</p></div>
+    {{ m.category_tracks(c) }}
+  </section>
+  {% endfor %}
 </div></section>
 
 <section class="sec soft"><div class="wrap">

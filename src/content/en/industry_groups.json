@@ -2,7 +2,7 @@
   {
     "id": "gov",
     "name": "Government",
-    "desc": "Public services that touch people directly, data spread across many entities, and decisions that need a single spatial picture.",
+    "desc": "Public services that touch people directly, data spread across many entities, processes waiting to be automated, and decisions that need a single shared picture.",
     "img": "sector-gov"
   },
   {
@@ -20,7 +20,7 @@
   {
     "id": "biz",
     "name": "Business and operations",
-    "desc": "Location, coverage, and operational decisions for companies and the private sector.",
+    "desc": "Internal processes and knowledge scattered across documents, and location, coverage, and operational decisions for companies and the private sector.",
     "img": "network"
   }
 ]

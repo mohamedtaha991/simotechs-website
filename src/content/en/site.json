@@ -3,9 +3,9 @@
   "tagline": "for Modern Technologies",
   "full_name": "Spatial Intelligence for Modern Technologies Co.",
   "legal_form": "a limited liability company",
-  "description": "We help government entities and businesses in Saudi Arabia govern, analyze, and turn their geospatial data into applications and dashboards that support decisions.",
-  "footer_about": "A Saudi company specializing in spatial intelligence, turning geospatial data into information and digital solutions that support planning, management, and decision-making.",
-  "slogan": "Geospatial solutions for planning and decision-making",
+  "description": "We help government entities and businesses in Saudi Arabia turn their data into decisions, through AI applications, enterprise solutions, and geospatial services.",
+  "footer_about": "A Saudi company providing AI applications, enterprise solutions, and geospatial services that support planning, management, and decision-making.",
+  "slogan": "AI and digital solutions for planning and decision-making",
   "email": "info@simotechs.com",
   "phone": "+966 54 322 0558",
   "phone_intl": "+966543220558",
@@ -44,16 +44,38 @@
     }
   ],
   "tracks_order": [
+    "ai-solutions",
+    "geoai",
+    "enterprise-apps",
     "geospatial-data",
     "consulting",
     "gis-solutions",
-    "remote-sensing",
-    "geoai"
+    "remote-sensing"
+  ],
+  "categories": [
+    {
+      "slug": "ai",
+      "name": "AI Applications",
+      "card": "RAG knowledge assistants, AI agents, document processing with language models, and GeoAI for imagery and maps, on your data with stated quality criteria.",
+      "tracks": ["ai-solutions", "geoai"]
+    },
+    {
+      "slug": "enterprise",
+      "name": "Enterprise Solutions",
+      "card": "Web and mobile apps and internal systems designed around your processes and integrated with your systems.",
+      "tracks": ["enterprise-apps"]
+    },
+    {
+      "slug": "spatial",
+      "name": "Geospatial Services",
+      "card": "Reliable geospatial data, consulting, GIS, and remote sensing that turn place into decisions.",
+      "tracks": ["geospatial-data", "consulting", "gis-solutions", "remote-sensing"]
+    }
   ],
   "offers_order": [
+    "spatial-prototype",
     "data-readiness-assessment",
-    "data-strategy-governance",
-    "spatial-prototype"
+    "data-strategy-governance"
   ],
   "sectors": [
     "Urban planning",
@@ -71,9 +93,12 @@
     "consulting": "consulting",
     "remote-sensing": "satellite",
     "geoai": "geoai-lab",
+    "spatial": "cat-spatial",
+    "ai": "cat-ai",
+    "enterprise": "cat-enterprise",
     "data-readiness-assessment": "detect",
     "data-strategy-governance": "blueprint",
-    "spatial-prototype": "city",
+    "spatial-prototype": "ai-solutions",
     "about": "team",
     "services": "network",
     "industries": "sectors",
@@ -86,6 +111,8 @@
     "consulting": "Before you invest",
     "gis-solutions": "Activation",
     "remote-sensing": "Monitoring",
-    "geoai": "Extraction"
+    "geoai": "Extraction",
+    "ai-solutions": "Automation",
+    "enterprise-apps": "Building"
   }
 }

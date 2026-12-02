@@ -6,6 +6,7 @@
   "intro": "We extract measurable information from satellite imagery. Organizations receive recurring maps and reports covering wide areas at a lower cost than field surveys, with a documented methodology that keeps results comparable over the years.",
   "card": "Measurable information from satellite imagery, covering land cover and urban and environmental change.",
   "internal_preview": true,
+  "hidden": true,
   "benefits": [
     "Recurring, wide-area monitoring",
     "Early detection of change",
