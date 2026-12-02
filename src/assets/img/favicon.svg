@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <style>.b{stroke:#005e95}.d{fill:#0aa3ea}@media (prefers-color-scheme:dark){.b{stroke:#ffffff}.d{fill:#56c5ff}}</style>
+  <path class="b" d="M26 9H18A9 9 0 0 0 9 18V30A9 9 0 0 0 18 39H30A9 9 0 0 0 39 30V22" fill="none" stroke-width="6.5" stroke-linecap="round"/>
+  <circle class="d" cx="39" cy="9" r="6"/>
+</svg>
