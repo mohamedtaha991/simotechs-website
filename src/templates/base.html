@@ -97,9 +97,8 @@
     <div><h3>{{ ui.footer.contact }}</h3><ul>
       <li><a href="mailto:{{ site.email }}" dir="ltr">{{ site.email }}</a></li>
       <li><a href="tel:{{ site.phone_intl }}" dir="ltr">{{ site.phone }}</a></li>
-      <li>{{ site.hours }}</li>
-      <li>{{ site.city }}</li><li class="mono">{{ site.coords }}</li>
-      <li><a href="{{ root }}contact/">{{ ui.nav.contact }}</a></li>
+      {% for h in site.hours.replace("، ", "|").replace(", ", "|").split("|") %}<li>{{ h }}</li>{% endfor %}
+      <li>{{ site.city }}</li><li><span class="mono">{{ site.coords }}</span></li>
     </ul></div>
   </div>
   <div class="legal"><div class="wrap">
