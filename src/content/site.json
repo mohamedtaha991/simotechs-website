@@ -60,16 +60,16 @@
       "tracks": ["ai-solutions", "geoai"]
     },
     {
-      "slug": "enterprise",
-      "name": "الحلول المؤسسية",
-      "card": "تطبيقات ويب وجوال وأنظمة داخلية مصممة حول إجراءات جهتك ومتكاملة مع أنظمتها.",
-      "tracks": ["enterprise-apps"]
-    },
-    {
       "slug": "spatial",
       "name": "الخدمات الجيومكانية",
       "card": "بيانات جيومكانية موثوقة، واستشارات، ونظم معلومات جغرافية، واستشعار عن بعد يحوّل المكان إلى قرار.",
       "tracks": ["geospatial-data", "consulting", "gis-solutions", "remote-sensing"]
+    },
+    {
+      "slug": "enterprise",
+      "name": "الحلول المؤسسية",
+      "card": "تطبيقات ويب وجوال وأنظمة داخلية مصممة حول إجراءات جهتك ومتكاملة مع أنظمتها.",
+      "tracks": ["enterprise-apps"]
     }
   ],
   "offers_order": [
