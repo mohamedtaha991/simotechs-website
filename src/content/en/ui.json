@@ -88,7 +88,7 @@
     "slides_aria": "Our service categories",
     "pause": "Pause slideshow",
     "services_title": "Our Services",
-    "services_lead": "Three integrated categories: AI Applications, Enterprise Solutions, and Geospatial Services. Each track can be delivered on its own, or several can be combined in a single project.",
+    "services_lead": "Three integrated categories: AI Applications, Geospatial Services, and Enterprise Solutions. Each track can be delivered on its own, or several can be combined in a single project.",
     "method_eyebrow": "How we deliver",
     "method_title": "Our Methodology",
     "method_lead": "Five clear stages that take you from understanding where you stand today to a solution running in your environment and managed by your team.",
@@ -134,7 +134,7 @@
   "about_page": {
     "title": "About Us | Spatial Intelligence for Modern Technologies",
     "head": "About Us",
-    "lead": "A Saudi modern technologies company. We provide AI applications, enterprise solutions, and geospatial services that turn data into decisions.",
+    "lead": "A Saudi modern technologies company. We provide AI applications, geospatial services, and enterprise solutions that turn data into decisions.",
     "eyebrow": "About the company",
     "story_title": "Technical expertise that turns data into value",
     "story": [
