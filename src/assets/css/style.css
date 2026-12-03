@@ -662,3 +662,22 @@ html[lang="en"] .gov .c{font-size:23px;font-weight:700}
 .layers li[data-layer="2"].on i{background:#ffb547;box-shadow:0 0 10px #ffb547}
 @media (max-width:900px){.hero.city::after{background:linear-gradient(to top,rgba(7,17,28,.92) 0%,rgba(7,17,28,.6) 55%,rgba(7,17,28,.2) 100%)}.hero.city{align-items:flex-end;padding-bottom:40px}}
 @media (min-width:1300px){.city-copy{max-width:clamp(620px,38vw,900px)}.city-copy .kicker{font-size:clamp(13px,.75vw,17px)}.layers li{font-size:clamp(14px,.8vw,18px)}}
+/* المؤسس في صفحة «من نحن» */
+.founder-sec{background:var(--soft)}
+.founder{display:grid;grid-template-columns:minmax(260px,.42fr) minmax(0,1fr);gap:56px;align-items:start}
+.founder-photo{margin:0;border-radius:18px;overflow:hidden;background:var(--teal-deep);box-shadow:0 26px 60px rgba(0,40,70,.16);position:sticky;top:100px}
+.founder-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top}
+.founder-photo figcaption{padding:16px 20px;color:#fff}
+.founder-photo figcaption b{display:block;font-size:21px}
+.founder-photo figcaption span{font-size:15px;color:rgba(255,255,255,.8)}
+.founder-body h2{font-size:clamp(28px,3.2vw,42px);margin:10px 0 12px}
+.founder-lead{font-size:19px;font-weight:500;margin-bottom:16px}
+.founder-body > p{color:var(--ink-2);margin-bottom:14px}
+.founder-body h3{font-size:19px;margin:28px 0 14px}
+.founder-exp{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.founder-exp li{background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--teal);border-radius:12px;padding:16px 18px}
+.founder-exp b{display:block;font-size:16.5px;line-height:1.5}
+.founder-exp span{display:block;font-size:15px;color:var(--ink-2);line-height:1.7;margin-top:4px}
+.founder-certs{display:flex;flex-wrap:wrap;gap:8px}
+.founder-certs li{background:var(--teal-deep);color:#fff;font-size:14px;font-weight:600;padding:6px 14px;border-radius:999px}
+@media (max-width:860px){.founder{grid-template-columns:1fr;gap:30px}.founder-photo{position:static;max-width:360px}.founder-exp{grid-template-columns:1fr}}

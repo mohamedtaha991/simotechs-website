@@ -132,6 +132,44 @@
     "missing_lead": "Tell us the challenge you face, and we will suggest the right place to start."
   },
   "about_page": {
+    "founder": {
+      "eyebrow": "Leadership",
+      "title": "Founder",
+      "name": "Mohamed Taha",
+      "role": "Founder",
+      "lead": "More than 20 years in enterprise applications, digital transformation, and GIS in the Kingdom.",
+      "bio": [
+        "A software engineer at heart, he has led technical teams, managed GIS centers, and served as technical lead on government projects from assessment and design through go-live and support.",
+        "Before founding the company he worked with entities including the Ministry of Municipalities and Housing, the Ministry of Sport, the General Authority for Endowments, and the municipalities of Riyadh, Makkah, Najran, and the Eastern Region. Today he leads the company's work on bringing large language models into enterprise applications and running them inside the client's own environment."
+      ],
+      "photo_alt": "Portrait of Mohamed Taha, founder of the company",
+      "exp_title": "Selected experience before founding the company",
+      "exp": [
+        [
+          "Makkah Urban Observatory",
+          "Technical management of the observatory portal and the platform for managing and analyzing urban indicators across four observatories."
+        ],
+        [
+          "Ministry of Sport Lands Portal",
+          "Technical director of the enterprise geospatial platform from initiation to operation."
+        ],
+        [
+          "Land Inventory & Land Bank, Ministry of Housing",
+          "Geospatial solutions to locate lands, run the inventory, and manage land data."
+        ],
+        [
+          "Real Estate Assets Inventory, General Authority for Endowments",
+          "Led the team that designed and delivered a multi-city data collection system."
+        ]
+      ],
+      "cert_title": "Certifications",
+      "certs": [
+        "MCDBA",
+        "MCP .NET Development",
+        "MCP SQL Server",
+        "CompTIA Network+"
+      ]
+    },
     "title": "About Us | Spatial Intelligence for Modern Technologies",
     "head": "About Us",
     "lead": "A Saudi modern technologies company. We provide AI applications, geospatial services, and enterprise solutions that turn data into decisions.",
