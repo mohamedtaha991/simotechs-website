@@ -3,8 +3,8 @@
   "tagline": "for Modern Technologies",
   "full_name": "Spatial Intelligence for Modern Technologies Co.",
   "legal_form": "a limited liability company",
-  "description": "We help government entities and businesses in Saudi Arabia turn their data into decisions, through AI applications, geospatial services, and enterprise solutions.",
-  "footer_about": "A Saudi company providing AI applications, geospatial services, and enterprise solutions that support planning, management, and decision-making.",
+  "description": "We help government entities and businesses in Saudi Arabia turn their data into decisions, through geospatial services, AI applications, and enterprise solutions.",
+  "footer_about": "A Saudi company providing geospatial services, AI applications, and enterprise solutions that support planning, management, and decision-making.",
   "slogan": "AI and digital solutions for planning and decision-making",
   "email": "info@simotechs.com",
   "phone": "+966 54 322 0558",
@@ -44,26 +44,26 @@
     }
   ],
   "tracks_order": [
-    "ai-solutions",
-    "geoai",
-    "enterprise-apps",
     "geospatial-data",
     "consulting",
     "gis-solutions",
-    "remote-sensing"
+    "remote-sensing",
+    "ai-solutions",
+    "geoai",
+    "enterprise-apps"
   ],
   "categories": [
-    {
-      "slug": "ai",
-      "name": "AI Applications",
-      "card": "RAG knowledge assistants, AI agents, document processing with language models, and GeoAI for imagery and maps, on your data with stated quality criteria.",
-      "tracks": ["ai-solutions", "geoai"]
-    },
     {
       "slug": "spatial",
       "name": "Geospatial Services",
       "card": "Reliable geospatial data, consulting, GIS, and remote sensing that turn place into decisions.",
       "tracks": ["geospatial-data", "consulting", "gis-solutions", "remote-sensing"]
+    },
+    {
+      "slug": "ai",
+      "name": "AI Applications",
+      "card": "RAG knowledge assistants, AI agents, document processing with language models, and GeoAI for imagery and maps, on your data with stated quality criteria.",
+      "tracks": ["ai-solutions", "geoai"]
     },
     {
       "slug": "enterprise",
