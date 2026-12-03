@@ -662,7 +662,7 @@ html[lang="en"] .gov .c{font-size:23px;font-weight:700}
 .layers li[data-layer="2"].on i{background:#ffb547;box-shadow:0 0 10px #ffb547}
 @media (max-width:900px){.hero.city::after{background:linear-gradient(to top,rgba(7,17,28,.92) 0%,rgba(7,17,28,.6) 55%,rgba(7,17,28,.2) 100%)}.hero.city{align-items:flex-end;padding-bottom:40px}}
 @media (min-width:1300px){.city-copy{max-width:clamp(620px,38vw,900px)}.city-copy .kicker{font-size:clamp(13px,.75vw,17px)}.layers li{font-size:clamp(14px,.8vw,18px)}}
-/* صفحة «المؤسسون» */
+/* صفحة «القيادة» */
 .founder-sec{background:var(--soft)}
 .founder{display:grid;grid-template-columns:minmax(260px,.42fr) minmax(0,1fr);gap:56px;align-items:start}
 .founder-photo{margin:0;border-radius:18px;overflow:hidden;background:var(--teal-deep);box-shadow:0 26px 60px rgba(0,40,70,.16);position:sticky;top:100px}
@@ -679,3 +679,4 @@ html[lang="en"] .gov .c{font-size:23px;font-weight:700}
 .founder-exp b{display:block;font-size:16.5px;line-height:1.5}
 .founder-exp span{display:block;font-size:15px;color:var(--ink-2);line-height:1.7;margin-top:4px}
 @media (max-width:860px){.founder{grid-template-columns:1fr;gap:30px}.founder-photo{position:static;max-width:360px}.founder-exp{grid-template-columns:1fr}}
+.founder-sec + .founder-sec{border-top:1px solid var(--line)}
