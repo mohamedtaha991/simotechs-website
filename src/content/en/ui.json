@@ -132,6 +132,43 @@
     "missing": "Don't see your sector?",
     "missing_lead": "Tell us the challenge you face, and we will suggest the right place to start."
   },
+  "founders_page": {
+    "title": "Founders | Spatial Intelligence for Modern Technologies",
+    "head": "Founders",
+    "lead": "The experience behind the company.",
+    "people": [
+      {
+        "name": "Mohamed Taha",
+        "role": "Founder",
+        "photo": "founder",
+        "photo_alt": "Portrait of Mohamed Taha, founder of the company",
+        "lead": "More than 20 years in enterprise applications, digital transformation, and GIS in the Kingdom.",
+        "bio": [
+          "A software engineer at heart, he has led technical teams, managed GIS centers, and served as technical lead on government projects from assessment and design through go-live and support.",
+          "Before founding the company he worked with entities including the Ministry of Municipalities and Housing, the Ministry of Sport, the General Authority for Endowments, and the municipalities of Riyadh, Makkah, Najran, and the Eastern Region. Today he leads the company's work on bringing large language models into enterprise applications and running them inside the client's own environment."
+        ],
+        "exp_title": "Selected experience before founding the company",
+        "exp": [
+          [
+            "Makkah Urban Observatory",
+            "Technical management of the observatory portal and the platform for managing and analyzing urban indicators across four observatories."
+          ],
+          [
+            "Ministry of Sport Lands Portal",
+            "Technical director of the enterprise geospatial platform from initiation to operation."
+          ],
+          [
+            "Land Inventory & Land Bank, Ministry of Housing",
+            "Geospatial solutions to locate lands, run the inventory, and manage land data."
+          ],
+          [
+            "Real Estate Assets Inventory, General Authority for Endowments",
+            "Led the team that designed and delivered a multi-city data collection system."
+          ]
+        ]
+      }
+    ]
+  },
   "about_page": {
     "title": "About Us | Spatial Intelligence for Modern Technologies",
     "head": "About Us",
@@ -154,44 +191,6 @@
     "values_title": "What we commit to in everything we deliver",
     "close_title": "Every project has a right starting point",
     "close_lead": "We get to know your needs, identify the right track, and then build the solution."
-  },
-  "founders_page": {
-    "title": "Founders | Spatial Intelligence for Modern Technologies",
-    "head": "Founders",
-    "lead": "The experience behind the company: years of work with government entities in enterprise applications, digital transformation, and GIS.",
-    "close_title": "Every project has a right starting point",
-    "close_lead": "We get to know your needs, identify the right track, and then build the solution.",
-    "founder": {
-      "eyebrow": "Leadership",
-      "title": "Founder",
-      "name": "Mohamed Taha",
-      "role": "Founder",
-      "lead": "More than 20 years in enterprise applications, digital transformation, and GIS in the Kingdom.",
-      "bio": [
-        "A software engineer at heart, he has led technical teams, managed GIS centers, and served as technical lead on government projects from assessment and design through go-live and support.",
-        "Before founding the company he worked with entities including the Ministry of Municipalities and Housing, the Ministry of Sport, the General Authority for Endowments, and the municipalities of Riyadh, Makkah, Najran, and the Eastern Region. Today he leads the company's work on bringing large language models into enterprise applications and running them inside the client's own environment."
-      ],
-      "photo_alt": "Portrait of Mohamed Taha, founder of the company",
-      "exp_title": "Selected experience before founding the company",
-      "exp": [
-        [
-          "Makkah Urban Observatory",
-          "Technical management of the observatory portal and the platform for managing and analyzing urban indicators across four observatories."
-        ],
-        [
-          "Ministry of Sport Lands Portal",
-          "Technical director of the enterprise geospatial platform from initiation to operation."
-        ],
-        [
-          "Land Inventory & Land Bank, Ministry of Housing",
-          "Geospatial solutions to locate lands, run the inventory, and manage land data."
-        ],
-        [
-          "Real Estate Assets Inventory, General Authority for Endowments",
-          "Led the team that designed and delivered a multi-city data collection system."
-        ]
-      ]
-    }
   },
   "contact_page": {
     "title": "Contact Us | Spatial Intelligence",
