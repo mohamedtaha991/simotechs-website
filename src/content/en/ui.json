@@ -10,6 +10,7 @@
     "services": "Services",
     "industries": "Industries",
     "about": "About Us",
+    "founders": "Founders",
     "privacy": "Privacy Policy",
     "contact": "Contact Us",
     "all_services": "All services",
@@ -132,6 +133,34 @@
     "missing_lead": "Tell us the challenge you face, and we will suggest the right place to start."
   },
   "about_page": {
+    "title": "About Us | Spatial Intelligence for Modern Technologies",
+    "head": "About Us",
+    "lead": "A Saudi modern technologies company. We provide AI applications, geospatial services, and enterprise solutions that turn data into decisions.",
+    "eyebrow": "About the company",
+    "story_title": "Technical expertise that turns data into value",
+    "story": [
+      "Spatial Intelligence for Modern Technologies is a Saudi company based in Riyadh that helps government entities and businesses put AI to work, build enterprise applications, and get value from their spatial data. We build knowledge assistants and AI agents that work on an organization's own data and documents, applications that turn its processes into digital workflows, and geospatial solutions that tie decisions to place.",
+      "We started in the geospatial field, where we learned that the value of any technology starts with reliable data and a clear business question. We carry that principle into every project: we choose the technology that fits the problem, not the other way round, work with clear methodologies and professional standards, and build what we deliver to be secure, scalable, and to create measurable impact."
+    ],
+    "photo_alt": "A specialist team discussing geospatial data and maps",
+    "vm_alt": "A city connected by data and artificial intelligence",
+    "vision_alt": "The Riyadh skyline beneath a glowing data network, symbolizing an intelligent digital future",
+    "mission_alt": "A Saudi team working on AI solutions and digital applications",
+    "vision": "Vision",
+    "vision_text": "To be a leading AI and digital transformation company in the Kingdom and the region, with reliable solutions that support planning and decision-making.",
+    "mission": "Mission",
+    "mission_text": "To innovate and deliver AI applications and enterprise and geospatial solutions with a high degree of professionalism, turning data into knowledge and decisions that serve our clients and support national development goals.",
+    "values_eyebrow": "Our values",
+    "values_title": "What we commit to in everything we deliver",
+    "close_title": "Every project has a right starting point",
+    "close_lead": "We get to know your needs, identify the right track, and then build the solution."
+  },
+  "founders_page": {
+    "title": "Founders | Spatial Intelligence for Modern Technologies",
+    "head": "Founders",
+    "lead": "The experience behind the company: years of work with government entities in enterprise applications, digital transformation, and GIS.",
+    "close_title": "Every project has a right starting point",
+    "close_lead": "We get to know your needs, identify the right track, and then build the solution.",
     "founder": {
       "eyebrow": "Leadership",
       "title": "Founder",
@@ -161,36 +190,8 @@
           "Real Estate Assets Inventory, General Authority for Endowments",
           "Led the team that designed and delivered a multi-city data collection system."
         ]
-      ],
-      "cert_title": "Certifications",
-      "certs": [
-        "MCDBA",
-        "MCP .NET Development",
-        "MCP SQL Server",
-        "CompTIA Network+"
       ]
-    },
-    "title": "About Us | Spatial Intelligence for Modern Technologies",
-    "head": "About Us",
-    "lead": "A Saudi modern technologies company. We provide AI applications, geospatial services, and enterprise solutions that turn data into decisions.",
-    "eyebrow": "About the company",
-    "story_title": "Technical expertise that turns data into value",
-    "story": [
-      "Spatial Intelligence for Modern Technologies is a Saudi company based in Riyadh that helps government entities and businesses put AI to work, build enterprise applications, and get value from their spatial data. We build knowledge assistants and AI agents that work on an organization's own data and documents, applications that turn its processes into digital workflows, and geospatial solutions that tie decisions to place.",
-      "We started in the geospatial field, where we learned that the value of any technology starts with reliable data and a clear business question. We carry that principle into every project: we choose the technology that fits the problem, not the other way round, work with clear methodologies and professional standards, and build what we deliver to be secure, scalable, and to create measurable impact."
-    ],
-    "photo_alt": "A specialist team discussing geospatial data and maps",
-    "vm_alt": "A city connected by data and artificial intelligence",
-    "vision_alt": "The Riyadh skyline beneath a glowing data network, symbolizing an intelligent digital future",
-    "mission_alt": "A Saudi team working on AI solutions and digital applications",
-    "vision": "Vision",
-    "vision_text": "To be a leading AI and digital transformation company in the Kingdom and the region, with reliable solutions that support planning and decision-making.",
-    "mission": "Mission",
-    "mission_text": "To innovate and deliver AI applications and enterprise and geospatial solutions with a high degree of professionalism, turning data into knowledge and decisions that serve our clients and support national development goals.",
-    "values_eyebrow": "Our values",
-    "values_title": "What we commit to in everything we deliver",
-    "close_title": "Every project has a right starting point",
-    "close_lead": "We get to know your needs, identify the right track, and then build the solution."
+    }
   },
   "contact_page": {
     "title": "Contact Us | Spatial Intelligence",

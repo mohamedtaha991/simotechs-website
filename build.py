@@ -24,7 +24,7 @@ LANGS = [("ar", "rtl", CONTENT), ("en", "ltr", CONTENT / "en")]
 BASE_URL = "https://" + (ROOT / "CNAME").read_text(encoding="utf-8").strip() + "/"
 
 # مفتاح القائمة العلوية الذي يُظلَّل في كل صفحة من src/pages
-NAV_KEY = {"index": "home", "services": "services", "industries": "industries", "about": "about", "contact": "contact"}
+NAV_KEY = {"index": "home", "services": "services", "industries": "industries", "about": "about", "founders": "about", "contact": "contact"}
 
 
 def load(path):
