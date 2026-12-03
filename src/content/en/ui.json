@@ -166,6 +166,36 @@
             "Led the team that designed and delivered a multi-city data collection system."
           ]
         ]
+      },
+      {
+        "name": "Ahmed Nabil",
+        "role": "Director of Geospatial Technologies",
+        "photo": "ahmed-nabil",
+        "photo_alt": "Portrait of Ahmed Nabil, Director of Geospatial Technologies",
+        "lead": "More than 20 years in enterprise GIS, spatial data infrastructure, and digital transformation across the urban development and housing sectors.",
+        "bio": [
+          "A GIS and geospatial project management expert, he has led national programs in smart cities, digital twins, and land management in the Kingdom, combining spatial data governance, enterprise database administration, and leadership of multidisciplinary teams.",
+          "He has worked with the Ministry of Municipalities and Housing and the National Housing Services Company, and helped establish the Ministry of Housing's Enterprise GIS Center. He holds an MSc in GIS from the University of Salzburg, Austria, with distinction."
+        ],
+        "exp_title": "Selected experience",
+        "exp": [
+          [
+            "UMAPS and ELAMS, Ministry of Municipalities and Housing",
+            "Design and administration of enterprise geospatial databases and data models, with integration and publishing through enterprise GIS portals."
+          ],
+          [
+            "AI-Powered Urban Planning Agent, Ministry of Municipalities and Housing",
+            "Geospatial requirements for land-use change detection, idle land identification, urban growth forecasting, and planning decision support."
+          ],
+          [
+            "Idle Land Tax Initiative, Ministry of Housing",
+            "Supervised technical teams in Riyadh, Jeddah, Dammam, Makkah, and Madinah, and led spatial data migration and database development."
+          ],
+          [
+            "Digital Critical Sites Map, Ministry of Municipalities and Housing",
+            "Technical advisory on integrating and mapping critical sites for flood and rainfall risk mitigation, with the Emergency and Crisis Center."
+          ]
+        ]
       }
     ]
   },
