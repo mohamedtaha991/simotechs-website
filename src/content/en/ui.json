@@ -141,10 +141,10 @@
         "role": "Founder",
         "photo": "founder",
         "photo_alt": "Portrait of Mohamed Taha, founder of the company",
-        "lead": "More than 20 years in enterprise applications, digital transformation, and GIS in the Kingdom.",
+        "lead": "More than 20 years in GIS and geospatial solutions in the Kingdom, extending into AI and enterprise applications.",
         "bio": [
-          "A software engineer at heart, he has led technical teams, managed GIS centers, and served as technical lead on government projects from assessment and design through go-live and support.",
-          "He has worked on projects with government entities such as the Ministry of Municipalities and Housing, the Ministry of Sport, the General Authority for Endowments, and the municipalities of Riyadh, Makkah, and Najran. Today he leads the company's work on bringing large language models into enterprise applications and running them inside the client's own environment."
+          "His core field is geospatial: he has managed GIS centers, led technical teams, and served as technical lead on government geospatial projects from assessment and design through go-live and support, drawing on his background in software engineering.",
+          "He has worked on projects with government entities such as the Ministry of Municipalities and Housing, the Ministry of Sport, the General Authority for Endowments, and the municipalities of Riyadh, Makkah, and Najran. Today he leads the company's work on applying AI to geospatial solutions and bringing large language models into client applications, running them inside the client's own environment."
         ]
       },
       {
