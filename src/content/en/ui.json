@@ -146,25 +146,6 @@
         "bio": [
           "A software engineer at heart, he has led technical teams, managed GIS centers, and served as technical lead on government projects from assessment and design through go-live and support.",
           "He has worked on projects with government entities such as the Ministry of Municipalities and Housing, the Ministry of Sport, the General Authority for Endowments, and the municipalities of Riyadh, Makkah, and Najran. Today he leads the company's work on bringing large language models into enterprise applications and running them inside the client's own environment."
-        ],
-        "exp_title": "Selected experience before founding the company",
-        "exp": [
-          [
-            "Makkah Urban Observatory",
-            "Technical management of the observatory portal and the platform for managing and analyzing urban indicators across four observatories."
-          ],
-          [
-            "Ministry of Sport Lands Portal",
-            "Technical director of the enterprise geospatial platform from initiation to operation."
-          ],
-          [
-            "Land Inventory & Land Bank, Ministry of Housing",
-            "Geospatial solutions to locate lands, run the inventory, and manage land data."
-          ],
-          [
-            "Real Estate Assets Inventory, General Authority for Endowments",
-            "Led the team that designed and delivered a multi-city data collection system."
-          ]
         ]
       },
       {
@@ -176,25 +157,6 @@
         "bio": [
           "He holds an MSc in GIS from the University of Salzburg, Austria, with distinction, and is a certified Project Management Professional (PMP) from the Project Management Institute (PMI). He specializes in geospatial project management, data governance, and enterprise spatial database design.",
           "He has worked on national programs in the Kingdom for smart cities, digital twins, and land management, with entities including the Ministry of Municipalities and Housing, National Housing Services Co., and Jeddah Municipality, and helped establish and develop enterprise GIS centers."
-        ],
-        "exp_title": "Selected experience",
-        "exp": [
-          [
-            "Enterprise Land & Asset Management System (ELAMS)",
-            "Design, administration, integration, and portal publishing of its geospatial databases and data models."
-          ],
-          [
-            "Urban Maps Platform (UMAPS)",
-            "Enterprise databases and data models with governance, quality, and standardized dissemination."
-          ],
-          [
-            "Idle Land Tax Program",
-            "Supervised technical teams in Riyadh, Jeddah, Dammam, Makkah, and Madinah."
-          ],
-          [
-            "Enterprise GIS Center",
-            "Led the establishment of the Enterprise GIS Center at the Ministry of Housing."
-          ]
         ]
       },
       {
@@ -206,25 +168,6 @@
         "bio": [
           "He holds an MSc in Geographic Information Science from the University of Salzburg, Austria, with distinction, and is a certified Project Management Professional (PMP) from the Project Management Institute (PMI) and a Certified Business Analysis Professional (CBAP) from the IIBA. He leads projects from requirements gathering and analysis through go-live, turning stakeholder needs into clear specifications and prototypes that are validated before anything is built.",
           "He has worked with entities including the Ministry of Housing and National Housing Services Co., supervised technical teams and external consultants, and helped establish two GIS centers in government entities."
-        ],
-        "exp_title": "Selected experience",
-        "exp": [
-          [
-            "Establishing GIS centers",
-            "Helped establish two government GIS centers, including their standards, workflows, and team structure."
-          ],
-          [
-            "Spatial analysis of housing lands",
-            "Led a comprehensive spatial analysis of undeveloped government lands to assess their suitability for housing projects."
-          ],
-          [
-            "Unified geospatial databases",
-            "Designed unified databases and migrated data into them from multiple sources to support land and housing operations."
-          ],
-          [
-            "Quality control and standards",
-            "Set QA/QC procedures and topology rules to keep spatial data accurate and consistent."
-          ]
         ]
       }
     ]
