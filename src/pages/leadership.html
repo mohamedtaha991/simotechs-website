@@ -15,8 +15,6 @@
     <h2>{{ f.name }}</h2>
     <p class="founder-lead">{{ f.lead }}</p>
     {% for x in f.bio %}<p>{{ x }}</p>{% endfor %}
-    <h3>{{ f.exp_title }}</h3>
-    <ul class="founder-exp">{% for a, b in f.exp %}<li><b>{{ a }}</b><span>{{ b }}</span></li>{% endfor %}</ul>
   </div>
 </div></section>
 {% endfor %}
