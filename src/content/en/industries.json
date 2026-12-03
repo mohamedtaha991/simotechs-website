@@ -34,7 +34,7 @@
   {
     "sector": "Urban planning and development",
     "group": "urban",
-    "intro": "Urban planning is a spatial decision at heart: where to allow growth, where to place services, and how to balance population, roads, and facilities. GIS lets you read the city as it is today from recent imagery and accurate data, test future scenarios before they are approved, and measure the impact of decisions with urban indicators that are updated regularly, instead of relying on studies that age quickly.",
+    "intro": "Urban planning is a spatial decision at heart: where to allow growth, where to place services, and how to balance population, roads, and facilities. GIS lets you read the city as it is today from current, accurate data, test future scenarios before they are approved, and measure the impact of decisions with urban indicators that are updated regularly, instead of relying on studies that age quickly.",
     "enablers": [
       "Monitoring urban growth and land use",
       "Land suitability and service distribution analysis",
@@ -98,7 +98,7 @@
   {
     "sector": "Environment and sustainability",
     "group": "env",
-    "intro": "Protecting the environment means monitoring vast areas regularly, something field visits alone cannot do. GIS and remote sensing combine satellite imagery and station data to track vegetation cover, desertification, air quality, and protected areas over time, and turn them into documented indicators that support sustainability targets and reporting and reveal change early.",
+    "intro": "Protecting the environment means monitoring vast areas regularly, something field visits alone cannot do. GIS combines periodic monitoring data and station data to track vegetation cover, desertification, air quality, and protected areas over time, and turn them into documented indicators that support sustainability targets and reporting and reveal change early.",
     "enablers": [
       "Tracking vegetation cover and desertification over time",
       "Monitoring protected areas and encroachments",
@@ -114,7 +114,7 @@
   {
     "sector": "Energy and mining",
     "group": "env",
-    "intro": "Energy and mining projects span vast, remote sites, and their success depends on choosing the right location and managing dispersed assets safely. GIS supports comparing sites for renewable energy plants and routes for transmission lines, brings concession, facility, and pipeline data into one platform, and monitors change around facilities from satellite imagery to improve safety and reduce environmental impact.",
+    "intro": "Energy and mining projects span vast, remote sites, and their success depends on choosing the right location and managing dispersed assets safely. GIS supports comparing sites for renewable energy plants and routes for transmission lines, brings concession, facility, and pipeline data into one platform, and monitors change around facilities with GeoAI models to improve safety and reduce environmental impact.",
     "enablers": [
       "Site selection for renewable energy plants",
       "Routing transmission lines and pipelines",
@@ -130,7 +130,7 @@
   {
     "sector": "Agriculture and water",
     "group": "env",
-    "intro": "Where water is scarce, every cubic meter is a decision, and knowing what is grown, where, and how much it consumes underpins any water or agricultural policy. GIS and satellite imagery make it possible to classify farmland, track crop health and water stress at scale, estimate consumption, and monitor wells and violations, without a field survey of every farm.",
+    "intro": "Where water is scarce, every cubic meter is a decision, and knowing what is grown, where, and how much it consumes underpins any water or agricultural policy. GIS and GeoAI models make it possible to classify farmland, track crop health and water stress at scale, estimate consumption, and monitor wells and violations, without a field survey of every farm.",
     "enablers": [
       "Classifying farmland and crops",
       "Tracking plant health and water stress",
@@ -183,7 +183,7 @@
       "A common operating picture across entities",
       "Risk maps and critical sites",
       "Nearest resources and fastest routes",
-      "Damage assessment from aerial and satellite imagery"
+      "Assessing damage and affected areas"
     ],
     "start": [
       "Operational spatial dashboard",
