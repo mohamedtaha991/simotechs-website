@@ -71,7 +71,6 @@
   },
   "index": {
     "title": "Spatial Intelligence for Modern Technologies | AI, Enterprise and Geospatial Solutions in Saudi Arabia",
-    "hero": ["AI that works on your data", "for government and business"],
     "lead": "RAG knowledge assistants, AI agents, and GeoAI models; enterprise applications that turn your processes into digital workflows; and geospatial services that understand place and support decisions.",
     "city": {
       "kicker": "Riyadh · 24.7136° N · 46.6753° E",
@@ -101,7 +100,7 @@
       ["Transfer knowledge", "We document the solution in full and train your team to run it themselves."]
     ],
     "sectors_title": "Industries we serve",
-    "sectors_lead": "We work with government entities and companies across four industry groups.",
+    "sectors_lead": "We work across four industry groups.",
     "sectors_cta": "Explore all industries",
     "philo_title": "Philosophy and Principles",
     "philo_text": "We work with our clients as partners, and every project rests on four principles:",
