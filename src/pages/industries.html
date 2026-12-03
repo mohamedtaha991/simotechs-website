@@ -26,9 +26,14 @@
     {% for r in industries if r.group == g.id %}
     <li>
       <h3>{{ r.sector }}</h3>
-      <p class="ind-ch"><em>{{ p.challenge }}</em>{{ r.challenge }}</p>
-      <div class="ind-st"><em>{{ p.start }}</em>
-        <ul>{% for x in r.start %}<li>{{ x }}</li>{% endfor %}</ul>
+      <p class="ind-intro">{{ r.intro }}</p>
+      <div class="ind-cols">
+        <div class="ind-st"><em>{{ p.enablers }}</em>
+          <ul>{% for x in r.enablers %}<li>{{ x }}</li>{% endfor %}</ul>
+        </div>
+        <div class="ind-st ind-start"><em>{{ p.start }}</em>
+          <ul>{% for x in r.start %}<li>{{ x }}</li>{% endfor %}</ul>
+        </div>
       </div>
     </li>
     {% endfor %}

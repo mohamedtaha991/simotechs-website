@@ -124,9 +124,9 @@
   "industries_page": {
     "title": "Industries We Serve | Spatial Intelligence",
     "head": "Industries we serve",
-    "lead": "Every sector has its own challenges in data, processes, and place. These are the main challenges we see, and where we can start with you.",
+    "lead": "Every sector has its own relationship with place. Here we explain why GIS matters in each sector, what it enables, and where we can start with you.",
     "jump_aria": "Industry groups",
-    "challenge": "Challenge",
+    "enablers": "What GIS enables",
     "start": "Where we start",
     "missing": "Don't see your sector?",
     "missing_lead": "Tell us the challenge you face, and we will suggest the right place to start."

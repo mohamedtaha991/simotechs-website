@@ -2,27 +2,45 @@
   {
     "sector": "Municipalities",
     "group": "gov",
-    "challenge": "High volumes of service requests and inquiries, uneven asset data, and constant field follow-up",
+    "intro": "A municipality manages place above all: land, permits, utilities, roads, parks, and services spread across neighborhoods. That makes GIS the backbone of municipal work. It brings assets, permits, and reports onto one map, ties every request or violation to its location, and gives leaders an up-to-date view of service levels in each neighborhood, so budgets and field teams go where the need is greatest.",
+    "enablers": [
+      "A single spatial register of municipal assets and facilities",
+      "Permits, reports, and violations tied to their locations",
+      "Service levels measured and compared across neighborhoods",
+      "Field teams dispatched and tracked on the map"
+    ],
     "start": [
-      "AI assistant for answering customer inquiries",
       "Spatial request portal",
-      "Neighborhood-level reports dashboard"
+      "Neighborhood-level reports dashboard",
+      "AI assistant for answering customer inquiries"
     ]
   },
   {
     "sector": "Digital transformation",
     "group": "gov",
-    "challenge": "Many paper-based processes, many entities and sources, and weak interoperability",
+    "intro": "Most organizational data is tied to a location: a customer's address, a land parcel, a facility, or a service area. When location becomes a shared key across systems, data connects between entities instead of being duplicated, and digital services can know where the customer is and what is around them. That is why a spatial data infrastructure is a core part of digital transformation: it turns scattered data into a shared asset that can be governed and reused.",
+    "enablers": [
+      "Location as a shared key across systems",
+      "A spatial data infrastructure aligned with national standards",
+      "Location-aware digital services",
+      "Data governance, quality, and sharing between entities"
+    ],
     "start": [
-      "AI-powered process automation",
-      "Shared data platform",
-      "Data governance framework"
+      "Shared spatial data platform",
+      "Data governance framework",
+      "AI-powered process automation"
     ]
   },
   {
     "sector": "Urban planning and development",
     "group": "urban",
-    "challenge": "Fragmented, outdated urban data, and difficulty measuring the impact of decisions",
+    "intro": "Urban planning is a spatial decision at heart: where to allow growth, where to place services, and how to balance population, roads, and facilities. GIS lets you read the city as it is today from recent imagery and accurate data, test future scenarios before they are approved, and measure the impact of decisions with urban indicators that are updated regularly, instead of relying on studies that age quickly.",
+    "enablers": [
+      "Monitoring urban growth and land use",
+      "Land suitability and service distribution analysis",
+      "Up-to-date urban indicators and observatories",
+      "Comparing density and growth scenarios"
+    ],
     "start": [
       "Urban sprawl monitoring with GeoAI models",
       "Land suitability analysis",
@@ -32,37 +50,61 @@
   {
     "sector": "Public utilities",
     "group": "urban",
-    "challenge": "Dispersed assets, incomplete network data, and unclear maintenance priorities",
+    "intro": "Water, power, sewer, and telecom networks are assets that stretch above and below ground, and they cannot be managed without knowing exactly where they are and what condition they are in. GIS brings the network, its assets, and its failure history into one model, so the areas affected by any outage are identified within minutes, maintenance and replacement go to the highest-risk assets first, and excavation work by different entities no longer clashes.",
+    "enablers": [
+      "One spatial model of networks and their assets",
+      "Customers and areas affected by outages identified quickly",
+      "Maintenance priorities based on asset condition and risk",
+      "Coordinated excavation work between entities"
+    ],
     "start": [
-      "Failure prediction with machine learning",
+      "Linking GIS to maintenance systems",
       "Field app for maintenance teams",
-      "Linking GIS to maintenance systems"
+      "Failure prediction with machine learning"
     ]
   },
   {
     "sector": "Real estate and land management",
     "group": "urban",
-    "challenge": "Duplicate or conflicting land records, and manual review of title deeds and contracts",
+    "intro": "The value of land is set by its location, boundaries, and legal status, and any error in that data turns into a dispute or a missed opportunity. GIS builds a single spatial register of land and property that links every parcel to its deed, plan, and use, so duplicates, encroachments, and idle land come to light, and investment and development decisions rest on analysis of location and demand rather than estimates.",
+    "enablers": [
+      "A unified land register linked to deeds and plans",
+      "Detection of duplicates, encroachments, and undeveloped land",
+      "Real estate asset inventory and valuation",
+      "Site selection for investment and development"
+    ],
     "start": [
-      "Automated data extraction from deeds and contracts",
       "Unified land database",
-      "Development site selection"
+      "Development site selection",
+      "Automated data extraction from deeds and contracts"
     ]
   },
   {
     "sector": "Transport and logistics",
     "group": "urban",
-    "challenge": "Multiple mobility data sources, and the need to forecast demand and optimize routes and coverage",
+    "intro": "Transport is movement through space, and every decision in it starts with the map: where demand is, where the bottlenecks are, and which routes are shortest and cheapest. GIS analyzes road networks and mobility data to optimize routes, place warehouses and service points, measure access to public transport, and track fleets in real time, lowering costs and raising service levels.",
+    "enablers": [
+      "Route optimization and fleet scheduling",
+      "Siting warehouses and service points",
+      "Traffic flow and bottleneck analysis",
+      "Measuring access to public transport"
+    ],
     "start": [
-      "Demand forecasting with machine learning",
       "Service area and accessibility analysis",
-      "Spatial operations dashboards"
+      "Spatial operations dashboards",
+      "Demand forecasting with machine learning"
     ]
   },
   {
     "sector": "Environment and sustainability",
     "group": "env",
-    "challenge": "The need for wide-area, recurring monitoring, and poorly documented methodologies",
+    "intro": "Protecting the environment means monitoring vast areas regularly, something field visits alone cannot do. GIS and remote sensing combine satellite imagery and station data to track vegetation cover, desertification, air quality, and protected areas over time, and turn them into documented indicators that support sustainability targets and reporting and reveal change early.",
+    "enablers": [
+      "Tracking vegetation cover and desertification over time",
+      "Monitoring protected areas and encroachments",
+      "Documented environmental indicators for sustainability reporting",
+      "Natural hazard analysis such as floods and dust storms"
+    ],
     "start": [
       "Vegetation cover monitoring with GeoAI models",
       "Recurring environmental indicators",
@@ -72,17 +114,29 @@
   {
     "sector": "Energy and mining",
     "group": "env",
-    "challenge": "Vast, remote sites, with operational knowledge and data scattered across departments",
+    "intro": "Energy and mining projects span vast, remote sites, and their success depends on choosing the right location and managing dispersed assets safely. GIS supports comparing sites for renewable energy plants and routes for transmission lines, brings concession, facility, and pipeline data into one platform, and monitors change around facilities from satellite imagery to improve safety and reduce environmental impact.",
+    "enablers": [
+      "Site selection for renewable energy plants",
+      "Routing transmission lines and pipelines",
+      "Managing concessions and dispersed assets",
+      "Change and safety monitoring around facilities"
+    ],
     "start": [
-      "Knowledge assistant for operating and safety manuals",
       "Change monitoring around facilities",
-      "Unified data warehouse"
+      "Unified data warehouse",
+      "Knowledge assistant for operating and safety manuals"
     ]
   },
   {
     "sector": "Agriculture and water",
     "group": "env",
-    "challenge": "Monitoring agricultural and water use at scale",
+    "intro": "Where water is scarce, every cubic meter is a decision, and knowing what is grown, where, and how much it consumes underpins any water or agricultural policy. GIS and satellite imagery make it possible to classify farmland, track crop health and water stress at scale, estimate consumption, and monitor wells and violations, without a field survey of every farm.",
+    "enablers": [
+      "Classifying farmland and crops",
+      "Tracking plant health and water stress",
+      "Estimating water use and monitoring wells",
+      "Supporting food and water security policy"
+    ],
     "start": [
       "Agricultural land classification with GeoAI models",
       "Vegetation cover analysis",
@@ -92,41 +146,65 @@
   {
     "sector": "Tourism and regional development",
     "group": "biz",
-    "challenge": "Serving visitors in many languages, and analyzing the regional distribution of destinations and services",
+    "intro": "The visitor experience starts with the map: where the destinations are, how to reach them, and what services surround them. GIS helps plan tourist destinations and the services and infrastructure around them, analyze visitor movement between regions, and identify untapped opportunities, supporting development that is spread across regions instead of concentrated in a few cities.",
+    "enablers": [
+      "Planning destinations and the services around them",
+      "Analyzing visitor movement and flows",
+      "Measuring access to sites",
+      "Regional development indicators"
+    ],
     "start": [
-      "Multilingual AI assistant for visitors",
       "Destination accessibility",
-      "Regional indicators dashboard"
+      "Regional indicators dashboard",
+      "Multilingual AI assistant for visitors"
     ]
   },
   {
     "sector": "Telecommunications",
     "group": "biz",
-    "challenge": "High volumes of customer requests, rollout planning, and spatial demand analysis",
+    "intro": "A telecom network is spatial through and through: towers, cables, coverage, and demand spread across neighborhoods and roads. GIS lets operators find coverage gaps and sites for new towers, plan fiber routes at the lowest cost, and tie demand and complaints to their locations, directing investment and maintenance where the return is highest.",
+    "enablers": [
+      "Coverage and coverage gap analysis",
+      "Siting towers and stations",
+      "Planning fiber optic routes",
+      "Linking demand and complaints to locations"
+    ],
     "start": [
-      "AI agent for triaging customer requests",
       "Coverage gap analysis",
-      "Automated data updates"
+      "Automated data updates",
+      "AI agent for triaging customer requests"
     ]
   },
   {
     "sector": "Security, safety and emergency management",
     "group": "gov",
-    "challenge": "A shared picture across multiple entities and fast field reporting, with sensitive data",
+    "intro": "In an emergency, time is measured in minutes, and the first question is always: where? GIS gives operations rooms a common operating picture that brings reports, teams, resources, and critical sites onto one map updated in real time. Before an event it helps identify the areas most exposed to floods and incidents and plan response and evacuation; afterwards it helps assess damage and direct recovery.",
+    "enablers": [
+      "A common operating picture across entities",
+      "Risk maps and critical sites",
+      "Nearest resources and fastest routes",
+      "Damage assessment from aerial and satellite imagery"
+    ],
     "start": [
-      "Offline-capable field reporting app",
       "Operational spatial dashboard",
+      "Offline-capable field reporting app",
       "Secure data exchange"
     ]
   },
   {
     "sector": "Large enterprises",
     "group": "biz",
-    "challenge": "Manual internal processes, knowledge scattered across documents, and location decisions based on intuition",
+    "intro": "Most business decisions are spatial even when nobody calls them that: where to open the next branch, who our customers are in each region, and how to cover the market at the lowest cost. Location intelligence adds the dimension of place to sales, customer, and competitor data, so expansion, marketing, and distribution decisions rest on analysis rather than intuition, integrated with the company's own systems.",
+    "enablers": [
+      "Branch location and expansion planning",
+      "Customer and market analysis by area",
+      "Sales territory and distribution planning",
+      "Adding the spatial dimension to company systems"
+    ],
     "start": [
-      "Internal RAG knowledge assistant",
+      "Branch location analysis",
       "Internal workflow systems",
-      "Branch location analysis"
+      "Internal RAG knowledge assistant"
     ]
   }
 ]
