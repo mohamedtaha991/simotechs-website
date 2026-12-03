@@ -196,6 +196,36 @@
             "Led the establishment of the Enterprise GIS Center at the Ministry of Housing."
           ]
         ]
+      },
+      {
+        "name": "Ramadan Shafie",
+        "role": "Head of Geospatial Projects & Consulting",
+        "photo": "ramadan-shafie",
+        "photo_alt": "Portrait of Ramadan Shafie, Head of Geospatial Projects & Consulting",
+        "lead": "More than 20 years in geospatial project management, business analysis, and data governance for government entities in Saudi Arabia and Egypt.",
+        "bio": [
+          "He leads projects from requirements gathering and analysis through go-live, turning stakeholder needs into clear specifications and prototypes that are validated before anything is built. He holds an MSc in Geographic Information Science from the University of Salzburg, Austria.",
+          "He has worked with entities including the Ministry of Housing and National Housing Services Co., supervised technical teams and external consultants, and helped establish two GIS centers in government entities."
+        ],
+        "exp_title": "Selected experience",
+        "exp": [
+          [
+            "Establishing GIS centers",
+            "Helped establish two government GIS centers, including their standards, workflows, and team structure."
+          ],
+          [
+            "Spatial analysis of housing lands",
+            "Led a comprehensive spatial analysis of undeveloped government lands to assess their suitability for housing projects."
+          ],
+          [
+            "Unified geospatial databases",
+            "Designed unified databases and migrated data into them from multiple sources to support land and housing operations."
+          ],
+          [
+            "Quality control and standards",
+            "Set QA/QC procedures and topology rules to keep spatial data accurate and consistent."
+          ]
+        ]
       }
     ]
   },
