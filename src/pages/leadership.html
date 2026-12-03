@@ -1,0 +1,28 @@
+{# صفحة «القيادة». النصوص من ui.leadership_page #}
+{% extends "base.html" %}
+{% set p = ui.leadership_page %}
+{% block title %}{{ p.title }}{% endblock %}
+{% block main %}
+{{ m.phead(p.head, lead=p.lead, img="vision") }}
+
+{% for f in p.people %}
+<section class="sec founder-sec"><div class="wrap founder">
+  <figure class="founder-photo">
+    {{ m.pic(f.photo, alt=f.photo_alt, lazy=false) }}
+    <figcaption><b>{{ f.name }}</b><span>{{ f.role }}</span></figcaption>
+  </figure>
+  <div class="founder-body">
+    <h2>{{ f.name }}</h2>
+    <p class="founder-lead">{{ f.lead }}</p>
+    {% for x in f.bio %}<p>{{ x }}</p>{% endfor %}
+    <h3>{{ f.exp_title }}</h3>
+    <ul class="founder-exp">{% for a, b in f.exp %}<li><b>{{ a }}</b><span>{{ b }}</span></li>{% endfor %}</ul>
+  </div>
+</div></section>
+{% endfor %}
+
+<section class="close"><div class="wrap">
+  <div><h2>{{ ui.about_page.close_title }}</h2><p>{{ ui.about_page.close_lead }}</p></div>
+  <a class="btn" href="{{ root }}contact/">{{ ui.nav.contact }}</a>
+</div></section>
+{% endblock %}

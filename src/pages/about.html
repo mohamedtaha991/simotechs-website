@@ -58,24 +58,6 @@
   </ul>
 </div></section>
 
-<section class="sec founder-sec"><div class="wrap founder">
-  {% set f = p.founder %}
-  <figure class="founder-photo">
-    {{ m.pic("founder", alt=f.photo_alt, lazy=false) }}
-    <figcaption><b>{{ f.name }}</b><span>{{ f.role }}</span></figcaption>
-  </figure>
-  <div class="founder-body">
-    <span class="eyebrow">{{ f.eyebrow }}</span>
-    <h2>{{ f.title }}</h2>
-    <p class="founder-lead">{{ f.lead }}</p>
-    {% for x in f.bio %}<p>{{ x }}</p>{% endfor %}
-    <h3>{{ f.exp_title }}</h3>
-    <ul class="founder-exp">{% for a, b in f.exp %}<li><b>{{ a }}</b><span>{{ b }}</span></li>{% endfor %}</ul>
-    <h3>{{ f.cert_title }}</h3>
-    <ul class="founder-certs">{% for c in f.certs %}<li dir="ltr">{{ c }}</li>{% endfor %}</ul>
-  </div>
-</div></section>
-
 <section class="close"><div class="wrap">
   <div><h2>{{ p.close_title }}</h2><p>{{ p.close_lead }}</p></div>
   <a class="btn" href="{{ root }}contact/">{{ ui.nav.contact }}</a>

@@ -10,6 +10,7 @@
     "services": "Services",
     "industries": "Industries",
     "about": "About Us",
+    "leadership": "Leadership",
     "privacy": "Privacy Policy",
     "contact": "Contact Us",
     "all_services": "All services",
@@ -131,45 +132,74 @@
     "missing": "Don't see your sector?",
     "missing_lead": "Tell us the challenge you face, and we will suggest the right place to start."
   },
-  "about_page": {
-    "founder": {
-      "eyebrow": "Leadership",
-      "title": "Founder",
-      "name": "Mohamed Taha",
-      "role": "Founder",
-      "lead": "More than 20 years in enterprise applications, digital transformation, and GIS in the Kingdom.",
-      "bio": [
-        "A software engineer at heart, he has led technical teams, managed GIS centers, and served as technical lead on government projects from assessment and design through go-live and support.",
-        "Before founding the company he worked with entities including the Ministry of Municipalities and Housing, the Ministry of Sport, the General Authority for Endowments, and the municipalities of Riyadh, Makkah, Najran, and the Eastern Region. Today he leads the company's work on bringing large language models into enterprise applications and running them inside the client's own environment."
-      ],
-      "photo_alt": "Portrait of Mohamed Taha, founder of the company",
-      "exp_title": "Selected experience before founding the company",
-      "exp": [
-        [
-          "Makkah Urban Observatory",
-          "Technical management of the observatory portal and the platform for managing and analyzing urban indicators across four observatories."
+  "leadership_page": {
+    "title": "Leadership | Spatial Intelligence for Modern Technologies",
+    "head": "Leadership",
+    "lead": "The people who lead the company and the experience they bring.",
+    "people": [
+      {
+        "name": "Mohamed Taha",
+        "role": "Founder",
+        "photo": "founder",
+        "photo_alt": "Portrait of Mohamed Taha, founder of the company",
+        "lead": "More than 20 years in enterprise applications, digital transformation, and GIS in the Kingdom.",
+        "bio": [
+          "A software engineer at heart, he has led technical teams, managed GIS centers, and served as technical lead on government projects from assessment and design through go-live and support.",
+          "Before founding the company he worked with entities including the Ministry of Municipalities and Housing, the Ministry of Sport, the General Authority for Endowments, and the municipalities of Riyadh, Makkah, Najran, and the Eastern Region. Today he leads the company's work on bringing large language models into enterprise applications and running them inside the client's own environment."
         ],
-        [
-          "Ministry of Sport Lands Portal",
-          "Technical director of the enterprise geospatial platform from initiation to operation."
-        ],
-        [
-          "Land Inventory & Land Bank, Ministry of Housing",
-          "Geospatial solutions to locate lands, run the inventory, and manage land data."
-        ],
-        [
-          "Real Estate Assets Inventory, General Authority for Endowments",
-          "Led the team that designed and delivered a multi-city data collection system."
+        "exp_title": "Selected experience before founding the company",
+        "exp": [
+          [
+            "Makkah Urban Observatory",
+            "Technical management of the observatory portal and the platform for managing and analyzing urban indicators across four observatories."
+          ],
+          [
+            "Ministry of Sport Lands Portal",
+            "Technical director of the enterprise geospatial platform from initiation to operation."
+          ],
+          [
+            "Land Inventory & Land Bank, Ministry of Housing",
+            "Geospatial solutions to locate lands, run the inventory, and manage land data."
+          ],
+          [
+            "Real Estate Assets Inventory, General Authority for Endowments",
+            "Led the team that designed and delivered a multi-city data collection system."
+          ]
         ]
-      ],
-      "cert_title": "Certifications",
-      "certs": [
-        "MCDBA",
-        "MCP .NET Development",
-        "MCP SQL Server",
-        "CompTIA Network+"
-      ]
-    },
+      },
+      {
+        "name": "Ahmed Nabil",
+        "role": "Head of Geospatial Technologies",
+        "photo": "ahmed-nabil",
+        "photo_alt": "Portrait of Ahmed Nabil, Head of Geospatial Technologies",
+        "lead": "More than 20 years in enterprise GIS, spatial data infrastructure, and digital transformation in urban development and housing.",
+        "bio": [
+          "A specialist in geospatial project management, data governance, and enterprise spatial database design, he holds an MSc in GIS from the University of Salzburg, Austria.",
+          "He has worked on national programs in the Kingdom for smart cities, digital twins, and land management, with entities including the Ministry of Municipalities and Housing, National Housing Services Co., and Jeddah Municipality, and helped establish and develop enterprise GIS centers."
+        ],
+        "exp_title": "Selected experience",
+        "exp": [
+          [
+            "Enterprise Land & Asset Management System (ELAMS)",
+            "Design, administration, integration, and portal publishing of its geospatial databases and data models."
+          ],
+          [
+            "Urban Maps Platform (UMAPS)",
+            "Enterprise databases and data models with governance, quality, and standardized dissemination."
+          ],
+          [
+            "Idle Land Tax Program",
+            "Supervised technical teams in Riyadh, Jeddah, Dammam, Makkah, and Madinah."
+          ],
+          [
+            "Enterprise GIS Center",
+            "Led the establishment of the Enterprise GIS Center at the Ministry of Housing."
+          ]
+        ]
+      }
+    ]
+  },
+  "about_page": {
     "title": "About Us | Spatial Intelligence for Modern Technologies",
     "head": "About Us",
     "lead": "A Saudi modern technologies company. We provide AI applications, geospatial services, and enterprise solutions that turn data into decisions.",
