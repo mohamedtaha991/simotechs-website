@@ -67,13 +67,14 @@
   "outcome_to": "Seconds",
   "outcomes": ["Every asset known and documented", "Every decision based on reliable data", "Every change recorded and accountable"],
   "fit": "Suited to any organization that manages a portfolio of assets and land, public or private.",
-  "mock": {
-    "title": "Assets & Land Portal",
-    "search": "Search for an asset…",
-    "kpi": [["Assets", "1,248"], ["Area (ha)", "3,920"], ["Annual revenue", "86M"]],
-    "legend": ["Owned", "Leased", "Investment"],
-    "ask": "Which land plots are unused in the north of the city?",
-    "answer": "Found 14 plots (62 ha). A report with recommendations is ready.",
-    "aria": "Illustration of the Assets & Land Portal interface: a map of assets, indicators, and a smart assistant"
-  }
+  "gallery_title": "Inside the portal",
+  "gallery_note": "Real screenshots of the portal with all data hidden.",
+  "gallery": [
+    ["portal-map", "Interactive map and an asset record with photos and data"],
+    ["portal-dashboard", "Indicators dashboard: the full portfolio by region"],
+    ["portal-3d", "A land plot on 3D imagery"],
+    ["portal-home", "The portal home page"],
+    ["portal-assistant", "An analytical report from the smart assistant"],
+    ["portal-audit", "Audit trail: who changed what and when"]
+  ]
 }

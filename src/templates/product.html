@@ -34,12 +34,21 @@
   </ol>
 </div></section>
 
-{# المزايا مع الرسم التوضيحي #}
+{# المزايا #}
 <section class="sec"><div class="wrap">
   <div class="center"><h2>{{ pr.features_title }}</h2></div>
-  <figure class="prod-shot">{% include "art/portal.svg" %}<figcaption>{{ p.illustration }}</figcaption></figure>
   <ul class="prod-feats">
     {% for ic, t, d in pr.features %}<li><span class="ic">{{ m.icon(ic, 22) }}</span><h3>{{ t }}</h3><p>{{ d }}</p></li>{% endfor %}
+  </ul>
+</div></section>
+
+{# لقطات من البوابة (src/assets/img/portal/). البيانات مخفية فيها. الأولى والأخيرة عريضتان والباقي عمودان #}
+<section class="sec soft"><div class="wrap">
+  <div class="center"><h2>{{ pr.gallery_title }}</h2><p>{{ pr.gallery_note }}</p></div>
+  <ul class="prod-gallery">
+    {% for img, cap in pr.gallery %}
+    <li><a href="{{ assets }}img/portal/{{ img }}.jpg" target="_blank" rel="noopener"><img src="{{ assets }}img/portal/{{ img }}.jpg" alt="{{ cap }}" loading="lazy" decoding="async"></a><p>{{ cap }}</p></li>
+    {% endfor %}
   </ul>
 </div></section>
 
