@@ -1,4 +1,5 @@
-{# صفحة المنتج. النص من src/content/products/<المنتج>.json #}
+{# صفحة المنتج. النص من src/content/products/<المنتج>.json
+   الترتيب: تعريف مختصر، ثم شاشات من المنتج، ثم رحلة البناء خطوة خطوة بجانب كل خطوة رسمها (templates/art/journey/<art>.svg)، ثم النتيجة #}
 {% extends "base.html" %}
 {% set p = ui.products_page %}
 {% block title %}{{ pr.seo_title }}{% endblock %}
@@ -11,45 +12,31 @@
   <div class="actions"><a class="btn" href="{{ root }}contact/">{{ p.demo }}</a></div>
 </div></section>
 
-{# البداية: المشكلة، وبجانبها الأسئلة الثلاثة #}
-<section class="sec"><div class="wrap prod-challenge">
-  <div class="prose">
-    <span class="eyebrow">{{ pr.challenge_eyebrow }}</span>
-    <h2>{{ pr.challenge_title }}</h2>
-    {% for x in pr.challenge %}<p>{{ x }}</p>{% endfor %}
-  </div>
-  <ul class="prod-questions">{% for q in pr.questions %}<li>{{ q }}</li>{% endfor %}</ul>
+{# شاشات من البوابة (src/assets/img/portal/). البيانات مخفية فيها. الأولى عريضة والباقي ثلاثة أعمدة #}
+<section class="sec"><div class="wrap">
+  <div class="center"><h2>{{ pr.gallery_title }}</h2><p>{{ pr.gallery_note }}</p></div>
+  <ul class="prod-gallery">
+    {% for img, cap in pr.gallery %}
+    <li><a href="{{ assets }}img/portal/{{ img }}.jpg" target="_blank" rel="noopener"><img src="{{ assets }}img/portal/{{ img }}.jpg" alt="{{ cap }}"{% if not loop.first %} loading="lazy"{% endif %} decoding="async"></a><p>{{ cap }}</p></li>
+    {% endfor %}
+  </ul>
 </div></section>
 
-{# رحلة البناء: خمس خطوات #}
+{# رحلة البناء: كل خطوة نص في جانب ورسم في الجانب الآخر، والجانبان يتبادلان #}
 <section class="sec soft"><div class="wrap">
   <div class="center"><span class="eyebrow">{{ pr.journey_eyebrow }}</span><h2>{{ pr.journey_title }}</h2><p>{{ pr.journey_lead }}</p></div>
   <ol class="journey">
     {% for s in pr.journey %}
     <li>
-      <span class="j-ic">{{ m.icon(s.icon, 26) }}</span>
-      <div><span class="j-tag"><span class="j-n">{{ "%02d"|format(loop.index) }}</span>{{ s.tag }}</span><h3>{{ s.title }}</h3><p>{{ s.text }}</p></div>
+      <figure class="j-art">{% include "art/journey/" ~ s.art ~ ".svg" %}</figure>
+      <div class="j-body">
+        <span class="j-tag"><span class="j-n">{{ "%02d"|format(loop.index) }}</span>{{ s.tag }}</span>
+        <h3>{{ s.title }}</h3>
+        <p>{{ s.text }}</p>
+      </div>
     </li>
     {% endfor %}
   </ol>
-</div></section>
-
-{# المزايا #}
-<section class="sec"><div class="wrap">
-  <div class="center"><h2>{{ pr.features_title }}</h2></div>
-  <ul class="prod-feats">
-    {% for ic, t, d in pr.features %}<li><span class="ic">{{ m.icon(ic, 22) }}</span><h3>{{ t }}</h3><p>{{ d }}</p></li>{% endfor %}
-  </ul>
-</div></section>
-
-{# لقطات من البوابة (src/assets/img/portal/). البيانات مخفية فيها. الأولى والأخيرة عريضتان والباقي عمودان #}
-<section class="sec soft"><div class="wrap">
-  <div class="center"><h2>{{ pr.gallery_title }}</h2><p>{{ pr.gallery_note }}</p></div>
-  <ul class="prod-gallery">
-    {% for img, cap in pr.gallery %}
-    <li><a href="{{ assets }}img/portal/{{ img }}.jpg" target="_blank" rel="noopener"><img src="{{ assets }}img/portal/{{ img }}.jpg" alt="{{ cap }}" loading="lazy" decoding="async"></a><p>{{ cap }}</p></li>
-    {% endfor %}
-  </ul>
 </div></section>
 
 {# النتيجة #}
