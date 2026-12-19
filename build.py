@@ -24,7 +24,7 @@ LANGS = [("ar", "rtl", CONTENT), ("en", "ltr", CONTENT / "en")]
 BASE_URL = "https://" + (ROOT / "CNAME").read_text(encoding="utf-8").strip() + "/"
 
 # مفتاح القائمة العلوية الذي يُظلَّل في كل صفحة من src/pages
-NAV_KEY = {"index": "home", "services": "services", "industries": "industries", "about": "about", "leadership": "about", "contact": "contact"}
+NAV_KEY = {"index": "home", "services": "services", "industries": "industries", "about": "about", "leadership": "about", "products": "products", "contact": "contact"}
 
 
 def load(path):
@@ -84,6 +84,12 @@ def load_content(content):
         o = load(content / "offers" / f"{slug}.json")
         o["slug"] = slug
         offers.append(o)
+    # المنتجات: ملف لكل منتج في content/products/ بالترتيب المذكور في products_order
+    products = []
+    for slug in site.get("products_order", []):
+        pr = load(content / "products" / f"{slug}.json")
+        pr["slug"] = slug
+        products.append(pr)
     extra = {name: load(content / f"{name}.json") for name in ("industries", "industry_groups", "values", "where", "privacy", "ui")}
     extra["where"] = [w for w in extra["where"] if w["track"] not in hidden_tracks]
     # كل قطاع يتبع مجموعة معرّفة في industry_groups.json، وكل مجموعة فيها قطاع واحد على الأقل
@@ -91,17 +97,17 @@ def load_content(content):
     used = {r["group"] for r in extra["industries"]}
     if used != gids:
         sys.exit(f"خطأ في القطاعات ({content}): مجموعات غير معرّفة {sorted(used - gids)}، ومجموعات بلا قطاعات {sorted(gids - used)}.")
-    return site, tracks, services, offers, extra
+    return site, tracks, services, offers, products, extra
 
 
 def build_lang(lang, direction, content, write):
     """يبني صفحات لغة واحدة في dist/<lang>/ ويعيد بيانات الموقع وقائمة الصفحات المكتوبة."""
-    site, tracks, services, offers, extra = load_content(content)
+    site, tracks, services, offers, products, extra = load_content(content)
     langs = [code for code, _, _ in LANGS]
     other, other_content = next((code, c) for code, _, c in LANGS if code != lang)
     env = Environment(loader=FileSystemLoader([SRC / "templates", SRC / "pages"]), autoescape=True,
                       undefined=StrictUndefined, trim_blocks=True, lstrip_blocks=True)
-    env.globals.update(site=site, tracks=tracks, categories=site["categories"], offers=offers, lang=lang, dir=direction, langs=langs, base_url=BASE_URL,
+    env.globals.update(site=site, tracks=tracks, categories=site["categories"], offers=offers, products=products, lang=lang, dir=direction, langs=langs, base_url=BASE_URL,
                        alt_lang=other, alt_name=load(other_content / "ui.json")["lang_name"], **extra)
     # رقم إصدار لكل ملف ثابت (من محتواه) يُلحق برابطه، فيجلب المتصفح النسخة الجديدة بعد كل تعديل
     env.globals["ver"] = lambda rel: hashlib.md5((SRC / "assets" / rel).read_bytes()).hexdigest()[:8]
@@ -145,10 +151,12 @@ def build_lang(lang, direction, content, write):
             render("service.html", f"services/{t['slug']}/{s['page']}/index.html", nav="services", t=t, s=services[s["page"]], related=related)
     for o in offers:
         render("offer.html", f"offers/{o['slug']}/index.html", nav="services", o=o)
+    for pr in products:
+        render("product.html", f"products/{pr['slug']}/index.html", nav="products", pr=pr)
     # صفحة 404: روابطها مطلقة لأنها تُعرض على أي رابط غير موجود مهما كان عمقه. لا تدخل في rels ولا في خريطة الموقع.
     write(f"{lang}/404.html", env.get_template("404.html").render(root=f"/{lang}/", home=f"/{lang}/", assets="/assets/", nav="",
                                                               page_path="", alt_href=f"/{other}/"))
-    print(f"  dist/{lang}/: {len(rels)} صفحة  ({len(tracks)} مسارات، {len(services)} خدمة، {len(offers)} عروض)")
+    print(f"  dist/{lang}/: {len(rels)} صفحة  ({len(tracks)} مسارات، {len(services)} خدمة، {len(offers)} عروض، {len(products)} منتجات)")
     # صفحات لم تُعتمد للنشر بعد لا تدخل خريطة الموقع: مسار عليه internal_preview، وسياسة الخصوصية ما دامت عليها ملاحظة المسودة.
     # تدخل تلقائيًا عند حذف العلامة.
     hidden = [f"services/{t['slug']}/" for t in tracks if t.get("internal_preview")]

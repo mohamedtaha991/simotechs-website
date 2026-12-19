@@ -27,6 +27,14 @@
   {{ m.categories_tiles() }}
 </div></section>
 
+{# المنتجات: بطاقة عريضة لكل منتج من src/content/products #}
+{% if products %}
+<section class="sec" id="products"><div class="wrap">
+  <div class="center"><h2>{{ ui.products_page.index_title }}</h2><p>{{ ui.products_page.index_lead }}</p></div>
+  <div class="prod-list">{% for pr in products %}{{ m.product_feature(pr) }}{% endfor %}</div>
+</div></section>
+{% endif %}
+
 <section class="sec" id="how"><div class="wrap">
   <div class="center"><span class="eyebrow">{{ p.method_eyebrow }}</span><h2>{{ p.method_title }}</h2>
   <p>{{ p.method_lead }}</p></div>

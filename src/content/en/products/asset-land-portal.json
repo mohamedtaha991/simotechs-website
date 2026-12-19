@@ -1,0 +1,79 @@
+{
+  "name": "Assets & Land Portal",
+  "short": "Assets & Land Portal",
+  "seo_title": "Assets & Land Portal | Smart Geospatial Platform for Asset and Land Management | Spatial Intelligence",
+  "title": "From scattered data to the full picture on one screen",
+  "intro": "A platform that brings all of an organization's assets and land together on one interactive map, with a verified digital record for every asset, live indicators, and a smart assistant that answers in your own words.",
+  "card": "All of your assets and land on one map, with a verified digital record for every asset, live indicators, and a smart assistant that answers in your own words.",
+  "img": "sector-municipal",
+  "highlights": ["Interactive map", "Digital record per asset", "Smart assistant", "Full governance"],
+  "challenge_eyebrow": "Where it starts",
+  "challenge_title": "A simple question with no answer",
+  "challenge": [
+    "An organization owns hundreds of assets and land plots, yet one simple question is enough: Where is this asset? What condition is it in? How much does it earn? The search then begins across paper files, spreadsheets, and departments, and often ends in conflicting or outdated information.",
+    "The problem is not the assets. It is the lack of reliable information about them. That is where we started building the portal."
+  ],
+  "questions": ["Where is this asset?", "What condition is it in?", "How much does it earn?"],
+  "journey_eyebrow": "How it is built",
+  "journey_title": "Five steps from survey to decision",
+  "journey_lead": "We don't start with screens. We start on the ground. Each step builds on the one before until the organization has a single platform it can manage with confidence.",
+  "journey": [
+    {
+      "icon": "survey",
+      "title": "Know what you actually own",
+      "tag": "Field and desk survey",
+      "text": "No system can stand on data you don't trust, so we start on the ground. Field survey teams visit every site to inspect each asset, document its condition, and survey it. In parallel, the desk survey gathers title deeds, contracts, survey plans, and geographic data, which we then reconcile with what was found on site."
+    },
+    {
+      "icon": "data",
+      "title": "One source of truth",
+      "tag": "Unified database",
+      "text": "We turn the survey results into a unified geospatial database in which every asset has a complete digital record: its location and attributes, its ownership type (owned or leased), its investments, revenues, and expenses, its buildings, facilities, and their internal components with survey drawings, and all of its documents. For the first time, the organization has one approved version of its asset data."
+    },
+    {
+      "icon": "map",
+      "title": "See each asset as it really is",
+      "tag": "The GIS portal",
+      "text": "Data alone is not enough unless it is visible and easy to reach. The portal shows every asset on an interactive GIS map, with up-to-date aerial imagery of each asset on the ground, live indicators that put the full portfolio in front of decision makers, and every asset's record one click away."
+    },
+    {
+      "icon": "ai",
+      "title": "Ask and get the answer",
+      "tag": "The smart assistant",
+      "text": "The portal goes beyond traditional search with an AI-powered smart assistant. Ask your question in plain language, and it comes back with analysis, a report, and recommendations ready for decision making."
+    },
+    {
+      "icon": "shield",
+      "title": "Protect what was built",
+      "tag": "Governance and permissions",
+      "text": "Data this valuable needs strict governance. The portal gives the organization full control over data and permissions, a precise audit trail showing who changed what and when, a structured workflow for requesting and approving access, and complete management of users and files."
+    }
+  ],
+  "features_title": "What the portal offers",
+  "features": [
+    ["map", "Interactive map", "All of your assets and land on one GIS map."],
+    ["aerial", "Up-to-date aerial imagery", "See every asset as it really is on the ground."],
+    ["chart", "Live indicators", "The full portfolio in front of decision makers on one dashboard."],
+    ["folder", "A digital record per asset", "Location, ownership, revenues, expenses, buildings, and documents in one place."],
+    ["ai", "Smart assistant", "Ask in plain language and get analysis, reports, and recommendations."],
+    ["shield", "Controlled permissions", "Full access control and a structured workflow for requesting and approving access."],
+    ["history", "Audit trail", "Precise tracking of who changed what and when."],
+    ["users", "User and file management", "Complete management of user accounts and asset documents."]
+  ],
+  "outcome_eyebrow": "The result",
+  "outcome_title": "The answer now fits on one screen",
+  "outcome_text": "A question that used to take days is now answered in seconds.",
+  "outcome_from": "Days",
+  "outcome_to": "Seconds",
+  "outcomes": ["Every asset known and documented", "Every decision based on reliable data", "Every change recorded and accountable"],
+  "fit": "Suited to any organization that manages a portfolio of assets and land, public or private.",
+  "mock": {
+    "title": "Assets & Land Portal",
+    "search": "Search for an asset…",
+    "kpi": [["Assets", "1,248"], ["Area (ha)", "3,920"], ["Annual revenue", "86M"]],
+    "legend": ["Owned", "Leased", "Investment"],
+    "ask": "Which land plots are unused in the north of the city?",
+    "answer": "Found 14 plots (62 ha). A report with recommendations is ready.",
+    "aria": "Illustration of the Assets & Land Portal interface: a map of assets, indicators, and a smart assistant"
+  }
+}

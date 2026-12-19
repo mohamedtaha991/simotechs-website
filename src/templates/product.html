@@ -1,0 +1,61 @@
+{# صفحة المنتج. النص من src/content/products/<المنتج>.json #}
+{% extends "base.html" %}
+{% set p = ui.products_page %}
+{% block title %}{{ pr.seo_title }}{% endblock %}
+{% block description %}{{ pr.card }}{% endblock %}
+{% block main %}
+<section class="phead">{{ m.pic(pr.img, cls="bg", lazy=false) }}<div class="wrap">
+  <nav class="crumbs" aria-label="{{ ui.crumbs_aria }}"><a href="{{ root }}products/">{{ ui.nav.products }}</a></nav>
+  <h1>{{ pr.name }}</h1><p class="sub">{{ pr.title }}</p>
+  <p class="lead">{{ pr.intro }}</p>
+  <div class="actions"><a class="btn" href="{{ root }}contact/">{{ p.demo }}</a></div>
+</div></section>
+
+{# البداية: المشكلة، وبجانبها الأسئلة الثلاثة #}
+<section class="sec"><div class="wrap prod-challenge">
+  <div class="prose">
+    <span class="eyebrow">{{ pr.challenge_eyebrow }}</span>
+    <h2>{{ pr.challenge_title }}</h2>
+    {% for x in pr.challenge %}<p>{{ x }}</p>{% endfor %}
+  </div>
+  <ul class="prod-questions">{% for q in pr.questions %}<li>{{ q }}</li>{% endfor %}</ul>
+</div></section>
+
+{# رحلة البناء: خمس خطوات #}
+<section class="sec soft"><div class="wrap">
+  <div class="center"><span class="eyebrow">{{ pr.journey_eyebrow }}</span><h2>{{ pr.journey_title }}</h2><p>{{ pr.journey_lead }}</p></div>
+  <ol class="journey">
+    {% for s in pr.journey %}
+    <li>
+      <span class="j-ic">{{ m.icon(s.icon, 26) }}</span>
+      <div><span class="j-tag"><span class="j-n">{{ "%02d"|format(loop.index) }}</span>{{ s.tag }}</span><h3>{{ s.title }}</h3><p>{{ s.text }}</p></div>
+    </li>
+    {% endfor %}
+  </ol>
+</div></section>
+
+{# المزايا مع الرسم التوضيحي #}
+<section class="sec"><div class="wrap">
+  <div class="center"><h2>{{ pr.features_title }}</h2></div>
+  <figure class="prod-shot">{% include "art/portal.svg" %}<figcaption>{{ p.illustration }}</figcaption></figure>
+  <ul class="prod-feats">
+    {% for ic, t, d in pr.features %}<li><span class="ic">{{ m.icon(ic, 22) }}</span><h3>{{ t }}</h3><p>{{ d }}</p></li>{% endfor %}
+  </ul>
+</div></section>
+
+{# النتيجة #}
+<section class="prod-outcome"><div class="wrap">
+  <div>
+    <span class="eyebrow">{{ pr.outcome_eyebrow }}</span>
+    <h2>{{ pr.outcome_title }}</h2>
+    <p>{{ pr.outcome_text }}</p>
+    <ul class="ticks">{% for x in pr.outcomes %}<li>{{ x }}</li>{% endfor %}</ul>
+  </div>
+  <div class="prod-time" aria-hidden="true"><s>{{ pr.outcome_from }}</s><span class="arr">{{ "←" if dir == "rtl" else "→" }}</span><b>{{ pr.outcome_to }}</b></div>
+</div></section>
+
+<section class="close"><div class="wrap">
+  <div><h2>{{ p.demo }}</h2><p>{{ p.demo_lead }} {{ pr.fit }}</p></div>
+  <a class="btn" href="{{ root }}contact/">{{ p.demo }}</a>
+</div></section>
+{% endblock %}

@@ -41,6 +41,8 @@
         </div></div>
       </div>
 
+      {% if products %}<a href="{{ root }}products/"{% if nav == "products" %} aria-current="page"{% endif %}>{{ ui.nav.products }}</a>{% endif %}
+
       <div class="item"><button type="button" aria-expanded="false" aria-controls="mm-industries"{% if nav == "industries" %} aria-current="page"{% endif %}>{{ ui.nav.industries }}{{ m.chev() }}</button>
         <div class="mega" id="mm-industries"><div class="wrap">
           {# المجموعات الأربع من src/content/industry_groups.json ، كل رابط يذهب إلى قسمه في صفحة القطاعات #}
@@ -94,6 +96,7 @@
       <li><a href="{{ root }}leadership/">{{ ui.nav.leadership }}</a></li>
       <li><a href="{{ root }}industries/">{{ ui.nav.industries }}</a></li>
       <li><a href="{{ root }}services/">{{ ui.nav.services }}</a></li>
+      {% for pr in products %}<li><a href="{{ root }}products/{{ pr.slug }}/">{{ pr.short }}</a></li>{% endfor %}
       <li><a href="{{ root }}contact/">{{ ui.nav.contact }}</a></li>
     </ul></div>
     <div><h3>{{ ui.footer.contact }}</h3><ul>

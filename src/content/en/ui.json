@@ -8,6 +8,7 @@
   "nav": {
     "home": "Home",
     "services": "Services",
+    "products": "Products",
     "industries": "Industries",
     "about": "About Us",
     "leadership": "Leadership",
@@ -46,6 +47,19 @@
     "browse": "Explore",
     "services": "Track services",
     "back": "Back to "
+  },
+  "products_page": {
+    "title": "Products | Spatial Intelligence for Modern Technologies",
+    "description": "Ready-made platforms from Spatial Intelligence for Modern Technologies, built on our experience in geospatial and AI solutions, starting with the Assets & Land Portal.",
+    "head": "Our Products",
+    "lead": "Ready-made platforms built on our experience in geospatial and AI solutions, configured for each organization's data and environment.",
+    "eyebrow": "Product",
+    "more": "Explore the product",
+    "demo": "Request a demo",
+    "demo_lead": "We'll walk you through the portal on sample data and discuss how it would work with your organization's assets.",
+    "illustration": "Illustration",
+    "index_title": "Our Products",
+    "index_lead": "Ready-made platforms that shorten the path from data to decision."
   },
   "offer": {
     "how": "How it works",
