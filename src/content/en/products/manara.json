@@ -107,19 +107,18 @@
     },
     {
       "art": "manara-ai",
-      "title": "AI… ask Manara, get answers",
-      "text": "In Manara you ask in plain language, as you would ask an expert colleague. The AI analyzes the data, the map, and the aerial imagery together, then shows the answer on the map with clear insights and recommendations.",
+      "title": "AI… deeper insight into every asset",
+      "text": "In Manara, AI analyzes the data, the map, and the aerial imagery together: it reads each asset's condition and surroundings, checks the site's suitability for use against laws and regulations, and reveals what tables alone cannot show.",
       "points": [
-        "Plain-language queries, no complex search forms",
         "Aerial imagery analysis of asset condition and change",
         "Analysis of surrounding services",
-        "Site suitability for the proposed use",
+        "Site suitability for use under laws and regulations",
         "Deep analysis revealing hidden patterns and relationships",
-        "Development and investment recommendations"
+        "Recommendations for developing the asset"
       ],
       "labels": [
         [
-          "Your question, your words",
+          "Asset data",
           10,
           17
         ],
