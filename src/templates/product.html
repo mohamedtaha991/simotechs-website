@@ -33,10 +33,10 @@
           <ul class="ticks">{% for x in sl.points %}<li>{{ x }}</li>{% endfor %}</ul>
         </div>
         {% if sl.art is defined %}
-        {# رسم توضيحي (img/<art>.jpg) بدل لقطة الشاشة، وعليه أسماء الطبقات. labels: [النص، y٪] #}
+        {# رسم توضيحي (img/<art>.jpg) بدل لقطة الشاشة، وعليه أسماء الطبقات. labels: [النص، x٪ من اليسار، y٪] #}
         <figure class="ps-layers">
           <img src="{{ assets }}img/{{ sl.art }}.jpg" alt="{{ sl.title }}" loading="lazy" decoding="async">
-          <ul class="ps-labels">{% for t, y in sl.labels %}<li style="--y:{{ y }}%">{{ t }}</li>{% endfor %}</ul>
+          <ul class="ps-labels">{% for t, x, y in sl.labels %}<li style="--lx:{{ x }}%;--y:{{ y }}%">{{ t }}</li>{% endfor %}</ul>
         </figure>
         {% else %}
         <figure class="ps-shot"><img src="{{ assets }}img/portal/{{ sl.img }}.jpg" alt="{{ sl.title }}" loading="lazy" decoding="async"></figure>

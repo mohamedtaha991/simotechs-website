@@ -85,19 +85,52 @@
       "labels": [
         [
           "Spatial analysis",
+          77,
           27
         ],
         [
           "Roads & utilities",
+          77,
           43
         ],
         [
           "Asset boundaries",
+          77,
           59
         ],
         [
           "Aerial imagery",
+          77,
           80
+        ]
+      ]
+    },
+    {
+      "art": "manara-ai",
+      "title": "AI… ask Manara, get answers",
+      "text": "In Manara you ask in plain language, as you would ask an expert colleague. The AI analyzes the data, the map, and the aerial imagery together, then shows the answer on the map with clear insights and recommendations.",
+      "points": [
+        "Plain-language queries, no complex search forms",
+        "Aerial imagery analysis of asset condition and change",
+        "Analysis of surrounding services",
+        "Site suitability for the proposed use",
+        "Development and investment recommendations"
+      ],
+      "labels": [
+        [
+          "Your question, your words",
+          10,
+          17
+        ],
+        [
+          "Indicators & recommendations",
+          57,
+          21
+        ],
+        [
+          "Site & surroundings analysis",
+          56,
+          86
         ]
       ]
     },
