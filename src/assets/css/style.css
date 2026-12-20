@@ -778,7 +778,7 @@ html[lang="en"] .gov .c{font-size:23px;font-weight:700}
 .pslider:not(.js) .ps-ctrl{display:none}
 /* العرض يملأ باقي الشاشة تحت رأس الصفحة، فتظهر النقاط والأسهم بدون تمرير.
    --ps-top = ارتفاع شريط الموقع + رأس المنتج (يحسبه main.js، وهذه قيمة تقريبية بدونه) */
-.pslider{--ps-top:230px;--ps-h:max(440px,calc(100svh - var(--ps-top)))}
+.pslider{--ps-top:230px;--ps-h:clamp(440px,calc(100svh - var(--ps-top)),620px)}
 .ps-slide > .wrap{padding-block:24px 76px}
 .ps-ctrl{bottom:18px}
 .ps-spec .wrap{gap:44px}
@@ -837,3 +837,8 @@ html[lang="en"] .gov .c{font-size:23px;font-weight:700}
 .ps-slide.is-on .ps-labels li:nth-child(5){animation-delay:.6s}
 .ps-slide.is-on .ps-labels li:nth-child(n+6){animation-delay:.75s}
 @media (prefers-reduced-motion:reduce){.ps-slide.is-on *{animation:none!important}}
+/* المحتوى يبدأ من أعلى الشريحة بدل المنتصف حتى لا تبقى مسافة فارغة تحت رأس الصفحة */
+.ps-slide{align-items:flex-start}
+.ps-spec .wrap{align-items:start}
+.ps-slide > .wrap{padding-top:28px}
+.ps-hero .ps-copy{padding-top:40px}
