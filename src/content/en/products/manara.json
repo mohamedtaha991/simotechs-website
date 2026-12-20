@@ -112,5 +112,27 @@
         "Deeper analysis, export, and printing"
       ]
     }
+  ],
+  "hero_labels": [
+    [
+      "Attribute data",
+      15.6,
+      13
+    ],
+    [
+      "Files & documents",
+      49,
+      8
+    ],
+    [
+      "Coordinates",
+      12,
+      54
+    ],
+    [
+      "Geometry",
+      31,
+      84
+    ]
   ]
 }

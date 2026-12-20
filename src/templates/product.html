@@ -10,7 +10,11 @@
 <section class="pslider" data-slider aria-roledescription="carousel" aria-label="{{ p.slides_aria }}">
   <div class="ps-slides">
     <div class="ps-slide ps-hero is-on" role="group" aria-roledescription="slide" aria-label="1 / {{ pr.slides|length + 1 }}">
-      <img class="ps-bg" src="{{ assets }}img/{{ pr.hero_img }}.jpg" alt="" decoding="async">
+      {# الصورة في جانب، وعليها أسماء مكونات الأصل بلغة الصفحة. hero_labels: [النص، x٪، y٪] من طرف الصورة الخارجي #}
+      <div class="ps-art">
+        <img class="ps-bg" src="{{ assets }}img/{{ pr.hero_img }}.jpg" alt="" decoding="async">
+        <ul class="ps-labels">{% for t, x, y in pr.hero_labels %}<li style="--x:{{ x }}%;--y:{{ y }}%">{{ t }}</li>{% endfor %}</ul>
+      </div>
       <div class="wrap"><div class="ps-copy">
         <nav class="crumbs" aria-label="{{ ui.crumbs_aria }}"><a href="{{ root }}products/">{{ ui.nav.products }}</a></nav>
         <h1>{{ pr.name }}</h1>
