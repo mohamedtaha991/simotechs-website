@@ -790,18 +790,18 @@ html[lang="en"] .gov .c{font-size:23px;font-weight:700}
 .ps-shot{width:min(100%,calc((var(--ps-h) - 110px) * 1.9))}
 .ps-art{width:min(64%,calc((var(--ps-h) - 40px) * 16 / 9))}
 @media (max-width:900px){.pslider{--ps-h:auto}.ps-slide{height:auto}.ps-layers,.ps-shot{width:100%}}
-.prod-head{background:#fff;padding-block:22px 22px}
+.prod-head{background:#fff;padding-block:16px}
 .prod-head .wrap{display:flex;align-items:flex-end;justify-content:space-between;gap:40px}
-.prod-head h1{margin:2px 0 0;font-size:clamp(26px,2.6vw,36px);font-weight:800;line-height:1.35}
-.prod-head .lead{margin:4px 0 0;max-width:52em;font-size:clamp(16px,1.25vw,18px);line-height:1.7;color:var(--ink-2)}
+.prod-head h1{margin:0;font-size:clamp(22px,1.9vw,28px);font-weight:800;line-height:1.35}
+.prod-head .lead{margin:2px 0 0;max-width:60em;font-size:15.5px;line-height:1.6;color:var(--ink-2)}
 .prod-head .actions{flex:none}
 .prod-head .crumbs{margin:0;color:var(--ink-2)}
 .prod-head .crumbs a{color:var(--teal);border-bottom-color:rgba(0,121,193,.35)}
 .ps-hero h2{font-size:clamp(28px,3.2vw,42px);font-weight:800}
 @media (max-width:900px){.prod-head .wrap{flex-direction:column;align-items:flex-start;gap:18px}}
-@media (min-width:901px) and (max-height:780px){.prod-head{padding-block:12px}.prod-head .lead{font-size:15px;line-height:1.6}.prod-head h1{font-size:28px}.ps-spec h2,.ps-hero h2{font-size:24px}.pslider .lead{font-size:15px;line-height:1.65}.ps-spec .ticks li{font-size:14px;padding-block:3px}.ps-slide > .wrap{padding-block:14px 66px}.ps-spec .eyebrow{font-size:12px}}
+@media (min-width:901px) and (max-height:780px){.prod-head{padding-block:10px}.prod-head .lead{font-size:14.5px}.prod-head h1{font-size:22px}.ps-spec h2,.ps-hero h2{font-size:24px}.pslider .lead{font-size:15px;line-height:1.65}.ps-spec .ticks li{font-size:14px;padding-block:3px}.ps-slide > .wrap{padding-block:14px 66px}.ps-spec .eyebrow{font-size:12px}}
 /* الشرائح بخلفية بيضاء (طلب محمد): نص داكن، وسوم بيضاء بإطار أزرق */
-.pslider{color:var(--ink);border-block:1px solid var(--line);background:linear-gradient(rgba(0,121,193,.05) 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,rgba(0,121,193,.05) 1px,transparent 1px) 0 0/44px 44px,radial-gradient(ellipse at 15% 0%,#eef6fc 0%,#fff 60%)}
+.pslider{color:var(--ink);border-block:1px solid var(--line);background:linear-gradient(rgba(0,121,193,.11) 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,rgba(0,121,193,.11) 1px,transparent 1px) 0 0/44px 44px,radial-gradient(ellipse at 15% 0%,#eef6fc 0%,#fff 60%)}
 .ps-spec{background:none;color:var(--ink)}
 .ps-layers img,.ps-hero .ps-bg{mix-blend-mode:multiply}
 .pslider .lead{color:var(--ink-2)}
@@ -819,3 +819,21 @@ html[lang="en"] .gov .c{font-size:23px;font-weight:700}
 .ps-arrow:hover,.ps-play:hover{background:#f2f6f9}
 @media (max-width:900px){.ps-spec .wrap{grid-template-columns:1fr;gap:28px;padding-block:48px 100px}.ps-slide{min-height:0}}
 @media (prefers-reduced-motion:reduce){.ps-slide,.ps-slide.is-on{transition:none}}
+
+/* حركة خفيفة في العرض: الصورة تطفو ببطء، والنص يظهر متدرجًا مع كل شريحة */
+.prod-head .btn{padding:10px 20px;font-size:15px}
+@keyframes ps-float{from{translate:0 -7px}to{translate:0 7px}}
+@keyframes ps-in{from{opacity:0;translate:0 18px}to{opacity:1;translate:0 0}}
+@keyframes ps-zoom{from{opacity:0;scale:.96}to{opacity:1;scale:1}}
+.ps-slide.is-on .ps-layers,.ps-slide.is-on .ps-shot,.ps-slide.is-on .ps-art{animation:ps-zoom .9s ease both,ps-float 6s ease-in-out .9s infinite alternate}
+.ps-slide.is-on .ps-copy > *{animation:ps-in .7s ease both}
+.ps-slide.is-on .ps-copy > :nth-child(2){animation-delay:.1s}
+.ps-slide.is-on .ps-copy > :nth-child(3){animation-delay:.2s}
+.ps-slide.is-on .ps-copy > :nth-child(4){animation-delay:.3s}
+.ps-slide.is-on .ps-labels li{animation:ps-in .6s ease both}
+.ps-slide.is-on .ps-labels li:nth-child(2){animation-delay:.15s}
+.ps-slide.is-on .ps-labels li:nth-child(3){animation-delay:.3s}
+.ps-slide.is-on .ps-labels li:nth-child(4){animation-delay:.45s}
+.ps-slide.is-on .ps-labels li:nth-child(5){animation-delay:.6s}
+.ps-slide.is-on .ps-labels li:nth-child(n+6){animation-delay:.75s}
+@media (prefers-reduced-motion:reduce){.ps-slide.is-on *{animation:none!important}}
