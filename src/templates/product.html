@@ -7,20 +7,28 @@
 {% block main %}
 {# عرض الشرائح: الأولى تعريف بالمنتج على صورة الخلفية (img/<hero_img>.jpg)، والباقي مواصفات من pr.slides، كل شريحة بلقطة من المنصة (img/portal/).
    التنقل والتشغيل التلقائي في assets/js/main.js (data-slider). بدون JavaScript تظهر الشريحة الأولى فقط #}
+{# رأس الصفحة ثابت فوق العرض: اسم المنتج ونبذة عنه، والشرائح تتحرك تحته #}
+<section class="prod-head">
+  <div class="wrap">
+    <div class="ph-copy">
+      <nav class="crumbs" aria-label="{{ ui.crumbs_aria }}"><a href="{{ root }}products/">{{ ui.nav.products }}</a></nav>
+      <h1>{{ pr.name }}</h1>
+      <p class="lead">{{ pr.intro }}</p>
+    </div>
+    <div class="actions"><a class="btn" href="{{ root }}contact/">{{ p.demo }}</a></div>
+  </div>
+</section>
 <section class="pslider" data-slider aria-roledescription="carousel" aria-label="{{ p.slides_aria }}">
   <div class="ps-slides">
     <div class="ps-slide ps-hero is-on" role="group" aria-roledescription="slide" aria-label="1 / {{ pr.slides|length + 1 }}">
       {# الصورة في جانب، وعليها أسماء مكونات الأصل بلغة الصفحة. hero_labels: [النص، x٪، y٪] من طرف الصورة الخارجي #}
       <div class="ps-art">
         <img class="ps-bg" src="{{ assets }}img/{{ pr.hero_img }}.jpg" alt="" decoding="async">
-        <p class="ps-art-title"><span>{{ pr.hero_art_title }}</span></p>
         <ul class="ps-labels">{% for t, x, y in pr.hero_labels %}<li style="--x:{{ x }}%;--y:{{ y }}%">{{ t }}</li>{% endfor %}</ul>
       </div>
       <div class="wrap"><div class="ps-copy">
-        <nav class="crumbs" aria-label="{{ ui.crumbs_aria }}"><a href="{{ root }}products/">{{ ui.nav.products }}</a></nav>
-        <h1>{{ pr.name }}</h1>
-        <p class="lead">{{ pr.intro }}</p>
-        <div class="actions"><a class="btn" href="{{ root }}contact/">{{ p.demo }}</a></div>
+        <h2>{{ pr.hero_art_title }}</h2>
+        <p class="lead">{{ pr.hero_text }}</p>
       </div></div>
     </div>
     {% for sl in pr.slides %}
