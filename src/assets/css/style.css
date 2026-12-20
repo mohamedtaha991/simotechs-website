@@ -760,8 +760,8 @@ html[lang="en"] .gov .c{font-size:23px;font-weight:700}
 .ps-shot{margin:0;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 40px 90px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.12)}
 .ps-shot img{width:100%;height:auto}
 .ps-layers{margin:0;position:relative}
-.ps-layers img{width:100%;height:auto;-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%)}
-.ps-layers .ps-labels li,[dir="ltr"] .ps-layers .ps-labels li{inset-inline-end:auto;left:var(--lx);transform:translateY(-50%)}
+.ps-layers img{width:100%;height:auto;-webkit-mask-image:linear-gradient(to right,transparent,#000 10%,#000 90%,transparent),linear-gradient(to bottom,transparent,#000 12%,#000 88%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 10%,#000 90%,transparent),linear-gradient(to bottom,transparent,#000 12%,#000 88%,transparent);mask-composite:intersect}
+.ps-layers .ps-labels li,[dir="ltr"] .ps-layers .ps-labels li{inset-inline-end:auto;left:var(--lx);transform:translate(-50%,-50%)}
 .ps-ctrl{position:absolute;z-index:5;inset-inline:0;bottom:30px;display:flex;align-items:center;gap:14px}
 .ps-dots{display:flex;gap:8px}
 .ps-dots button{width:10px;height:10px;padding:0;border-radius:999px;border:0;background:rgba(255,255,255,.35);cursor:pointer;transition:width .3s,background .3s}

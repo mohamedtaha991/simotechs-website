@@ -85,22 +85,22 @@
       "labels": [
         [
           "Spatial analysis",
-          77,
+          88,
           27
         ],
         [
           "Roads & utilities",
-          77,
+          88,
           43
         ],
         [
           "Asset boundaries",
-          77,
+          88,
           59
         ],
         [
           "Aerial imagery",
-          77,
+          88,
           80
         ]
       ]
@@ -118,19 +118,34 @@
       ],
       "labels": [
         [
-          "Asset data",
-          10,
+          "Asset",
+          50,
+          38
+        ],
+        [
+          "School · 420 m",
+          31,
           17
         ],
         [
-          "Indicators & recommendations",
-          57,
-          21
+          "Hospital · 650 m",
+          70,
+          15
         ],
         [
-          "Site & surroundings analysis",
-          56,
-          86
+          "Police · 380 m",
+          83,
+          57
+        ],
+        [
+          "Secondary road · 90 m",
+          14,
+          49
+        ],
+        [
+          "Main road · 120 m",
+          42,
+          83
         ]
       ]
     },
