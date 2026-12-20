@@ -12,9 +12,9 @@
     "Smart assistant",
     "Full governance"
   ],
-  "journey_eyebrow": "The build journey",
-  "journey_title": "Building Manara, from inventory to go-live",
-  "journey_lead": "It started with a simple question nobody could answer: Where is this asset? What condition is it in? How much does it earn? The problem was not the assets, but the lack of reliable information about them. So we started on the ground.",
+  "journey_eyebrow": "",
+  "journey_title": "The asset inventory journey",
+  "journey_lead": "Our methodology for inventorying the assets of government entities and private companies",
   "journey": [
     {
       "photo": "inventory",

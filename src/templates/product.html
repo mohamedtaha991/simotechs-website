@@ -63,7 +63,7 @@
 
 {# رحلة البناء: كل خطوة نص في جانب وصورتها (img/journey/<photo>.jpg) في الجانب الآخر، والجانبان يتبادلان #}
 <section class="sec soft"><div class="wrap">
-  <div class="center"><span class="eyebrow">{{ pr.journey_eyebrow }}</span><h2>{{ pr.journey_title }}</h2><p>{{ pr.journey_lead }}</p></div>
+  <div class="center">{% if pr.journey_eyebrow %}<span class="eyebrow">{{ pr.journey_eyebrow }}</span>{% endif %}<h2>{{ pr.journey_title }}</h2><p>{{ pr.journey_lead }}</p></div>
   <ol class="journey">
     {% for s in pr.journey %}
     <li>
