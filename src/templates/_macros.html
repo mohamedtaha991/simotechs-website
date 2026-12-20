@@ -93,10 +93,10 @@
 <svg viewBox="0 0 24 24" width="{{ size }}" height="{{ size }}" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{{ paths[name]|safe }}</svg>
 {% endmacro %}
 
-{# بطاقة منتج عريضة: أول لقطة من gallery في جانب، والاسم والوصف والمزايا والزر في الجانب الآخر #}
+{# بطاقة منتج عريضة: لقطة أول شريحة مواصفات في جانب، والاسم والوصف والمزايا والزر في الجانب الآخر #}
 {% macro product_feature(pr) %}
 <article class="prod-feature">
-  <a class="prod-art" href="{{ root }}products/{{ pr.slug }}/" tabindex="-1" aria-hidden="true"><img src="{{ assets }}img/portal/{{ pr.gallery[0][0] }}.jpg" alt="" loading="lazy" decoding="async"></a>
+  <a class="prod-art" href="{{ root }}products/{{ pr.slug }}/" tabindex="-1" aria-hidden="true"><img src="{{ assets }}img/portal/{{ pr.slides[0].img }}.jpg" alt="" loading="lazy" decoding="async"></a>
   <div class="prod-copy">
     <span class="eyebrow">{{ ui.products_page.eyebrow }}</span>
     <h3><a href="{{ root }}products/{{ pr.slug }}/">{{ pr.name }}</a></h3>

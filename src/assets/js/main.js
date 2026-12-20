@@ -136,3 +136,35 @@ if (lead) {
     }
   });
 }
+
+// عرض الشرائح في صفحة المنتج: أسهم ونقاط وتشغيل تلقائي كل 7 ثوانٍ، يتوقف عند المرور أو التركيز أو طلب تقليل الحركة
+document.querySelectorAll("[data-slider]").forEach((root) => {
+  const slides = [...root.querySelectorAll(".ps-slide")];
+  const dots = [...root.querySelectorAll(".ps-dots button")];
+  const play = root.querySelector(".ps-play");
+  if (slides.length < 2) return;
+  root.classList.add("js");
+  let i = 0, timer = null, hold = false;
+  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let paused = reduce;
+  const show = (n) => {
+    i = (n + slides.length) % slides.length;
+    slides.forEach((s, k) => { s.classList.toggle("is-on", k === i); s.hidden = k !== i; });
+    dots.forEach((d, k) => d.setAttribute("aria-current", k === i ? "true" : "false"));
+  };
+  const tick = () => { clearInterval(timer); if (!paused && !hold) timer = setInterval(() => show(i + 1), 7000); };
+  const setPaused = (v) => { paused = v; play.setAttribute("aria-pressed", v); play.setAttribute("aria-label", v ? T.play : T.pause); tick(); };
+  root.querySelectorAll(".ps-arrow").forEach((b) => b.addEventListener("click", () => { show(i + Number(b.dataset.dir)); tick(); }));
+  dots.forEach((d, k) => d.addEventListener("click", () => { show(k); tick(); }));
+  play.addEventListener("click", () => setPaused(!paused));
+  root.addEventListener("mouseenter", () => { hold = true; tick(); });
+  root.addEventListener("mouseleave", () => { hold = false; tick(); });
+  root.addEventListener("focusin", () => { hold = true; tick(); });
+  root.addEventListener("focusout", () => { hold = false; tick(); });
+  root.addEventListener("keydown", (e) => {
+    if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+    const fwd = (e.key === "ArrowRight") !== RTL;
+    show(i + (fwd ? 1 : -1)); tick();
+  });
+  show(0); setPaused(paused);
+});

@@ -1,26 +1,44 @@
 {# صفحة المنتج. النص من src/content/products/<المنتج>.json
-   الترتيب: تعريف مختصر، ثم شاشات من المنتج، ثم رحلة البناء خطوة خطوة بجانب كل خطوة رسمها (templates/art/journey/<art>.svg)، ثم النتيجة #}
+   الترتيب: عرض شرائح (تعريف ثم المواصفات بلقطات من المنصة)، ثم رحلة البناء خطوة خطوة بجانب كل خطوة رسمها (templates/art/journey/<art>.svg)، ثم النتيجة #}
 {% extends "base.html" %}
 {% set p = ui.products_page %}
 {% block title %}{{ pr.seo_title }}{% endblock %}
 {% block description %}{{ pr.card }}{% endblock %}
 {% block main %}
-<section class="phead">{{ m.pic(pr.img, cls="bg", lazy=false) }}<div class="wrap">
-  <nav class="crumbs" aria-label="{{ ui.crumbs_aria }}"><a href="{{ root }}products/">{{ ui.nav.products }}</a></nav>
-  <h1>{{ pr.name }}</h1><p class="sub">{{ pr.title }}</p>
-  <p class="lead">{{ pr.intro }}</p>
-  <div class="actions"><a class="btn" href="{{ root }}contact/">{{ p.demo }}</a></div>
-</div></section>
-
-{# شاشات من البوابة (src/assets/img/portal/). البيانات مخفية فيها. الأولى عريضة والباقي ثلاثة أعمدة #}
-<section class="sec"><div class="wrap">
-  <div class="center"><h2>{{ pr.gallery_title }}</h2><p>{{ pr.gallery_note }}</p></div>
-  <ul class="prod-gallery">
-    {% for img, cap in pr.gallery %}
-    <li><a href="{{ assets }}img/portal/{{ img }}.jpg" target="_blank" rel="noopener"><img src="{{ assets }}img/portal/{{ img }}.jpg" alt="{{ cap }}"{% if not loop.first %} loading="lazy"{% endif %} decoding="async"></a><p>{{ cap }}</p></li>
+{# عرض الشرائح: الأولى تعريف بالمنتج على صورة الخلفية (img/<hero_img>.jpg)، والباقي مواصفات من pr.slides، كل شريحة بلقطة من المنصة (img/portal/).
+   التنقل والتشغيل التلقائي في assets/js/main.js (data-slider). بدون JavaScript تظهر الشريحة الأولى فقط #}
+<section class="pslider" data-slider aria-roledescription="carousel" aria-label="{{ p.slides_aria }}">
+  <div class="ps-slides">
+    <div class="ps-slide ps-hero is-on" role="group" aria-roledescription="slide" aria-label="1 / {{ pr.slides|length + 1 }}">
+      <img class="ps-bg" src="{{ assets }}img/{{ pr.hero_img }}.jpg" alt="" decoding="async">
+      <div class="wrap"><div class="ps-copy">
+        <nav class="crumbs" aria-label="{{ ui.crumbs_aria }}"><a href="{{ root }}products/">{{ ui.nav.products }}</a></nav>
+        <h1>{{ pr.name }}</h1><p class="sub">{{ pr.title }}</p>
+        <p class="lead">{{ pr.intro }}</p>
+        <div class="actions"><a class="btn" href="{{ root }}contact/">{{ p.demo }}</a></div>
+      </div></div>
+    </div>
+    {% for sl in pr.slides %}
+    <div class="ps-slide ps-spec" role="group" aria-roledescription="slide" aria-label="{{ loop.index + 1 }} / {{ pr.slides|length + 1 }}" hidden>
+      <div class="wrap">
+        <div class="ps-copy">
+          <span class="eyebrow">{{ pr.slides_eyebrow }} · {{ "%02d"|format(loop.index) }}</span>
+          <h2>{{ sl.title }}</h2>
+          <p class="lead">{{ sl.text }}</p>
+          <ul class="ticks">{% for x in sl.points %}<li>{{ x }}</li>{% endfor %}</ul>
+        </div>
+        <figure class="ps-shot"><img src="{{ assets }}img/portal/{{ sl.img }}.jpg" alt="{{ sl.title }}" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
     {% endfor %}
-  </ul>
-</div></section>
+  </div>
+  <div class="ps-ctrl wrap">
+    <button type="button" class="ps-arrow" data-dir="-1" aria-label="{{ p.prev }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+    <div class="ps-dots">{% for i in range(pr.slides|length + 1) %}<button type="button" aria-label="{{ p.goto|format(i + 1) }}"{% if loop.first %} aria-current="true"{% endif %}></button>{% endfor %}</div>
+    <button type="button" class="ps-arrow" data-dir="1" aria-label="{{ p.next }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+    <button type="button" class="ps-play" aria-pressed="false"><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7z"/></svg></button>
+  </div>
+</section>
 
 {# رحلة البناء: كل خطوة نص في جانب ورسم في الجانب الآخر، والجانبان يتبادلان #}
 <section class="sec soft"><div class="wrap">

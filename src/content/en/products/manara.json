@@ -70,24 +70,47 @@
     "Every change recorded and accountable"
   ],
   "fit": "Suited to any organization that manages a portfolio of assets and land, public or private.",
-  "gallery_title": "Screens from Manara",
-  "gallery_note": "Real screenshots of the platform with all data hidden.",
-  "gallery": [
-    [
-      "portal-map",
-      "Interactive map and an asset record with photos and data"
-    ],
-    [
-      "portal-dashboard",
-      "Indicators dashboard: the full portfolio by region"
-    ],
-    [
-      "portal-3d",
-      "A land plot on 3D imagery"
-    ],
-    [
-      "portal-assistant",
-      "An analytical report from the smart assistant"
-    ]
+  "hero_img": "manara-hero",
+  "slides_eyebrow": "Specifications",
+  "slides": [
+    {
+      "img": "portal-map",
+      "title": "Interactive map and asset record",
+      "text": "All of your assets and land on one map, with every asset's record one click away.",
+      "points": [
+        "A GIS map with land and building layers",
+        "Up-to-date aerial imagery of every site",
+        "A digital record per asset: ownership, revenue, buildings, photos, and documents"
+      ]
+    },
+    {
+      "img": "portal-dashboard",
+      "title": "Indicators dashboard",
+      "text": "The full portfolio in front of decision makers on one screen.",
+      "points": [
+        "Live indicators for asset counts and areas",
+        "Asset distribution by region on an interactive map",
+        "Land status, implementation, valuation, and survey coverage"
+      ]
+    },
+    {
+      "img": "portal-3d",
+      "title": "3D view",
+      "text": "See each plot with its terrain and boundaries as it really is.",
+      "points": [
+        "Plot boundaries on 3D imagery",
+        "Read the terrain, roads, and surroundings of every asset"
+      ]
+    },
+    {
+      "img": "portal-assistant",
+      "title": "Smart assistant",
+      "text": "Ask in plain language and get a report ready for decisions.",
+      "points": [
+        "Plain-language questions about assets and land",
+        "Reports with summary, key findings, risks, and recommendations",
+        "Deeper analysis, export, and printing"
+      ]
+    }
   ]
 }
