@@ -96,7 +96,7 @@
 {# بطاقة منتج عريضة: لقطة أول شريحة مواصفات في جانب، والاسم والوصف والمزايا والزر في الجانب الآخر #}
 {% macro product_feature(pr) %}
 <article class="prod-feature">
-  <a class="prod-art" href="{{ root }}products/{{ pr.slug }}/" tabindex="-1" aria-hidden="true"><img src="{{ assets }}img/portal/{{ pr.slides[0].img }}.jpg" alt="" loading="lazy" decoding="async"></a>
+  <a class="prod-art" href="{{ root }}products/{{ pr.slug }}/" tabindex="-1" aria-hidden="true"><img src="{{ assets }}img/portal/{{ (pr.slides|selectattr('img', 'defined')|first).img }}.jpg" alt="" loading="lazy" decoding="async"></a>
   <div class="prod-copy">
     <span class="eyebrow">{{ ui.products_page.eyebrow }}</span>
     <h3><a href="{{ root }}products/{{ pr.slug }}/">{{ pr.name }}</a></h3>

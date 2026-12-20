@@ -74,6 +74,34 @@
   "slides_eyebrow": "Specifications",
   "slides": [
     {
+      "art": "manara-gis",
+      "title": "GIS… the heart of Manara",
+      "text": "In Manara, the map is not just a display; it is the foundation everything rests on. Every asset is tied to its true location and boundaries on the ground, revealing its area, surroundings, and relationship to what lies around it, turning silent tables into a clear spatial picture that supports decisions.",
+      "points": [
+        "Every asset with its precise location and boundaries",
+        "Spatial analysis of areas, surroundings, and proximity",
+        "Up-to-date aerial imagery showing each asset as it is"
+      ],
+      "labels": [
+        [
+          "Spatial analysis",
+          27
+        ],
+        [
+          "Roads & utilities",
+          43
+        ],
+        [
+          "Asset boundaries",
+          59
+        ],
+        [
+          "Aerial imagery",
+          80
+        ]
+      ]
+    },
+    {
       "img": "portal-map",
       "title": "Interactive map and asset record",
       "text": "All of your assets and land on one map, with every asset's record one click away.",
