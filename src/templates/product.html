@@ -34,7 +34,6 @@
     <div class="ps-slide ps-spec" role="group" aria-roledescription="slide" aria-label="{{ loop.index + 1 }} / {{ pr.slides|length + 1 }}" hidden>
       <div class="wrap">
         <div class="ps-copy">
-          <span class="eyebrow">{{ pr.slides_eyebrow }} · {{ "%02d"|format(loop.index) }}</span>
           <h2>{{ sl.title }}</h2>
           <p class="lead">{{ sl.text }}</p>
           <ul class="ticks">{% for x in sl.points %}<li>{{ x }}</li>{% endfor %}</ul>
