@@ -29,8 +29,8 @@
   scene.background = new T.Color(BG);
   scene.fog = new T.Fog(BG, 170, 430);
   const camera = new T.PerspectiveCamera(38, 1, 1, 1200);
-  scene.add(new T.AmbientLight(0xffffff, 0.72));
-  const sun = new T.DirectionalLight(0xffffff, 0.55); sun.position.set(-80, 160, 60); scene.add(sun);
+  scene.add(new T.AmbientLight(0xffffff, 0.62));
+  const sun = new T.DirectionalLight(0xffffff, 0.7); sun.position.set(-80, 160, 60); scene.add(sun);
 
   const city = new T.Group(); city.rotation.y = -0.18; scene.add(city);
 
@@ -66,7 +66,7 @@
   const lp = new Float32Array(minor.length * 6);
   minor.forEach((s, i) => lp.set([s[0], 0.06, s[1], s[2], 0.06, s[3]], i * 6));
   lineGeo.setAttribute("position", new T.BufferAttribute(lp, 3));
-  const roads = new T.LineSegments(lineGeo, new T.LineBasicMaterial({ color: 0x8dbbdc, transparent: true, opacity: 0.8 }));
+  const roads = new T.LineSegments(lineGeo, new T.LineBasicMaterial({ color: 0x5f9cc8, transparent: true, opacity: 0.85 }));
   city.add(roads);
 
   // الطرق الرئيسية شرائط مضيئة بعرض ثابت
@@ -105,7 +105,7 @@
   const boxGeo = new T.BoxGeometry(1, 1, 1); boxGeo.translate(0, 0.5, 0);
   const bMat = new T.MeshLambertMaterial({ color: 0xffffff });
   const bMesh = new T.InstancedMesh(boxGeo, bMat, blds.length);
-  const lo = new T.Color(0xe3eef7), hi = new T.Color(0x0079c1), col = new T.Color();
+  const lo = new T.Color(0xb9d5ea), hi = new T.Color(0x005e95), col = new T.Color();
   blds.forEach((b, i) => { col.copy(lo).lerp(hi, Math.min(1, b.h / 26)); bMesh.setColorAt(i, col); });
   city.add(bMesh);
   const m4 = new T.Matrix4(), pos = new T.Vector3(), quat = new T.Quaternion(), scl = new T.Vector3();
