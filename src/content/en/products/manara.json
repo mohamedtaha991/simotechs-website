@@ -1,0 +1,309 @@
+{
+  "name": "Manara Asset & Land Management Platform",
+  "short": "Manara",
+  "seo_title": "Manara Asset & Land Management Platform | Smart Geospatial Platform | Spatial Intelligence",
+  "title": "From scattered data to the full picture on one screen",
+  "intro": "An all-in-one platform that gives government entities and real estate companies everything they need to manage their assets, land, and facilities in one place.",
+  "card": "All of your assets and land on one map, with a verified digital record for every asset, live indicators, and a smart assistant that answers in your own words.",
+  "img": "sector-municipal",
+  "highlights": [
+    "Interactive map",
+    "Digital record per asset",
+    "Smart assistant",
+    "Full governance"
+  ],
+  "journey_eyebrow": "",
+  "journey_title": "The asset inventory journey",
+  "journey_lead": "Our methodology for inventorying the assets of government entities and private companies",
+  "journey": [
+    {
+      "photo": "inventory",
+      "title": "Comprehensive asset inventory",
+      "text": "We start by gathering every asset that belongs to the organization and preparing a documented list, confirmed with the organization, that becomes the scope of the inventory.",
+      "alt": "A team planning an asset inventory on a city map"
+    },
+    {
+      "photo": "field",
+      "title": "Field survey",
+      "text": "We capture each asset as it is on the ground: encroachments, photos, the condition and engineering specifications of its buildings and facilities, the state of its surroundings, and everything related to it on site. It can also be captured with ultra-high-resolution drone imagery, giving stakeholders a true picture of the asset.",
+      "alt": "A surveyor locating a building with a GNSS receiver and recording data on a tablet"
+    },
+    {
+      "photo": "desk",
+      "title": "Desk survey",
+      "text": "Running in parallel with the field survey, we gather every document, record, and file related to each asset, on paper or digital, and organize them so they are ready for the data collection stage.",
+      "alt": "An employee organizing files, deeds, and plans at a desk"
+    },
+    {
+      "photo": "database",
+      "title": "Central database design",
+      "text": "We design the central database around the organization's needs and the nature of its assets, since every organization's assets are different. The result is a sustainable, scalable central database that stores data in an organized way for future use.",
+      "alt": "An engineer designing a database schema on a computer"
+    },
+    {
+      "photo": "migration",
+      "title": "Data migration",
+      "text": "We move everything collected in the field and the office into the database in an organized way, using purpose-built applications and the design standards from the previous stage, so we have a complete asset database ready for the platform setup.",
+      "alt": "A specialist migrating data from spreadsheets to the database"
+    },
+    {
+      "photo": "setup",
+      "title": "Portal setup",
+      "text": "We adapt the portal to the organization's data and new requirements, so Manara fits the nature of its assets and the way it works.",
+      "alt": "A technical team configuring the GIS portal"
+    },
+    {
+      "photo": "launch",
+      "title": "Go-live",
+      "text": "We deploy the portal on the organization's internal servers, run initial tests, set up permissions and add users, then launch the platform on the central data so the organization can start working on it.",
+      "alt": "The organization's team watching the platform launch on a large screen"
+    }
+  ],
+  "outcome_eyebrow": "The result",
+  "outcome_title": "The answer now fits on one screen",
+  "outcome_text": "A question that used to take days is now answered in seconds.",
+  "outcome_from": "Days",
+  "outcome_to": "Seconds",
+  "outcomes": [
+    "Every asset known and documented",
+    "Every decision based on reliable data",
+    "Every change recorded and accountable"
+  ],
+  "fit": "Suited to any organization that manages a portfolio of assets and land, public or private.",
+  "hero_img": "manara-hero",
+  "slides_eyebrow": "Specifications",
+  "slides": [
+    {
+      "art": "manara-gis",
+      "title": "GIS… the heart of Manara",
+      "text": "In Manara, the map is not just a display; it is the foundation everything rests on. Every asset is tied to its true location and boundaries on the ground, revealing its area, surroundings, and relationship to what lies around it, turning silent tables into a clear spatial picture that supports decisions.",
+      "points": [
+        "Every asset with its precise location and boundaries",
+        "Spatial analysis of areas, surroundings, and proximity",
+        "Up-to-date aerial imagery showing each asset as it is"
+      ],
+      "labels": [
+        [
+          "Spatial analysis",
+          88,
+          27
+        ],
+        [
+          "Roads & utilities",
+          88,
+          43
+        ],
+        [
+          "Asset boundaries",
+          88,
+          59
+        ],
+        [
+          "Aerial imagery",
+          88,
+          80
+        ]
+      ]
+    },
+    {
+      "art": "manara-ai",
+      "title": "AI… deeper insight into every asset",
+      "text": "Manara's AI analyzes the data, the map, and aerial imagery together: it reads each asset's condition and surroundings, checks site suitability against laws and regulations, and reveals what tables alone cannot show.",
+      "points": [
+        "Aerial imagery analysis of asset condition and change",
+        "Analysis of surrounding services",
+        "Site suitability for use under laws and regulations",
+        "Deep analysis revealing hidden patterns and relationships",
+        "Recommendations for developing the asset"
+      ],
+      "labels": [
+        [
+          "Asset",
+          50,
+          38
+        ],
+        [
+          "School · 420 m",
+          31,
+          17
+        ],
+        [
+          "Hospital · 650 m",
+          70,
+          15
+        ],
+        [
+          "Police · 380 m",
+          83,
+          57
+        ],
+        [
+          "Secondary road · 90 m",
+          14,
+          49
+        ],
+        [
+          "Main road · 120 m",
+          42,
+          83
+        ]
+      ]
+    },
+    {
+      "art": "manara-docs",
+      "title": "Complete document management for every asset",
+      "text": "In Manara, every asset has a digital file that gathers all its documents in one place, linked to its location on the map and organized so you can reach any document in seconds instead of searching archives and drawers.",
+      "points": [
+        "Ownership documents: deeds, contracts, and proof of title",
+        "Survey records: approved plans and survey decisions",
+        "General attachments: correspondence, reports, and more",
+        "Detailed photos: the site and buildings as they are"
+      ],
+      "labels": [
+        [
+          "Asset",
+          27,
+          34
+        ],
+        [
+          "Ownership documents",
+          62,
+          37
+        ],
+        [
+          "Survey records",
+          61,
+          50
+        ],
+        [
+          "General attachments",
+          60,
+          63
+        ],
+        [
+          "Detailed photos",
+          59,
+          78
+        ]
+      ]
+    },
+    {
+      "art": "manara-data",
+      "title": "Rich data for every asset",
+      "text": "Manara goes beyond location and boundaries, building a detailed, data-rich record for every asset with everything needed to understand, manage, and decide on it from one screen.",
+      "points": [
+        "Location: region, municipality, city, district",
+        "Ownership document data",
+        "Area and urban boundary status",
+        "Real estate valuation",
+        "Encroachment status",
+        "Investment data"
+      ],
+      "labels": [
+        [
+          "Asset",
+          33,
+          27
+        ],
+        [
+          "Encroachment",
+          31,
+          64
+        ],
+        [
+          "Location data",
+          80,
+          30
+        ],
+        [
+          "Area & boundary",
+          80,
+          41
+        ],
+        [
+          "Valuation",
+          80,
+          51
+        ],
+        [
+          "Encroachments",
+          80,
+          61
+        ],
+        [
+          "Investment data",
+          80,
+          72
+        ]
+      ]
+    },
+    {
+      "img": "portal-dashboard-en",
+      "title": "Detailed indicators, the full picture at a glance",
+      "text": "Interactive dashboards built on modern data analytics show the status of assets across the whole portfolio, then by region and city, and take you to the details of every status in one click.",
+      "points": [
+        "Indicators for the portfolio, regions, and cities",
+        "Asset distribution by status and use",
+        "From an indicator to the asset itself on the map in one click",
+        "Instant updates with every data change"
+      ]
+    },
+    {
+      "art": "manara-governance",
+      "title": "Full governance and security",
+      "text": "In Manara every access is controlled and every change is recorded: secure sign-in integrated with the organization's security systems, precise permissions for who sees and edits what, and a complete trail of every action.",
+      "points": [
+        "Secure sign-in integrated with the organization's security",
+        "Precise role- and department-based permissions",
+        "User management and activity monitoring",
+        "A complete audit trail of every action and change"
+      ],
+      "labels": [
+        [
+          "Users",
+          22,
+          17
+        ],
+        [
+          "Secure sign-in",
+          50,
+          22
+        ],
+        [
+          "Audit trail",
+          72,
+          10
+        ],
+        [
+          "Permissions",
+          79,
+          91
+        ]
+      ]
+    }
+  ],
+  "hero_labels": [
+    [
+      "Attribute data",
+      15.6,
+      19
+    ],
+    [
+      "Files & documents",
+      49,
+      15
+    ],
+    [
+      "Coordinates",
+      12,
+      54
+    ],
+    [
+      "Geometry",
+      31,
+      84
+    ]
+  ],
+  "hero_art_title": "Redefining assets",
+  "hero_text": "In Manara, an asset is more than a name in a table: it is a geometry with its true boundaries, precise coordinates that fix its location, attribute data that describes it, and files and documents that prove everything about it."
+}

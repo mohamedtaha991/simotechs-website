@@ -72,6 +72,9 @@
       "tracks": ["enterprise-apps"]
     }
   ],
+  "products_order": [
+    "manara"
+  ],
   "offers_order": [
     "spatial-prototype",
     "data-readiness-assessment",
@@ -104,7 +107,7 @@
     "industries": "sectors",
     "contact": "network",
     "privacy": "blueprint",
-    "principles": "sector-gov"
+    "principles": "sector-gov", "products": "sector-municipal"
   },
   "track_labels": {
     "geospatial-data": "الأساس",

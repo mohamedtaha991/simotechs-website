@@ -1,0 +1,17 @@
+{# صفحة «منتجاتنا». كل منتج من src/content/products/<المنتج>.json بترتيب products_order في site.json #}
+{% extends "base.html" %}
+{% set p = ui.products_page %}
+{% block title %}{{ p.title }}{% endblock %}
+{% block description %}{{ p.description }}{% endblock %}
+{% block main %}
+{{ m.phead(p.head, lead=p.lead, img="products") }}
+
+<section class="sec"><div class="wrap prod-list">
+  {% for pr in products %}{{ m.product_feature(pr) }}{% endfor %}
+</div></section>
+
+<section class="close"><div class="wrap">
+  <div><h2>{{ p.demo }}</h2><p>{{ p.demo_lead }}</p></div>
+  <a class="btn" href="{{ root }}contact/">{{ ui.nav.contact }}</a>
+</div></section>
+{% endblock %}

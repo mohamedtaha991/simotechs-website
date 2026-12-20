@@ -1,0 +1,94 @@
+{# صفحة المنتج. النص من src/content/products/<المنتج>.json
+   الترتيب: عرض شرائح (تعريف ثم المواصفات بلقطات من المنصة)، ثم رحلة البناء خطوة خطوة بجانب كل خطوة صورتها (img/journey/)، ثم النتيجة #}
+{% extends "base.html" %}
+{% set p = ui.products_page %}
+{% block title %}{{ pr.seo_title }}{% endblock %}
+{% block description %}{{ pr.card }}{% endblock %}
+{% block main %}
+{# عرض الشرائح: الأولى تعريف بالمنتج على صورة الخلفية (img/<hero_img>.jpg)، والباقي مواصفات من pr.slides، كل شريحة بلقطة من المنصة (img/portal/).
+   التنقل والتشغيل التلقائي في assets/js/main.js (data-slider). بدون JavaScript تظهر الشريحة الأولى فقط #}
+{# رأس الصفحة ثابت فوق العرض: اسم المنتج ونبذة عنه، والشرائح تتحرك تحته #}
+<section class="prod-head">
+  <div class="wrap">
+    <div class="ph-copy">
+      <h1>{{ pr.name }}</h1>
+      <p class="lead">{{ pr.intro }}</p>
+    </div>
+    <div class="actions"><a class="btn" href="{{ root }}contact/">{{ p.demo }}</a></div>
+  </div>
+</section>
+<section class="pslider" data-slider aria-roledescription="carousel" aria-label="{{ p.slides_aria }}">
+  <div class="ps-slides">
+    <div class="ps-slide ps-hero is-on" role="group" aria-roledescription="slide" aria-label="1 / {{ pr.slides|length + 1 }}">
+      {# الصورة في جانب، وعليها أسماء مكونات الأصل بلغة الصفحة. hero_labels: [النص، x٪، y٪] من طرف الصورة الخارجي #}
+      <div class="ps-art">
+        <img class="ps-bg" src="{{ assets }}img/{{ pr.hero_img }}.jpg" alt="" decoding="async">
+        <ul class="ps-labels">{% for t, x, y in pr.hero_labels %}<li style="--x:{{ x }}%;--y:{{ y }}%">{{ t }}</li>{% endfor %}</ul>
+      </div>
+      <div class="wrap"><div class="ps-copy">
+        <h2>{{ pr.hero_art_title }}</h2>
+        <p class="lead">{{ pr.hero_text }}</p>
+      </div></div>
+    </div>
+    {% for sl in pr.slides %}
+    <div class="ps-slide ps-spec" role="group" aria-roledescription="slide" aria-label="{{ loop.index + 1 }} / {{ pr.slides|length + 1 }}" hidden>
+      <div class="wrap">
+        <div class="ps-copy">
+          <h2>{{ sl.title }}</h2>
+          <p class="lead">{{ sl.text }}</p>
+          <ul class="ticks">{% for x in sl.points %}<li>{{ x }}</li>{% endfor %}</ul>
+        </div>
+        {% if sl.art is defined %}
+        {# رسم توضيحي (img/<art>.jpg) بدل لقطة الشاشة، وعليه أسماء الطبقات. labels: [النص، x٪ من اليسار، y٪] لمنتصف الوسم #}
+        <figure class="ps-layers">
+          <img src="{{ assets }}img/{{ sl.art }}.jpg" alt="{{ sl.title }}" loading="lazy" decoding="async">
+          <ul class="ps-labels">{% for t, x, y in sl.labels %}<li style="--lx:{{ x }}%;--y:{{ y }}%">{{ t }}</li>{% endfor %}</ul>
+        </figure>
+        {% else %}
+        <figure class="ps-shot"><img src="{{ assets }}img/portal/{{ sl.img }}.jpg" alt="{{ sl.title }}" loading="lazy" decoding="async"></figure>
+        {% endif %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+  <div class="ps-ctrl wrap">
+    <button type="button" class="ps-arrow" data-dir="-1" aria-label="{{ p.prev }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+    <div class="ps-dots">{% for i in range(pr.slides|length + 1) %}<button type="button" aria-label="{{ p.goto|format(i + 1) }}"{% if loop.first %} aria-current="true"{% endif %}></button>{% endfor %}</div>
+    <button type="button" class="ps-arrow" data-dir="1" aria-label="{{ p.next }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+    <button type="button" class="ps-play" aria-pressed="false"><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7z"/></svg></button>
+  </div>
+</section>
+
+{# رحلة البناء: كل خطوة نص في جانب وصورتها (img/journey/<photo>.jpg) في الجانب الآخر، والجانبان يتبادلان #}
+<section class="sec soft"><div class="wrap">
+  <div class="center">{% if pr.journey_eyebrow %}<span class="eyebrow">{{ pr.journey_eyebrow }}</span>{% endif %}<h2>{{ pr.journey_title }}</h2><p>{{ pr.journey_lead }}</p></div>
+  <ol class="journey">
+    {% for s in pr.journey %}
+    <li>
+      <figure class="j-art"><img src="{{ assets }}img/journey/{{ s.photo }}.jpg" alt="{{ s.alt }}" loading="lazy" decoding="async"></figure>
+      <div class="j-body">
+        <span class="j-tag"><span class="j-n">{{ "%02d"|format(loop.index) }}</span></span>
+        <h3>{{ s.title }}</h3>
+        <p>{{ s.text }}</p>
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+</div></section>
+
+{# النتيجة #}
+<section class="prod-outcome"><div class="wrap">
+  <div>
+    <span class="eyebrow">{{ pr.outcome_eyebrow }}</span>
+    <h2>{{ pr.outcome_title }}</h2>
+    <p>{{ pr.outcome_text }}</p>
+    <ul class="ticks">{% for x in pr.outcomes %}<li>{{ x }}</li>{% endfor %}</ul>
+  </div>
+  <div class="prod-time" aria-hidden="true"><s>{{ pr.outcome_from }}</s><span class="arr">{{ "←" if dir == "rtl" else "→" }}</span><b>{{ pr.outcome_to }}</b></div>
+</div></section>
+
+<section class="close"><div class="wrap">
+  <div><h2>{{ p.demo }}</h2><p>{{ p.demo_lead }} {{ pr.fit }}</p></div>
+  <a class="btn" href="{{ root }}contact/">{{ p.demo }}</a>
+</div></section>
+{% endblock %}

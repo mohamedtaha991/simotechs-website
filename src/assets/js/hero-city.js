@@ -24,13 +24,13 @@
   let seed = 20261202;
   const rnd = () => { seed |= 0; seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
 
-  const BG = 0x07111c;
+  const BG = 0xf7fbfe; // خلفية فاتحة
   const scene = new T.Scene();
   scene.background = new T.Color(BG);
   scene.fog = new T.Fog(BG, 170, 430);
   const camera = new T.PerspectiveCamera(38, 1, 1, 1200);
-  scene.add(new T.AmbientLight(0x9fc4e8, 0.55));
-  const sun = new T.DirectionalLight(0xffffff, 0.9); sun.position.set(-80, 160, 60); scene.add(sun);
+  scene.add(new T.AmbientLight(0xffffff, 0.62));
+  const sun = new T.DirectionalLight(0xffffff, 0.7); sun.position.set(-80, 160, 60); scene.add(sun);
 
   const city = new T.Group(); city.rotation.y = -0.18; scene.add(city);
 
@@ -38,7 +38,7 @@
   const R = 112;
   const inside = (x, z) => { const a = Math.atan2(z, x); const r = R * (0.86 + 0.1 * Math.sin(a * 3 + 1) + 0.05 * Math.sin(a * 7)); return x * x + z * z < r * r; };
 
-  const ground = new T.Mesh(new T.CircleGeometry(420, 64), new T.MeshBasicMaterial({ color: 0x0a1826 }));
+  const ground = new T.Mesh(new T.CircleGeometry(420, 64), new T.MeshBasicMaterial({ color: 0xf7fbfe }));
   ground.rotation.x = -Math.PI / 2; ground.position.y = -0.05; city.add(ground);
 
   // ---------- الطرق ----------
@@ -66,7 +66,7 @@
   const lp = new Float32Array(minor.length * 6);
   minor.forEach((s, i) => lp.set([s[0], 0.06, s[1], s[2], 0.06, s[3]], i * 6));
   lineGeo.setAttribute("position", new T.BufferAttribute(lp, 3));
-  const roads = new T.LineSegments(lineGeo, new T.LineBasicMaterial({ color: 0x2f7fb0, transparent: true, opacity: 0.75 }));
+  const roads = new T.LineSegments(lineGeo, new T.LineBasicMaterial({ color: 0x5f9cc8, transparent: true, opacity: 0.85 }));
   city.add(roads);
 
   // الطرق الرئيسية شرائط مضيئة بعرض ثابت
@@ -77,7 +77,7 @@
             s[2] + nx, y, s[3] + nz, s[0] - nx, y, s[1] - nz, s[2] - nx, y, s[3] - nz], i * 18);
   });
   const ribbonGeo = new T.BufferGeometry(); ribbonGeo.setAttribute("position", new T.BufferAttribute(rp, 3));
-  const ribbons = new T.Mesh(ribbonGeo, new T.MeshBasicMaterial({ color: 0x56c5ff, transparent: true, opacity: 0.95, blending: T.AdditiveBlending, depthWrite: false, side: T.DoubleSide }));
+  const ribbons = new T.Mesh(ribbonGeo, new T.MeshBasicMaterial({ color: 0x0079c1, transparent: true, opacity: 0.9, depthWrite: false, side: T.DoubleSide }));
   city.add(ribbons);
 
   // ---------- المباني ----------
@@ -105,7 +105,7 @@
   const boxGeo = new T.BoxGeometry(1, 1, 1); boxGeo.translate(0, 0.5, 0);
   const bMat = new T.MeshLambertMaterial({ color: 0xffffff });
   const bMesh = new T.InstancedMesh(boxGeo, bMat, blds.length);
-  const lo = new T.Color(0x18344d), hi = new T.Color(0x56c5ff), col = new T.Color();
+  const lo = new T.Color(0xb9d5ea), hi = new T.Color(0x005e95), col = new T.Color();
   blds.forEach((b, i) => { col.copy(lo).lerp(hi, Math.min(1, b.h / 26)); bMesh.setColorAt(i, col); });
   city.add(bMesh);
   const m4 = new T.Matrix4(), pos = new T.Vector3(), quat = new T.Quaternion(), scl = new T.Vector3();
@@ -128,9 +128,9 @@
     if (v > 0.22) hexes.push({ x, z, v: Math.min(1, v) });
   }
   const hexGeo = new T.CircleGeometry(HS * 0.56, 6); hexGeo.rotateX(-Math.PI / 2); hexGeo.rotateY(Math.PI / 6);
-  const hexMat = new T.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0, blending: T.AdditiveBlending, depthWrite: false });
+  const hexMat = new T.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0, depthWrite: false });
   const hMesh = new T.InstancedMesh(hexGeo, hexMat, hexes.length);
-  const cLo = new T.Color(0x0f8f86), cHi = new T.Color(0xffb547);
+  const cLo = new T.Color(0x56c5ff), cHi = new T.Color(0xf0a500);
   hexes.forEach((h, i) => { m4.makeTranslation(h.x, 0.2, h.z); hMesh.setMatrixAt(i, m4); col.copy(cLo).lerp(cHi, h.v); hMesh.setColorAt(i, col); });
   city.add(hMesh);
 
