@@ -47,15 +47,9 @@
       "alt": "A specialist migrating data from spreadsheets to the database"
     },
     {
-      "photo": "archive",
-      "title": "File archiving",
-      "text": "We scan the documents and link every file to its asset in an organized digital archive.",
-      "alt": "An archivist scanning paper files"
-    },
-    {
       "photo": "setup",
-      "title": "Portal configuration",
-      "text": "We configure Manara to fit the organization's data, procedures, and user permissions.",
+      "title": "Portal setup",
+      "text": "We adapt the portal to the organization's data and new requirements, so Manara fits the nature of its assets and the way it works.",
       "alt": "A technical team configuring the GIS portal"
     },
     {
