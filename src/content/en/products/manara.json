@@ -37,7 +37,7 @@
     {
       "photo": "database",
       "title": "Central database design",
-      "text": "We design a single database that holds every asset with its spatial and attribute data.",
+      "text": "We design the central database around the organization's needs and the nature of its assets, since every organization's assets are different. The result is a sustainable, scalable central database that stores data in an organized way for future use.",
       "alt": "An engineer designing a database schema on a computer"
     },
     {
