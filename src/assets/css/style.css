@@ -852,4 +852,4 @@ html[lang="en"] .gov .c{font-size:23px;font-weight:700}
 .hero.city .city-copy h1{color:#0b2a44}
 .hero.city .city-copy .lead{color:var(--ink-2)}
 .hero.city .city-copy .kicker{color:var(--teal)}
-@media (max-width:900px){.hero.city::after{background:linear-gradient(to top,rgba(247,251,254,.97) 0%,rgba(247,251,254,.75) 55%,rgba(247,251,254,.1) 100%)}}
+@media (max-width:900px){.hero.city::after{background:linear-gradient(to top,rgba(247,251,254,.97) 0%,rgba(247,251,254,.8) 38%,rgba(247,251,254,0) 58%)}}
