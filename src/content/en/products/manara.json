@@ -55,7 +55,7 @@
     {
       "photo": "launch",
       "title": "Go-live",
-      "text": "The portal goes live, and the organization's team starts managing its assets from one place.",
+      "text": "We deploy the portal on the organization's internal servers, run initial tests, set up permissions and add users, then launch the platform on the central data so the organization can start working on it.",
       "alt": "The organization's team watching the platform launch on a large screen"
     }
   ],
