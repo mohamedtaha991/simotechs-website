@@ -43,7 +43,7 @@
     {
       "photo": "migration",
       "title": "Data migration",
-      "text": "We move the inventory results into the central database and verify their accuracy and completeness.",
+      "text": "We move everything collected in the field and the office into the database in an organized way, using purpose-built applications and the design standards from the previous stage, so we have a complete asset database ready for the platform setup.",
       "alt": "A specialist migrating data from spreadsheets to the database"
     },
     {
