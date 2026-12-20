@@ -41,7 +41,16 @@
         </div></div>
       </div>
 
-      {% if products %}<a href="{{ root }}products/"{% if nav == "products" %} aria-current="page"{% endif %}>{{ ui.nav.products }}</a>{% endif %}
+      {% if products %}
+      {# قائمة منسدلة بالمنتجات، كل منتج يفتح صفحته #}
+      <div class="item"><button type="button" aria-expanded="false" aria-controls="mm-products"{% if nav == "products" %} aria-current="page"{% endif %}>{{ ui.nav.products }}{{ m.chev() }}</button>
+        <div class="mega" id="mm-products"><div class="wrap">
+          <div><ul>
+            {% for pr in products %}<li><a href="{{ root }}products/{{ pr.slug }}/"><b>{{ pr.name }}</b><span>{{ pr.intro }}</span></a></li>{% endfor %}
+          </ul></div>
+        </div></div>
+      </div>
+      {% endif %}
 
       <div class="item"><button type="button" aria-expanded="false" aria-controls="mm-industries"{% if nav == "industries" %} aria-current="page"{% endif %}>{{ ui.nav.industries }}{{ m.chev() }}</button>
         <div class="mega" id="mm-industries"><div class="wrap">
