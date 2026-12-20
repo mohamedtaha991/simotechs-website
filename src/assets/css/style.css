@@ -776,5 +776,20 @@ html[lang="en"] .gov .c{font-size:23px;font-weight:700}
 .ps-play svg path{fill:currentColor;stroke:none}
 .ps-play .i-pause path{fill:none;stroke:currentColor;stroke-width:2.4}
 .pslider:not(.js) .ps-ctrl{display:none}
+/* الشرائح بخلفية بيضاء (طلب محمد): نص داكن، وسوم بيضاء بإطار أزرق */
+.pslider,.ps-spec{background:#fff;color:var(--ink)}
+.pslider .lead{color:var(--ink-2)}
+.pslider .sub,.ps-spec .ticks li::before,.ps-dots button[aria-current="true"]{color:var(--teal)}
+.ps-spec .eyebrow{background:rgba(0,121,193,.1);color:var(--teal)}
+.ps-spec .ticks li{border-color:var(--line)}
+.ps-spec .ticks li::before{background:var(--teal)}
+.ps-shot{box-shadow:0 24px 60px rgba(0,40,80,.16);border-color:var(--line)}
+.ps-labels li{color:var(--ink);background:rgba(255,255,255,.94);border-color:rgba(0,121,193,.55);box-shadow:0 6px 18px rgba(0,40,80,.14)}
+.ps-labels li::before{background:var(--teal);box-shadow:none}
+.ps-art-title span{color:var(--ink);border-bottom-color:var(--teal)}
+.ps-dots button{background:rgba(0,0,0,.2)}
+.ps-dots button[aria-current="true"]{background:var(--teal)}
+.ps-arrow,.ps-play{border-color:var(--line);background:#fff;color:var(--ink)}
+.ps-arrow:hover,.ps-play:hover{background:#f2f6f9}
 @media (max-width:900px){.ps-spec .wrap{grid-template-columns:1fr;gap:28px;padding-block:48px 100px}.ps-slide{min-height:0}}
 @media (prefers-reduced-motion:reduce){.ps-slide,.ps-slide.is-on{transition:none}}
