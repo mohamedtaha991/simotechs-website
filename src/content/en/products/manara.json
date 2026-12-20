@@ -150,6 +150,44 @@
       ]
     },
     {
+      "art": "manara-docs",
+      "title": "Complete document management for every asset",
+      "text": "In Manara, every asset has a digital file that gathers all its documents in one place, linked to its location on the map and organized so you can reach any document in seconds instead of searching archives and drawers.",
+      "points": [
+        "Ownership documents: deeds, contracts, and proof of title",
+        "Survey records: approved plans and survey decisions",
+        "General attachments: correspondence, reports, and more",
+        "Detailed photos: the site and buildings as they are"
+      ],
+      "labels": [
+        [
+          "Asset",
+          27,
+          34
+        ],
+        [
+          "Ownership documents",
+          62,
+          37
+        ],
+        [
+          "Survey records",
+          61,
+          50
+        ],
+        [
+          "General attachments",
+          60,
+          63
+        ],
+        [
+          "Detailed photos",
+          59,
+          78
+        ]
+      ]
+    },
+    {
       "img": "portal-map",
       "title": "Interactive map and asset record",
       "text": "All of your assets and land on one map, with every asset's record one click away.",
