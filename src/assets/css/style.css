@@ -707,7 +707,7 @@ html[lang="en"] .gov .c{font-size:23px;font-weight:700}
 .journey li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
 .journey li:nth-child(even) .j-art{order:2}
 .j-art{margin:0}
-.j-art svg{display:block;width:100%;height:auto;filter:drop-shadow(0 18px 34px rgba(0,60,100,.12))}
+.j-art img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;box-shadow:0 18px 40px rgba(0,60,100,.14)}
 .j-tag{display:inline-flex;align-items:center;gap:10px;font-size:15px;font-weight:700;color:var(--sand-deep)}
 .j-n{font-family:var(--f-mono);font-size:14px;background:var(--sand);color:#fff;border-radius:6px;padding:2px 8px}
 .journey h3{font-size:clamp(24px,2.4vw,30px);margin-top:8px}

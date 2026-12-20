@@ -1,5 +1,5 @@
 {# صفحة المنتج. النص من src/content/products/<المنتج>.json
-   الترتيب: عرض شرائح (تعريف ثم المواصفات بلقطات من المنصة)، ثم رحلة البناء خطوة خطوة بجانب كل خطوة رسمها (templates/art/journey/<art>.svg)، ثم النتيجة #}
+   الترتيب: عرض شرائح (تعريف ثم المواصفات بلقطات من المنصة)، ثم رحلة البناء خطوة خطوة بجانب كل خطوة صورتها (img/journey/)، ثم النتيجة #}
 {% extends "base.html" %}
 {% set p = ui.products_page %}
 {% block title %}{{ pr.seo_title }}{% endblock %}
@@ -61,15 +61,15 @@
   </div>
 </section>
 
-{# رحلة البناء: كل خطوة نص في جانب ورسم في الجانب الآخر، والجانبان يتبادلان #}
+{# رحلة البناء: كل خطوة نص في جانب وصورتها (img/journey/<photo>.jpg) في الجانب الآخر، والجانبان يتبادلان #}
 <section class="sec soft"><div class="wrap">
   <div class="center"><span class="eyebrow">{{ pr.journey_eyebrow }}</span><h2>{{ pr.journey_title }}</h2><p>{{ pr.journey_lead }}</p></div>
   <ol class="journey">
     {% for s in pr.journey %}
     <li>
-      <figure class="j-art">{% include "art/journey/" ~ s.art ~ ".svg" %}</figure>
+      <figure class="j-art"><img src="{{ assets }}img/journey/{{ s.photo }}.jpg" alt="{{ s.alt }}" loading="lazy" decoding="async"></figure>
       <div class="j-body">
-        <span class="j-tag"><span class="j-n">{{ "%02d"|format(loop.index) }}</span>{{ s.tag }}</span>
+        <span class="j-tag"><span class="j-n">{{ "%02d"|format(loop.index) }}</span></span>
         <h3>{{ s.title }}</h3>
         <p>{{ s.text }}</p>
       </div>

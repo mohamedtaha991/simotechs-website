@@ -13,50 +13,56 @@
     "Full governance"
   ],
   "journey_eyebrow": "The build journey",
-  "journey_title": "From scattered data to the full picture",
+  "journey_title": "Building Manara, from inventory to go-live",
   "journey_lead": "It started with a simple question nobody could answer: Where is this asset? What condition is it in? How much does it earn? The problem was not the assets, but the lack of reliable information about them. So we started on the ground.",
   "journey": [
     {
-      "art": "field",
-      "art_alt": "A surveyor on site mapping the boundary of a land plot with survey equipment",
-      "tag": "Field survey",
-      "title": "Know what you actually own",
-      "text": "No system can stand on data you don't trust. So field survey teams went to every site to inspect each asset, document its condition, and survey it."
+      "photo": "inventory",
+      "title": "Comprehensive asset inventory",
+      "text": "We start with an inventory plan that covers every asset, plot of land, and facility the organization owns, so nothing is left out of the picture.",
+      "alt": "A team planning an asset inventory on a city map"
     },
     {
-      "art": "desk",
-      "art_alt": "An office worker gathering deeds and contracts and matching them with the map",
-      "tag": "Desk survey",
-      "title": "Gather every document",
-      "text": "The desk survey team gathered title deeds, contracts, survey plans, and geographic data, which we then reconciled with what the field teams found on site."
+      "photo": "field",
+      "title": "Field survey",
+      "text": "Teams visit every site, inspect each asset, survey it, and record its data on the ground.",
+      "alt": "A surveyor locating a building with a GNSS receiver and recording data on a tablet"
     },
     {
-      "art": "database",
-      "art_alt": "All sources flowing into one database, with a digital record for every asset",
-      "tag": "Unified database",
-      "title": "One source of truth",
-      "text": "We turned the survey results into a unified database in which every asset has a complete digital record: its location and attributes, its ownership type (owned or leased), its investments, revenues, and expenses, its buildings, facilities, and components with survey drawings, and all of its documents. For the first time, there was one approved version of the truth."
+      "photo": "desk",
+      "title": "Desk survey",
+      "text": "We gather deeds, contracts, survey records, and correspondence, then organize them and match them against the field results.",
+      "alt": "An employee organizing files, deeds, and plans at a desk"
     },
     {
-      "art": "portal",
-      "art_alt": "The Manara screen with an interactive map of assets and indicators",
-      "tag": "The system and maps",
-      "title": "See each asset as it really is",
-      "text": "Then we built the Manara platform: an interactive GIS map of every asset, up-to-date aerial imagery showing each asset on the ground, live indicators that put the full portfolio in front of decision makers, and every asset's record one click away."
+      "photo": "database",
+      "title": "Central database design",
+      "text": "We design a single database that holds every asset with its spatial and attribute data.",
+      "alt": "An engineer designing a database schema on a computer"
     },
     {
-      "art": "ai",
-      "art_alt": "A plain-language question answered by the smart assistant with a report and analysis",
-      "tag": "Artificial intelligence",
-      "title": "Ask and get the answer",
-      "text": "We went beyond traditional search with an AI-powered smart assistant that delivers precise analysis and answers questions in plain language, coming back with analysis, a report, and recommendations ready for decision making."
+      "photo": "migration",
+      "title": "Data migration",
+      "text": "We move the inventory results into the central database and verify their accuracy and completeness.",
+      "alt": "A specialist migrating data from spreadsheets to the database"
     },
     {
-      "art": "governance",
-      "art_alt": "A shield and lock, an audit trail, and an access approval workflow",
-      "tag": "Governance",
-      "title": "Protect what was built",
-      "text": "Data this valuable needs strict governance: full control over data and permissions, precise tracking of who changed what and when, a structured workflow for requesting and approving access, and complete management of users and files."
+      "photo": "archive",
+      "title": "File archiving",
+      "text": "We scan the documents and link every file to its asset in an organized digital archive.",
+      "alt": "An archivist scanning paper files"
+    },
+    {
+      "photo": "setup",
+      "title": "Portal configuration",
+      "text": "We configure Manara to fit the organization's data, procedures, and user permissions.",
+      "alt": "A technical team configuring the GIS portal"
+    },
+    {
+      "photo": "launch",
+      "title": "Go-live",
+      "text": "The portal goes live, and the organization's team starts managing its assets from one place.",
+      "alt": "The organization's team watching the platform launch on a large screen"
     }
   ],
   "outcome_eyebrow": "The result",
