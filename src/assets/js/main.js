@@ -144,6 +144,10 @@ document.querySelectorAll("[data-slider]").forEach((root) => {
   const play = root.querySelector(".ps-play");
   if (slides.length < 2) return;
   root.classList.add("js");
+  // العرض يملأ الشاشة من مكانه لآخرها (انظر --ps-top في style.css)
+  const fit = () => root.style.setProperty("--ps-top", Math.round(root.getBoundingClientRect().top + window.scrollY) + "px");
+  fit();
+  window.addEventListener("resize", fit);
   let i = 0, timer = null, hold = false;
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   let paused = reduce;

@@ -108,7 +108,7 @@
     {
       "art": "manara-ai",
       "title": "AI… deeper insight into every asset",
-      "text": "In Manara, AI analyzes the data, the map, and the aerial imagery together: it reads each asset's condition and surroundings, checks the site's suitability for use against laws and regulations, and reveals what tables alone cannot show.",
+      "text": "Manara's AI analyzes the data, the map, and aerial imagery together: it reads each asset's condition and surroundings, checks site suitability against laws and regulations, and reveals what tables alone cannot show.",
       "points": [
         "Aerial imagery analysis of asset condition and change",
         "Analysis of surrounding services",
@@ -190,7 +190,7 @@
     {
       "art": "manara-data",
       "title": "Rich data for every asset",
-      "text": "Manara goes beyond an asset's location and boundaries: it builds a detailed, data-rich record for every asset, bringing together everything an organization needs to understand it, manage it, and decide on it from one screen.",
+      "text": "Manara goes beyond location and boundaries, building a detailed, data-rich record for every asset with everything needed to understand, manage, and decide on it from one screen.",
       "points": [
         "Location: region, municipality, city, district",
         "Ownership document data",
