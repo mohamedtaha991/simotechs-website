@@ -28,7 +28,7 @@
   const scene = new T.Scene();
   scene.background = new T.Color(BG);
   scene.fog = new T.Fog(BG, 170, 430);
-  const camera = new T.PerspectiveCamera(38, 1, 1, 1200);
+  const camera = new T.PerspectiveCamera(38, 1, 1, 4000);
   scene.add(new T.AmbientLight(0xffffff, 0.62));
   const sun = new T.DirectionalLight(0xffffff, 0.7); sun.position.set(-80, 160, 60); scene.add(sun);
 
@@ -135,7 +135,12 @@
   city.add(hMesh);
 
   // ---------- الكاميرا والتسلسل ----------
-  const START = new T.Vector3(0, 400, 60), END = small() ? new T.Vector3(150, 190, 210) : new T.Vector3(132, 104, 168), look = new T.Vector3(0, 6, 0), cur = new T.Vector3();
+  const START = new T.Vector3(0, 400, 60), END = new T.Vector3(), look = new T.Vector3(0, 6, 0), cur = new T.Vector3();
+  // نقاط تمثل حدود المدينة (حافتها وقمم الأبراج) لنحسب بُعد الكاميرا الذي يجعلها كاملة داخل الشاشة
+  const edge = [];
+  for (let i = 0; i < 48; i++) { const a = i / 48 * Math.PI * 2; edge.push(new T.Vector3(Math.cos(a) * 128, 0, Math.sin(a) * 128)); }
+  for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2; edge.push(new T.Vector3(Math.cos(a) * 14 - 3, 32, Math.sin(a) * 14 - 25)); }
+  const pv = new T.Vector3();
   const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
   const clamp = (x) => Math.min(1, Math.max(0, x));
   const STAGES = [0.3, 2.2, 4.4];
@@ -146,10 +151,43 @@
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.75));
     renderer.setSize(w, h, false);
     camera.aspect = w / h;
-    // إزاحة المدينة بعيدًا عن النص: إلى اليسار في العربية، وإلى اليمين في الإنجليزية، وللأعلى على الجوال
-    if (small()) camera.setViewOffset(w, h, 0, h * 0.18, w, h);
-    else camera.setViewOffset(w, h, (rtl ? 1 : -1) * w * 0.17, 0, w, h);
-    camera.updateProjectionMatrix();
+    fit(w, h);
+  }
+
+  // يحسب بُعد الكاميرا وإزاحة الصورة بحيث تظهر المدينة كاملة، في كل زوايا دورانها، داخل المساحة الفاضية
+  // من الشاشة: يسار النص في العربية، ويمينه في الإنجليزية، وفوقه على الجوال. فتناسب أي مقاس شاشة.
+  function fit(w, h) {
+    const copy = host.querySelector(".city-copy"), hb = host.getBoundingClientRect(), cb = copy ? copy.getBoundingClientRect() : null;
+    const m = Math.max(12, Math.min(w, h) * 0.04);
+    let fx0 = m, fx1 = w - m, fy0 = m, fy1 = h - m; // المساحة الفاضية بالبكسل
+    if (cb && small()) fy1 = cb.top - hb.top - 8;
+    else if (cb && rtl) fx1 = cb.left - hb.left - 32;
+    else if (cb) fx0 = cb.right - hb.left + 32;
+    const fw = Math.max(80, fx1 - fx0), fh = Math.max(80, fy1 - fy0);
+    const dir = (small() ? new T.Vector3(150, 190, 210) : new T.Vector3(132, 104, 168)).normalize();
+    camera.clearViewOffset(); camera.updateProjectionMatrix(); city.updateMatrixWorld();
+    const box = (d) => { // حدود المدينة على الشاشة (بالبكسل) عند هذا البعد، مجمّعة على ثماني زوايا دوران
+      let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
+      for (let r = 0; r < 8; r++) {
+        const a = r * Math.PI / 4;
+        camera.position.set((dir.x * Math.cos(a) - dir.z * Math.sin(a)) * d, dir.y * d, (dir.x * Math.sin(a) + dir.z * Math.cos(a)) * d);
+        camera.lookAt(look); camera.updateMatrixWorld();
+        for (const q of edge) {
+          pv.copy(q).applyMatrix4(city.matrixWorld).project(camera);
+          const px = (pv.x + 1) / 2 * w, py = (1 - pv.y) / 2 * h;
+          x0 = Math.min(x0, px); x1 = Math.max(x1, px); y0 = Math.min(y0, py); y1 = Math.max(y1, py);
+        }
+      }
+      return [x0, x1, y0, y1];
+    };
+    let lo = 120, hi = 4000;
+    for (let i = 0; i < 24; i++) { const mid = (lo + hi) / 2, b = box(mid); if (b[1] - b[0] <= fw && b[3] - b[2] <= fh) hi = mid; else lo = mid; }
+    const b = box(hi);
+    const dx = (fx0 + fx1) / 2 - (b[0] + b[1]) / 2, dy = (fy0 + fy1) / 2 - (b[2] + b[3]) / 2;
+    camera.setViewOffset(w, h, -dx, -dy, w, h); camera.updateProjectionMatrix();
+    END.copy(dir).multiplyScalar(hi);
+    scene.fog.near = hi * 0.71; scene.fog.far = hi * 1.8; // الضباب بنسبة البعد نفسها مهما ابتعدت الكاميرا
+    START.set(0, Math.max(400, hi * 1.6), 60);
   }
 
   function frame(t) { // t: ثوانٍ منذ البداية
