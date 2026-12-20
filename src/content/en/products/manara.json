@@ -188,6 +188,56 @@
       ]
     },
     {
+      "art": "manara-data",
+      "title": "Rich data for every asset",
+      "text": "Manara goes beyond an asset's location and boundaries: it builds a detailed, data-rich record for every asset, bringing together everything an organization needs to understand it, manage it, and decide on it from one screen.",
+      "points": [
+        "Location: region, municipality, city, district",
+        "Ownership document data",
+        "Area and urban boundary status",
+        "Real estate valuation",
+        "Encroachment status",
+        "Investment data"
+      ],
+      "labels": [
+        [
+          "Asset",
+          33,
+          27
+        ],
+        [
+          "Encroachment",
+          31,
+          64
+        ],
+        [
+          "Location data",
+          80,
+          30
+        ],
+        [
+          "Area & boundary",
+          80,
+          41
+        ],
+        [
+          "Valuation",
+          80,
+          51
+        ],
+        [
+          "Encroachments",
+          80,
+          61
+        ],
+        [
+          "Investment data",
+          80,
+          72
+        ]
+      ]
+    },
+    {
       "img": "portal-map",
       "title": "Interactive map and asset record",
       "text": "All of your assets and land on one map, with every asset's record one click away.",
