@@ -280,35 +280,6 @@
           91
         ]
       ]
-    },
-    {
-      "img": "portal-map",
-      "title": "Interactive map and asset record",
-      "text": "All of your assets and land on one map, with every asset's record one click away.",
-      "points": [
-        "A GIS map with land and building layers",
-        "Up-to-date aerial imagery of every site",
-        "A digital record per asset: ownership, revenue, buildings, photos, and documents"
-      ]
-    },
-    {
-      "img": "portal-3d",
-      "title": "3D view",
-      "text": "See each plot with its terrain and boundaries as it really is.",
-      "points": [
-        "Plot boundaries on 3D imagery",
-        "Read the terrain, roads, and surroundings of every asset"
-      ]
-    },
-    {
-      "img": "portal-assistant",
-      "title": "Smart assistant",
-      "text": "Ask in plain language and get a report ready for decisions.",
-      "points": [
-        "Plain-language questions about assets and land",
-        "Reports with summary, key findings, risks, and recommendations",
-        "Deeper analysis, export, and printing"
-      ]
     }
   ],
   "hero_labels": [
