@@ -842,3 +842,14 @@ html[lang="en"] .gov .c{font-size:23px;font-weight:700}
 .ps-spec .wrap{align-items:start}
 .ps-slide > .wrap{padding-top:28px}
 .ps-hero .ps-copy{padding-top:40px}
+
+/* الهيرو الرئيسي بخلفية فاتحة: مدينة زرقاء على أبيض، وشبكة خطوط خفيفة، ونص داكن */
+.hero.city{background:#f7fbfe;color:var(--ink);border-bottom:1px solid var(--line)}
+.hero.city .fallback{opacity:.18}
+.hero.city::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(rgba(0,121,193,.07) 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,rgba(0,121,193,.07) 1px,transparent 1px) 0 0/44px 44px}
+.hero.city::after{background:linear-gradient(to left,rgba(247,251,254,.96) 0%,rgba(247,251,254,.75) 36%,rgba(247,251,254,0) 66%)}
+[dir="ltr"] .hero.city::after{background:linear-gradient(to right,rgba(247,251,254,.96) 0%,rgba(247,251,254,.75) 36%,rgba(247,251,254,0) 66%)}
+.hero.city .city-copy h1{color:#0b2a44}
+.hero.city .city-copy .lead{color:var(--ink-2)}
+.hero.city .city-copy .kicker{color:var(--teal)}
+@media (max-width:900px){.hero.city::after{background:linear-gradient(to top,rgba(247,251,254,.97) 0%,rgba(247,251,254,.75) 55%,rgba(247,251,254,.1) 100%)}}
