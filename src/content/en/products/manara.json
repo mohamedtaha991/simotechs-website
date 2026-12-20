@@ -249,6 +249,39 @@
       ]
     },
     {
+      "art": "manara-governance",
+      "title": "Full governance and security",
+      "text": "In Manara every access is controlled and every change is recorded: secure sign-in integrated with the organization's security systems, precise permissions for who sees and edits what, and a complete trail of every action.",
+      "points": [
+        "Secure sign-in integrated with the organization's security",
+        "Precise role- and department-based permissions",
+        "User management and activity monitoring",
+        "A complete audit trail of every action and change"
+      ],
+      "labels": [
+        [
+          "Users",
+          22,
+          17
+        ],
+        [
+          "Secure sign-in",
+          50,
+          22
+        ],
+        [
+          "Audit trail",
+          72,
+          10
+        ],
+        [
+          "Permissions",
+          79,
+          91
+        ]
+      ]
+    },
+    {
       "img": "portal-map",
       "title": "Interactive map and asset record",
       "text": "All of your assets and land on one map, with every asset's record one click away.",
