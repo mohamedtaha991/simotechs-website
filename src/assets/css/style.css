@@ -787,7 +787,7 @@ html[lang="en"] .gov .c{font-size:23px;font-weight:700}
 .ps-spec .ticks{margin-top:12px}
 .ps-spec .ticks li{font-size:15px;padding-block:6px;line-height:1.6}
 .ps-layers,.ps-shot{width:min(100%,calc((var(--ps-h) - 110px) * 4 / 3));margin-inline:auto}
-.ps-shot{width:min(100%,calc((var(--ps-h) - 110px) * 1.9))}
+.ps-shot{width:min(100%,calc((var(--ps-h) - 110px) * 1.43))}
 .ps-art{width:min(64%,calc((var(--ps-h) - 40px) * 16 / 9))}
 @media (max-width:900px){.pslider{--ps-h:auto}.ps-slide{height:auto}.ps-layers,.ps-shot{width:100%}}
 .prod-head{background:#fff;padding-block:16px}
