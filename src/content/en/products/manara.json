@@ -238,6 +238,17 @@
       ]
     },
     {
+      "img": "portal-dashboard",
+      "title": "Detailed indicators, the full picture at a glance",
+      "text": "Interactive dashboards built on modern data analytics show the status of assets across the whole portfolio, then by region and city, and take you to the details of every status in one click.",
+      "points": [
+        "Indicators for the portfolio, regions, and cities",
+        "Asset distribution by status and use",
+        "From an indicator to the asset itself on the map in one click",
+        "Instant updates with every data change"
+      ]
+    },
+    {
       "img": "portal-map",
       "title": "Interactive map and asset record",
       "text": "All of your assets and land on one map, with every asset's record one click away.",
@@ -245,16 +256,6 @@
         "A GIS map with land and building layers",
         "Up-to-date aerial imagery of every site",
         "A digital record per asset: ownership, revenue, buildings, photos, and documents"
-      ]
-    },
-    {
-      "img": "portal-dashboard",
-      "title": "Indicators dashboard",
-      "text": "The full portfolio in front of decision makers on one screen.",
-      "points": [
-        "Live indicators for asset counts and areas",
-        "Asset distribution by region on an interactive map",
-        "Land status, implementation, valuation, and survey coverage"
       ]
     },
     {
