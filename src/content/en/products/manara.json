@@ -1,9 +1,9 @@
 {
-  "name": "Assets & Land Portal",
-  "short": "Assets & Land Portal",
-  "seo_title": "Assets & Land Portal | Smart Geospatial Platform for Asset and Land Management | Spatial Intelligence",
+  "name": "Manara Asset & Land Management Platform",
+  "short": "Manara",
+  "seo_title": "Manara Asset & Land Management Platform | Smart Geospatial Platform | Spatial Intelligence",
   "title": "From scattered data to the full picture on one screen",
-  "intro": "A platform that brings all of an organization's assets and land together on one interactive map, with a verified digital record for every asset, live indicators, and a smart assistant that answers in your own words.",
+  "intro": "Manara is a platform that brings all of an organization's assets and land together on one interactive map, with a verified digital record for every asset, live indicators, and a smart assistant that answers in your own words.",
   "card": "All of your assets and land on one map, with a verified digital record for every asset, live indicators, and a smart assistant that answers in your own words.",
   "img": "sector-municipal",
   "highlights": [
@@ -39,10 +39,10 @@
     },
     {
       "art": "portal",
-      "art_alt": "The portal screen with an interactive map of assets and indicators",
+      "art_alt": "The Manara screen with an interactive map of assets and indicators",
       "tag": "The system and maps",
       "title": "See each asset as it really is",
-      "text": "Then we built the portal: an interactive GIS map of every asset, up-to-date aerial imagery showing each asset on the ground, live indicators that put the full portfolio in front of decision makers, and every asset's record one click away."
+      "text": "Then we built the Manara platform: an interactive GIS map of every asset, up-to-date aerial imagery showing each asset on the ground, live indicators that put the full portfolio in front of decision makers, and every asset's record one click away."
     },
     {
       "art": "ai",
@@ -70,8 +70,8 @@
     "Every change recorded and accountable"
   ],
   "fit": "Suited to any organization that manages a portfolio of assets and land, public or private.",
-  "gallery_title": "Screens from the portal",
-  "gallery_note": "Real screenshots of the portal with all data hidden.",
+  "gallery_title": "Screens from Manara",
+  "gallery_note": "Real screenshots of the platform with all data hidden.",
   "gallery": [
     [
       "portal-map",
