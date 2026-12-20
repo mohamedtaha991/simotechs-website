@@ -777,7 +777,9 @@ html[lang="en"] .gov .c{font-size:23px;font-weight:700}
 .ps-play .i-pause path{fill:none;stroke:currentColor;stroke-width:2.4}
 .pslider:not(.js) .ps-ctrl{display:none}
 /* الشرائح بخلفية بيضاء (طلب محمد): نص داكن، وسوم بيضاء بإطار أزرق */
-.pslider,.ps-spec{background:#fff;color:var(--ink)}
+.pslider{color:var(--ink);border-block:1px solid var(--line);background:linear-gradient(rgba(0,121,193,.05) 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,rgba(0,121,193,.05) 1px,transparent 1px) 0 0/44px 44px,radial-gradient(ellipse at 15% 0%,#eef6fc 0%,#fff 60%)}
+.ps-spec{background:none;color:var(--ink)}
+.ps-layers img,.ps-hero .ps-bg{mix-blend-mode:multiply}
 .pslider .lead{color:var(--ink-2)}
 .pslider .sub,.ps-spec .ticks li::before,.ps-dots button[aria-current="true"]{color:var(--teal)}
 .ps-spec .eyebrow{background:rgba(0,121,193,.1);color:var(--teal)}
